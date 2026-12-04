@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Veselīgu ieradumu dienasgrāmata no Kristera Ansona: katru vakaru atzīmē treniņu, uzturu un miegu 8 nedēļas pēc kārtas. Bez maksas, bez reģistrācijas, ar versiju drukāšanai.">
+<link rel="canonical" href="https://ansoneri.com/dienasgramata/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Veselīgu ieradumu dienasgrāmata - Kristers Ansons">
+<meta property="og:description" content="Katru vakaru atzīmē 3 veselīgos ieradumus - treniņu, uzturu un miegu. 8 nedēļas, bez reģistrācijas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ansoneri.com/dienasgramata/">
+<title>Veselīgu ieradumu dienasgrāmata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Anton LV';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/anton-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Anton LV';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/anton-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+/* VOICE: treneris blakus - īsi, mierīgi, bez spiediena
+   IDEA: treniņu dienasgrāmata / žurnāls, ko vakarā aizpilda ar ķeksi
+   PICTURE: 8 nedēļu režģis ar 3 ikonām katrā dienā + progresa aplis
+   COLOUR+TYPE: Ansoneri - ogles melns, kaula balts, oranžs signature gradients; Anton vārdam, Oswald virsrakstiem, Manrope tekstam
+   LAYOUT: viena kolonna līdz 760px, progress augšā, nedēļas zemāk */
+:root{color-scheme:dark;--bg:#0b0a08;--card:#141210;--card2:#1b1815;--ink:#f5f3ee;--mute:#a39d94;--dim:#6d675f;--line:rgba(245,243,238,.1);--or:#ff6b1a;--rd:#c8281c;--sig:linear-gradient(90deg,#7a1a0e 0%,#c8281c 35%,#ff6b1a 100%)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left))}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{padding-top:34px;padding-bottom:8px}
+.lk{display:inline-block;line-height:1}
+.lk i{display:block;font:300 13px/1 "IBM Plex Mono",monospace;letter-spacing:.42em;color:var(--mute);font-style:normal;padding-left:2px}
+.lk b{display:inline-block;font:400 44px/.9 "Anton LV",Anton,Impact,sans-serif;text-transform:uppercase;transform:scaleX(1.17);transform-origin:left;margin-top:7px;font-weight:400}
+.lk b span{display:inline-block;width:.11em;height:.13em;margin-left:.05em;background:var(--or)}
+.lk em{display:block;height:3px;border-radius:2px;background:var(--sig);margin-top:12px;width:calc(100% + 30px)}
+h1{font:600 clamp(30px,7vw,44px)/1.05 Oswald,sans-serif;text-transform:uppercase;margin:30px 0 14px;letter-spacing:.01em;text-wrap:balance}
+.sub{color:var(--mute);margin:0;max-width:56ch}
+.start{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:20px}
+.start label{font-size:14px;color:var(--mute)}
+.plink{display:inline-block;margin-top:10px;color:#ffb27a;font-weight:600;font-size:14.5px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,178,122,.5)}
+.start input{font:500 16px Manrope,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;color-scheme:dark}
+</style>
+<header class="hd wrap">
+  <div class="lk" aria-label="Kristers Ansons"><i>KRISTERS</i><b>Ansons<span></span></b><em></em></div>
+  <h1>Veselīgu ieradumu dienasgrāmata</h1>
+  <p class="sub">Katru vakaru atzīmē 3 veselīgos ieradumus. Tas aizņems pāris sekundes, bet tieši šis process ļaus tev vieglāk pieturēties pie plāna.</p>
+  <a class="plink" href="drukai.pdf" target="_blank" rel="noopener">Pieejama arī versija drukāšanai →</a>
+  <div class="start"><label for="sd">Plāna sākums</label><input type="date" id="sd"></div>
+</header>
+
+<style>
+.pr{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;display:grid;grid-template-columns:170px minmax(0,1fr);gap:22px;align-items:center}
+.ring{position:relative;width:170px;height:170px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring .tr{fill:none;stroke:rgba(245,243,238,.08);stroke-width:12}
+.ring .ar{fill:none;stroke:url(#rg);stroke-width:12;stroke-linecap:round;transition:stroke-dashoffset .6s ease}
+.ring div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring b{font:400 46px/1 "Anton LV",Anton,sans-serif}
+.ring small{color:var(--mute);font-size:13px;margin-top:4px}
+.kp{display:grid;gap:14px}
+.st{display:flex;gap:18px;flex-wrap:wrap}
+.st div{flex:1 1 120px;background:var(--card2);border-radius:14px;padding:12px 14px}
+.st b{display:block;font:600 26px/1.1 Oswald,sans-serif}
+.st span{font-size:13px;color:var(--mute)}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:92px minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:14px}
+.bar u{display:block;height:8px;border-radius:5px;background:rgba(245,243,238,.08);overflow:hidden;text-decoration:none}
+.bar u i{display:block;height:100%;width:0;background:var(--sig);border-radius:5px;transition:width .5s ease}
+.bar em{font-style:normal;text-align:right;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.msg{margin:0;font-weight:600}
+@media(max-width:600px){.pr{grid-template-columns:minmax(0,1fr);justify-items:center;padding:20px 16px}.kp{width:100%}}
+</style>
+<section class="wrap" aria-label="Progress">
+  <div class="pr">
+    <div class="ring"><svg viewBox="0 0 170 170" aria-hidden="true"><defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#7a1a0e"/><stop offset=".4" stop-color="#c8281c"/><stop offset="1" stop-color="#ff6b1a"/></linearGradient></defs><circle class="tr" cx="85" cy="85" r="72"/><circle class="ar" id="arc" cx="85" cy="85" r="72" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg><div><b id="pct">0%</b><small>no 8 nedēļām</small></div></div>
+    <div class="kp">
+      <p class="msg" id="msg">Sāc šovakar - pirmā atzīme ir svarīgākā.</p>
+      <div class="st"><div><b id="streak">0</b><span>dienas pēc kārtas ar visām 3</span></div><div><b id="wk">0/21</b><span>šīs nedēļas atzīmes</span></div></div>
+      <div class="bars" id="bars"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.hb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.hb div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.hb svg{width:26px;height:26px;color:var(--or)}
+.hb b{display:block;font:600 17px/1.2 Oswald,sans-serif;text-transform:uppercase;margin-top:8px;letter-spacing:.02em}
+.hb p{margin:4px 0 0;font-size:13.5px;line-height:1.45;color:var(--mute)}
+.rule{margin-top:10px;border-radius:16px;padding:15px 18px;border:1px solid rgba(255,140,70,.75);background:linear-gradient(90deg,rgba(255,107,26,.26),rgba(255,140,70,.14));font-size:14.5px;color:#fff;box-shadow:0 0 28px -10px rgba(255,107,26,.6)}
+.rule b{color:#ffb27a}
+@media(max-width:600px){.hb{grid-template-columns:minmax(0,1fr)}.hb div{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:12px}.hb svg{grid-row:span 2}.hb b{margin-top:0}}
+</style>
+<section class="wrap" aria-label="Ko atzīmēt">
+  <div class="hb">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg><b>Treniņš</b><p>Dienas plāns izpildīts: gym, kardio, funkcionālais vai plānotā atpūta.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M12 12h8.5"/></svg><b>Uzturs</b><p>Pilnvērtīgs un slodzei atbilstošs uzturs, kontrole pār saldumiem.</p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1z"/></svg><b>Miegs</b><p>7-9 stundas (pusaudžiem 8-10).</p></div>
+  </div>
+  <p class="rule"><b>Viens noteikums:</b> nekad neizlaid divas reizes pēc kārtas. Viena izlaista diena neko nesabojā - svarīgi ir nākamajā dienā atgriezties.</p>
+</section>
+
+<style>
+.wks{margin-top:26px;display:grid;gap:14px;padding-bottom:10px}
+.wkc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 14px 14px}
+.wkh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px;padding:0 4px 12px}
+.wkh b{white-space:nowrap}
+.wkh b{font:600 18px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.wkh span{font-size:13px;color:var(--mute);white-space:nowrap}
+.wkh span.ok{color:var(--or);font-weight:600}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.day{border-radius:12px;padding:8px 2px 6px;display:grid;justify-items:center;gap:4px;background:var(--card2)}
+.day.today{box-shadow:inset 0 0 0 1.5px var(--or)}
+.day.full{background:linear-gradient(180deg,rgba(255,107,26,.18),rgba(200,40,28,.08))}
+.dl{font-size:11.5px;line-height:1.2;color:var(--mute);text-align:center;white-space:nowrap}
+.dl b{display:block;color:var(--ink);font-size:13px}
+.dot{width:40px;height:40px;max-width:100%;border:0;border-radius:50%;background:transparent;display:grid;place-items:center;cursor:pointer;color:var(--dim);box-shadow:inset 0 0 0 1.5px rgba(245,243,238,.16);transition:background .15s,color .15s,transform .15s}
+.dot svg{width:19px;height:19px}
+.dot[aria-pressed=true]{background:var(--or);color:#140a05;box-shadow:none}
+.dot:active{transform:scale(.92)}
+@media(max-width:420px){.days{gap:4px}.wkc{padding:14px 8px 10px}.dot{width:36px;height:36px}.dot svg{width:17px;height:17px}}
+</style>
+<section class="wrap" aria-label="Nedēļas">
+  <div class="wks" id="wks"></div>
+</section>
+
+<style>
+.ft{margin:22px auto 40px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.btn{color:var(--ink);min-height:44px;padding:0 18px;border-radius:12px;border:1px solid rgba(245,243,238,.22);background:transparent;cursor:pointer;font:500 12px "IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn.pri{background:#050505;border-color:var(--or);box-shadow:0 0 18px -6px rgba(255,107,26,.7)}
+.ask{display:none;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
+.ask.on{display:flex}
+.note{font-size:12.5px;color:var(--dim);margin:0 0 30px}
+</style>
+<footer class="wrap">
+  <div class="ft">
+    <a class="btn pri" href="https://ansoneri.com/" target="_blank" rel="noopener">Nākamais solis - ansoneri.com</a>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+      <a class="btn" href="drukai.pdf" target="_blank" rel="noopener">Versija drukāšanai</a>
+      <button class="btn" id="rs" type="button">Sākt no jauna</button>
+      <span class="ask" id="ask">Dzēst visas atzīmes? <button class="btn" id="y" type="button">Jā</button><button class="btn" id="n" type="button">Nē</button></span>
+    </div>
+  </div>
+  <div class="pfoot" style="display:none;justify-content:space-between;align-items:center;margin-top:10px;font:400 10px 'IBM Plex Mono',monospace;letter-spacing:.16em;color:#5f5951;text-transform:uppercase"><span>Ansoneri Fitnesa pamati</span><span>ansoneri.com</span></div>
+  <p class="note">Atzīmes glabājas tikai šajā ierīcē un pārlūkā. Ja vēlies uz papīra - izmanto versiju drukāšanai.</p>
+</footer>
+
+<style>
+@media print{
+  @page{size:A4;margin:0}
+  :root{color-scheme:light}
+  body{padding:11mm 12mm!important}
+  :root{--bg:#fff;--card:#fff;--card2:#fff;--ink:#1b1917;--mute:#5f5951;--dim:#8a847c;--line:#d8d3cb}
+  html,body{background:#fff!important;color:#1b1917;font-size:12px}
+  .plink{display:none!important}
+  .start input{display:none}.start::after{content:'____ . ____ . 20____';letter-spacing:.05em;color:#5f5951}
+  .pfoot{display:flex!important}
+  .wrap{max-width:none;padding:0}
+  .hd{padding-top:0;padding-bottom:0;position:relative}.lk b{font-size:30px}.lk em{width:100%}
+  .start{position:absolute;top:4px;right:0;margin:0}
+  h1{font-size:26px;margin:16px 0 8px}.sub{font-size:12px;line-height:1.5;max-width:none}
+  .start input{border:0;border-bottom:1px solid #999;border-radius:0;padding:2px 4px;min-height:0;background:transparent;color:#1b1917}
+  section[aria-label=Progress],.ft,.note{display:none!important}
+  .hb{margin-top:10px;gap:8px}.hb div{padding:8px 10px;border-color:#d8d3cb}.hb svg{width:18px;height:18px;color:#c8281c}.hb b{font-size:13px;margin-top:4px}.hb p{font-size:10.5px}
+  .rule{margin-top:6px;padding:7px 10px;font-size:11px;background:#fff;color:#1b1917;box-shadow:none;border-color:rgba(255,107,26,.6)}
+  .rule b{color:#e0560f}
+  .wks{margin-top:10px;gap:8px;grid-template-columns:1fr 1fr}
+  .wkc{border-radius:10px;padding:7px 7px 6px;break-inside:avoid}
+  .wkh{padding:0 2px 5px}.wkh b{font-size:13px}.wkh span{font-size:10px}
+  .days{gap:3px}.day{padding:4px 1px 3px;gap:2px;border:1px solid #ece8e1;background:#fff!important;box-shadow:none!important}
+  .dl{font-size:8.5px}.dl b{font-size:9.5px}
+  .dot{width:27px;height:27px;box-shadow:inset 0 0 0 1px #9a948c;color:#b3ada5;background:#fff!important}
+  .dot svg{width:14px;height:14px}
+}
+</style>
+
+<script>
+{
+const KEY='ansoneri-fp-dienasgramata-v1';
+const W=8,D=7,HAB=['Treniņš','Uzturs','Miegs'];
+const ICO=['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M12 12h8.5"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.6A8 8 0 0 1 9.4 4.5a8 8 0 1 0 10.1 10.1z"/></svg>'];
+const WD=['Sv','P','O','T','C','Pk','S'];
+const MON=['janv.','febr.','marts','apr.','maijs','jūn.','jūl.','aug.','sept.','okt.','nov.','dec.'];
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+let st={start:ymd(new Date()),c:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.start)st=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const has=(i,h)=>!!st.c[i+'-'+h];
+const sd=document.getElementById('sd');sd.value=st.start;
+
+function dayDate(i){const d=st.start?parse(st.start):new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);return d}
+function todayIdx(){if(!st.start)return 0;const t=new Date();t.setHours(0,0,0,0);return Math.round((t-parse(st.start))/864e5)}
+
+function render(){
+  const ti=todayIdx();
+  let html='';
+  for(let w=0;w<W;w++){
+    let cnt=0,cells='';
+    for(let d=0;d<D;d++){
+      const i=w*7+d,dt=dayDate(i);let n=0;
+      const dots=HAB.map((h,k)=>{const on=has(i,k);if(on)n++;return '<button class="dot" type="button" data-i="'+i+'" data-h="'+k+'" aria-pressed="'+on+'" aria-label="'+h+', '+dt.getDate()+'. '+MON[dt.getMonth()]+'">'+ICO[k]+'</button>'}).join('');
+      cnt+=n;
+      const lab=st.start?WD[dt.getDay()]+'<b>'+dt.getDate()+'.</b>':'Diena<b>'+(i+1)+'</b>';
+      cells+='<div class="day'+(st.start&&i===ti?' today':'')+(n===3?' full':'')+'"><div class="dl">'+lab+'</div>'+dots+'</div>';
+    }
+    const a=dayDate(w*7),b=dayDate(w*7+6);
+    const rng=a.getDate()+'. '+MON[a.getMonth()]+' - '+b.getDate()+'. '+MON[b.getMonth()];
+    const right=st.start?((cnt>=17?'Spēcīga nedēļa · ':'')+cnt+'/21 · '+rng):'___ /21';
+    html+='<div class="wkc"><div class="wkh"><b>'+(w+1)+'. nedēļa</b><span class="'+(cnt>=17?'ok':'')+'">'+right+'</span></div><div class="days">'+cells+'</div></div>';
+  }
+  document.getElementById('wks').innerHTML=html;
+  stats();
+}
+
+function stats(){
+  const tot=W*D*3;let all=0;const per=[0,0,0];
+  for(const k in st.c){if(st.c[k]){all++;per[+k.split('-')[1]]++}}
+  const pct=Math.round(all/tot*100);
+  document.getElementById('pct').textContent=pct+'%';
+  document.getElementById('arc').style.strokeDashoffset=100-pct;
+  document.getElementById('bars').innerHTML=HAB.map((h,k)=>'<div class="bar"><span>'+h+'</span><u><i style="width:'+Math.round(per[k]/56*100)+'%"></i></u><em>'+per[k]+'/56</em></div>').join('');
+  const ti=Math.min(Math.max(todayIdx(),0),W*D-1);
+  const full=i=>has(i,0)&&has(i,1)&&has(i,2);
+  let s=0,i=ti;if(!full(i))i--;while(i>=0&&full(i)){s++;i--}
+  document.getElementById('streak').textContent=s;
+  const w0=Math.floor(ti/7)*7;let wc=0;for(let d=0;d<7;d++)for(let k=0;k<3;k++)if(has(w0+d,k))wc++;
+  document.getElementById('wk').textContent=wc+'/21';
+  const y=ti-1;const missY=y>=0&&!(has(y,0)||has(y,1)||has(y,2));
+  let m='Sāc šovakar - pirmā atzīme ir svarīgākā.';
+  if(all>0)m='Labs darbs. Turpini atzīmēt katru vakaru.';
+  if(s>=3)m=s+' pilnas dienas pēc kārtas. Tā veidojas ieradums.';
+  if(all>0&&missY&&!has(ti,0)&&!has(ti,1)&&!has(ti,2))m='Vakar izpalika - šodien atgriezies. Divreiz pēc kārtas neizlaižam.';
+  if(pct>=80)m='Tu esi starp tiem, kas plānu tiešām izdara.';
+  document.getElementById('msg').textContent=m;
+}
+
+document.getElementById('wks').addEventListener('click',e=>{
+  const b=e.target.closest('.dot');if(!b)return;
+  const k=b.dataset.i+'-'+b.dataset.h;
+  if(st.c[k])delete st.c[k];else st.c[k]=1;
+  save();
+  b.setAttribute('aria-pressed',!!st.c[k]);
+  const day=b.closest('.day');day.classList.toggle('full',day.querySelectorAll('.dot[aria-pressed=true]').length===3);
+  const card=b.closest('.wkc'),n=card.querySelectorAll('.dot[aria-pressed=true]').length,sp=card.querySelector('.wkh span');
+  sp.className=n>=17?'ok':'';sp.textContent=(n>=17?'Spēcīga nedēļa · ':'')+n+'/21 · '+sp.textContent.split(' · ').pop();
+  stats();
+});
+sd.addEventListener('change',()=>{st.start=sd.value;save();render()});
+if(location.hash==='#drukai'){st={start:'',c:{}};sd.value='';render()}
+const ask=document.getElementById('ask');
+document.getElementById('rs').addEventListener('click',()=>ask.classList.add('on'));
+document.getElementById('n').addEventListener('click',()=>ask.classList.remove('on'));
+document.getElementById('y').addEventListener('click',()=>{st.c={};save();ask.classList.remove('on');render()});
+render();
+}
+</script>
+</body>
+</html>
