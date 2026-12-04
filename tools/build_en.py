@@ -56,7 +56,7 @@ TABLE = [
      '<a class="nav__lang" href="../" hreflang="lv" lang="lv" aria-label="Latviski">LV</a>'),
 
     # ---- hero ----
-    ('<p class="lead">Elites fiziskās un psiholoģiskās sagatavotības entuziasts, hibrīdatlēts un sporta zinātnieks. Cauri eksperimentiem un teoriju uz pasaules līmeņa fitnesa koučingu.</p>',
+    ('<p class="lead">Elites fiziskās un psiholoģiskās sagatavotības entuziasts, hibrīdatlēts un sporta zinātnieks. Cauri eksperimentiem un teorijām uz pasaules līmeņa fitnesa koučingu.</p>',
      '<p class="lead">Elite physical and psychological preparation enthusiast, hybrid athlete and sport scientist. Through experiments and theory to world-class fitness coaching.</p>'),
     ('<p class="lead">Ar <span class="hl">14 gadu pieredzi</span> augstu sasniegumu sportā un <span class="hl">maģistra grādu sporta zinātnē</span>, jūtos kā grāmatu nūģis ar muskuļiem. Jau <span class="hl">30+ klienti</span> ir saņēmuši manu palīdzību savas veselības un fitnesa formas uzlabošanā.</p>',
      '<p class="lead">With <span class="hl">14 years of experience</span> in high-performance sport and a <span class="hl">master\'s degree in sport science</span>, I feel like a book nerd with muscles. <span class="hl">30+ clients</span> have already had my help improving their health and fitness.</p>'),
