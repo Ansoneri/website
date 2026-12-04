@@ -58,7 +58,7 @@ TABLE = [
     # ---- hero ----
     ('aria-label="Kristers treniņā"', 'aria-label="Kristers training"'),
     ("Fitnesa un mentālās veiktspējas treneris", "Fitness and mental performance coach"),
-    ("Cik tālu tu esi<br>no savas<br>labākās formas?", "How far are you<br>from your<br>best shape?"),
+    ("Vai tu lepojies<br>ar to, kā izskaties,<br>jūties un funkcionē?", "Are you proud<br>of how you look,<br>feel and function?"),
     ("Uzzini zemāk - 5 jautājumi, 1 minūte", "Find out below - 5 questions, 1 min"),
 
     # ---- performance map ----
@@ -344,9 +344,9 @@ TABLE = [
     ("Mazzetti u.c., 2000", "Mazzetti et al., 2000"),
 
     # ---- third question ----
-    ("Vai tu lepojies ar to, kā izskaties, jūties un funkcionē?", "Are you proud of how you look, feel and function?"),
-    ('<span class="qa">Vai tu lepojies ar to,</span>', '<span class="qa">Are you proud of</span>'),
-    ('<span class="qb">kā izskaties, jūties un funkcionē?</span>', '<span class="qb">how you look, feel and function?</span>'),
+    ("Cik tālu tu esi no savas labākās formas?", "How far are you from your best shape?"),
+    ('<span class="qa">Cik tālu tu esi</span>', '<span class="qa">How far are you</span>'),
+    ('<span class="qb">no savas labākās formas?</span>', '<span class="qb">from your best shape?</span>'),
 
     # ---- closing ----
     ("Tavs fitness ir tavu pēdējo 1000 izvēļu summa.", "Your fitness is the sum of your last 1000 choices."),
