@@ -1,0 +1,100 @@
+/* =========================================================
+   ANSONERI STILA KOMPLEKTS  v1  (2026-11-26)
+   Viens fails visām Ansoneri lapām: krāsas, fonti, graudi,
+   vārda lockup, signature līnija, pārejas starp sadaļām,
+   CTA poga, parādīšanās animācijas.
+   Lieto: <link rel="stylesheet" href="ansoneri-kit.css">
+   + mape fonts/ un img/grain.png blakus.
+   ========================================================= */
+
+/* ---------- Fonti ---------- */
+@font-face{font-family:Oswald;font-weight:200 700;font-display:swap;src:url(fonts/oswald-var.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(fonts/manrope-var.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:300;font-display:swap;src:url(fonts/plexmono-300.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:400;font-display:swap;src:url(fonts/plexmono-400.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:swap;src:url(fonts/plexmono-500.woff2) format('woff2')}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-italic.woff2) format('woff2')}
+@font-face{font-family:'Anton LV';font-display:swap;src:url(fonts/anton-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:'Anton LV';font-display:swap;src:url(fonts/anton-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF}
+
+/* ---------- Krāsas un mainīgie ---------- */
+:root{
+  --ink:#030303; --ink-2:#0c0b0a; --ink-3:#141210;
+  --bone:#f5f3ee; --bone-2:#cfccc6; --bone-3:#8a857e;
+  --paper:#efe9e1; --text-on-bone:#2b2724; --mute-on-bone:#5f5951;
+  --orange:#ff6b1a; --red:#c8281c; --oxblood:#5a120c; --peach:#f6ceb4;
+  --signature:linear-gradient(90deg,var(--oxblood) 0%,var(--red) 30%,var(--orange) 68%,var(--bone) 100%);
+  --f-surname:"Anton LV",Anton,Impact,sans-serif;
+  --f-display:Oswald,"Arial Narrow",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --f-body:Manrope,system-ui,sans-serif;
+  --g:url("img/grain.png"); --gs:128px;
+  --gutter:max(20px,5vw);
+  --space:clamp(96px,16vh,190px);
+  --band:clamp(150px,22vh,230px);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;background:var(--g) repeat;background-size:var(--gs);opacity:.11;mix-blend-mode:overlay}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+
+/* ---------- Tipogrāfija ---------- */
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gutter)}
+.mono{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.24em;font-size:11px;font-weight:500}
+.disp{font-family:var(--f-display);font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:.005em}
+.sect-h{font-size:clamp(40px,6.4vw,92px)}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.6;color:var(--bone-2);max-width:620px}
+.quote{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400}
+.grad-text{background:var(--signature);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Vārda lockup (KRISTERS / ANSONS.) ---------- */
+.lock{display:inline-flex;flex-direction:column;align-items:flex-start;--s:26px}
+.lock__first{font-family:var(--f-mono);font-weight:300;font-size:calc(var(--s)*.2*2);letter-spacing:.35em;text-transform:uppercase;line-height:.75;color:var(--bone-2);margin:0 0 calc(var(--s)*.136*2) 2px}
+.lock__name{font-family:var(--f-surname);font-size:var(--s);line-height:1;text-transform:uppercase;display:inline-block;transform:scaleX(1.17);transform-origin:left}
+.sq{display:inline-block;width:.105em;height:.122em;margin-left:.065em;background:var(--orange)}
+.lock__line{display:block;height:2px;width:100%;margin-top:calc(var(--s)*.35);border-radius:2px;background:var(--signature)}
+
+/* ---------- Signature līnija (ar zīmēšanas animāciju) ---------- */
+.sig{height:3px;width:140px;border-radius:2px;background:var(--signature);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .15s}
+.in .sig,.sig.in{transform:scaleX(1)}
+
+/* ---------- Pārejas starp sadaļām ----------
+   .to-bone   - tumšs -> sarkans -> oranžs -> gaišs (augšā)
+   .to-ink    - gaišs -> oranžs -> sarkans -> tumšs (apakšā)
+   Teksts vienmēr sākas pēc pārejas joslas, nekad tajā. */
+.bone{position:relative;isolation:isolate;color:var(--ink);background:var(--paper)}
+.bone.from-ink{background:linear-gradient(180deg,var(--ink) 0%,#4a120b 22%,var(--red) 45%,var(--orange) 62%,var(--peach) 82%,var(--paper) 100%) top/100% var(--band) no-repeat,var(--paper);padding-top:var(--band)}
+.bone.to-ink{background:linear-gradient(0deg,var(--ink) 0%,#4a120b 22%,var(--red) 45%,var(--orange) 62%,var(--peach) 82%,var(--paper) 100%) bottom/100% var(--band) no-repeat,var(--paper);padding-bottom:var(--band)}
+.bone.from-ink.to-ink{background:linear-gradient(180deg,var(--ink) 0%,#4a120b 22%,var(--red) 45%,var(--orange) 62%,var(--peach) 82%,var(--paper) 100%) top/100% var(--band) no-repeat,linear-gradient(0deg,var(--ink) 0%,#4a120b 22%,var(--red) 45%,var(--orange) 62%,var(--peach) 82%,var(--paper) 100%) bottom/100% var(--band) no-repeat,var(--paper)}
+.bone::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 30% at 50% 50%,rgba(255,107,26,.12),rgba(200,40,28,.05) 55%,transparent 80%),var(--g) repeat;background-size:auto,var(--gs);opacity:.9}
+.bone .mono{color:var(--oxblood)}
+.bone .lead{color:var(--text-on-bone)}
+/* Plāns signature griezums starp divām tumšām sadaļām */
+.cut{position:relative;height:clamp(90px,14vh,150px);background:radial-gradient(50% 70% at 50% 50%,rgba(200,40,28,.28),transparent 70%)}
+.cut::after{content:"";position:absolute;left:50%;top:50%;width:min(760px,80vw);height:2px;transform:translate(-50%,-50%) scaleX(0);background:var(--signature);border-radius:2px;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.cut.in::after{transform:translate(-50%,-50%) scaleX(1)}
+
+/* ---------- Foto apstrāde ---------- */
+.ph{position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:var(--g) repeat;background-size:var(--gs);opacity:.35;mix-blend-mode:overlay}
+.fade-all{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%),linear-gradient(180deg,transparent 0,#000 8%,#000 74%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 8%,#000 92%,transparent 100%),linear-gradient(180deg,transparent 0,#000 8%,#000 74%,transparent 100%);mask-composite:intersect}
+.fade-b{-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+
+/* ---------- CTA poga ar rotējošu gradienta malu ---------- */
+@property --spin{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--spin:360deg}}
+.cta{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:14px;height:56px;padding:0 28px;border-radius:8px;font-family:var(--f-mono);font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone);white-space:nowrap;animation:spin 7s linear infinite;cursor:pointer;border:0;background:none}
+.cta::before,.cta::after{content:"";position:absolute;pointer-events:none;border-radius:inherit;--wheel:conic-gradient(from var(--spin),var(--oxblood) 0%,var(--red) 22%,var(--orange) 40%,var(--bone) 50%,var(--orange) 60%,var(--red) 78%,var(--oxblood) 100%)}
+.cta::before{inset:-1px;z-index:-2;background:var(--wheel);filter:blur(12px);opacity:.25;transition:opacity .4s}
+.cta::after{inset:0;z-index:-1;border:1.5px solid transparent;background:linear-gradient(var(--ink),var(--ink)) padding-box,var(--wheel) border-box}
+.cta:hover::before{opacity:.5}
+.bone .cta{color:var(--bone)}
+
+/* ---------- Parādīšanās ritinot ---------- */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.sig{transform:none!important;transition:none}.cut::after{transform:translate(-50%,-50%)!important;transition:none}}

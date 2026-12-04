@@ -56,7 +56,13 @@ TABLE = [
      '<a class="nav__lang" href="../" hreflang="lv" lang="lv" aria-label="Latviski">LV</a>'),
 
     # ---- hero ----
-    ('aria-label="Kristers treniņā"', 'aria-label="Kristers training"'),
+    ('<p class="lead">Elites fiziskās un psiholoģiskās sagatavotības entuziasts, hibrīdatlēts un sporta zinātnieks. Cauri eksperimentiem un teoriju uz pasaules līmeņa fitnesa koučingu.</p>',
+     '<p class="lead">Elite physical and psychological preparation enthusiast, hybrid athlete and sport scientist. Through experiments and theory to world-class fitness coaching.</p>'),
+    ('<p class="lead">Ar <span class="hl">14 gadu pieredzi</span> augstu sasniegumu sportā un <span class="hl">maģistra grādu sporta zinātnē</span>, jūtos kā grāmatu nūģis ar muskuļiem. Jau <span class="hl">30+ klienti</span> ir saņēmuši manu palīdzību savas veselības un fitnesa formas uzlabošanā.</p>',
+     '<p class="lead">With <span class="hl">14 years of experience</span> in high-performance sport and a <span class="hl">master\'s degree in sport science</span>, I feel like a book nerd with muscles. <span class="hl">30+ clients</span> have already had my help improving their health and fitness.</p>'),
+    ('Iepazīsti mani tuvāk<svg', 'Get to know me<svg'),
+    ('<a href="par-mani.html">Par mani</a>', '<a href="par-mani.html">About me</a>'),
+    ('aria-label="Vai tu lepojies ar to, kā izskaties, jūties un funkcionē?"', 'aria-label="Are you proud of how you look, feel and function?"'),
     ("Fitnesa un mentālās veiktspējas treneris", "Fitness and mental performance coach"),
     ("Vai tu lepojies<br>ar to, kā izskaties,<br>jūties un funkcionē?", "Are you proud<br>of how you look,<br>feel and function?"),
     ("Uzzini zemāk - 5 jautājumi, 1 minūte", "Find out below - 5 questions, 1 min"),

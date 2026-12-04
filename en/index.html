@@ -1538,6 +1538,82 @@ a.o-note:hover { color: var(--bone); text-decoration-color: var(--orange); }
 .qp__wait b { display: block; margin-top: 14px; font-family: var(--f-surname); font-weight: 400; font-size: 44px; line-height: 1; color: var(--orange); }
 .qp__card.is-wait .qp__wait { display: block; }
 .qp__card.is-wait .qp__lead, .qp__card.is-wait #pLever, .qp__card.is-wait #pBars { display: none; }
+
+/* ===== 4 Dec 2026: home hero = the image hero from Par mani (Kristers in the corner, vertical ANSONERI, intro text) ===== */
+.hero9{--gf:url("../assets/gen/grain-film.png");--sig-d:linear-gradient(90deg,#c8281c 0%,#e4432a 40%,#ff6b1a 100%)}
+.hero5{position:relative;min-height:min(100svh,980px);display:flex;align-items:center;overflow:hidden;background:var(--ink)}
+.hero5__in{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:clamp(110px,14vh,160px) var(--gutter) clamp(80px,10vh,120px)}
+.hero5 .lead{max-width:470px;margin-bottom:12px;color:var(--bone-2)}
+@media (max-width:999px){.hero5{display:block;min-height:0}.hero5__in{margin-top:-22svh;padding-top:0;padding-bottom:70px}}
+.kl{--ka-size:36px;display:inline-flex;flex-direction:column;align-items:flex-start;line-height:1;color:var(--bone)}
+.kl__first{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:300;font-size:max(calc(var(--ka-size)*.205),8px);line-height:.75;letter-spacing:.37em;margin-right:-.37em;margin-left:calc(var(--ka-size)*.133);text-transform:uppercase;color:var(--bone-2);margin-bottom:calc(var(--ka-size)*.15)}
+.kl__last{font-family:var(--f-surname);font-weight:400;font-size:var(--ka-size);line-height:.86;text-transform:uppercase;white-space:nowrap;display:inline-block;transform:scaleX(1.17);transform-origin:0 0;margin-right:.52em}
+.kl__sq{display:inline-block;width:.1045em;height:.122em;margin-left:.045em;background:var(--orange);vertical-align:baseline}
+.hero6__lock{--ka-size:clamp(84px,11.5vw,184px);margin-bottom:clamp(26px,3.4vh,40px)}
+.hero5 .lead{max-width:500px}
+.hero6__lock{margin-bottom:clamp(40px,5.5vh,64px)!important}
+.hl{background:linear-gradient(90deg,#e4432a,#ff6b1a 60%,#f6ceb4);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;position:relative}
+.hl::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,#c8281c,#ff6b1a)}
+.hero5{background:var(--gf) 0 0/128px repeat,var(--ink)!important}
+.hero6__lock{margin-bottom:0!important}
+.hero8__line{display:block;height:2px;width:min(420px,70%);border-radius:2px;background:var(--signature);margin:22px 0 clamp(34px,4.5vh,52px)}
+.hl{background:var(--sig-d);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+.hl::after{display:none!important}
+.hero8__more{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--bone-2)}
+.hero8__more svg{width:16px;height:16px;fill:none;stroke:#ff6b1a;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero8__more:hover{color:var(--bone)}
+.hero9{position:relative;min-height:min(100svh,1040px);display:flex!important;align-items:center;overflow:hidden;background:#060606!important;isolation:isolate}
+.h9__stage{position:absolute;inset:0;z-index:0;will-change:transform}
+.h9__bg,.h9__fig{position:absolute;inset:0;will-change:transform}
+.h9__bg img,.h9__fig img{display:block;width:100%;height:100%;object-fit:cover;object-position:100% 0%}
+.h9__fig{transform-origin:76% 20%}
+.h9__fig img{filter:brightness(1.07) contrast(1.06)}
+.h9__glow{position:absolute;inset:0;mix-blend-mode:screen;pointer-events:none;
+ background:radial-gradient(28% 46% at 74% 34%,rgba(255,107,26,.24),transparent 70%),radial-gradient(20% 30% at 70% 20%,rgba(255,154,82,.14),transparent 70%)}
+.h9__beam{position:absolute;inset:0;pointer-events:none;opacity:0;mix-blend-mode:screen}
+.h9__grain{position:absolute;inset:0;background:var(--gf) 0 0/128px repeat;opacity:.55;mix-blend-mode:screen;pointer-events:none}
+.h9__ghost{display:none}
+.hero9::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:linear-gradient(90deg,rgba(4,4,4,.9) 0%,rgba(4,4,4,.62) 26%,rgba(4,4,4,.18) 44%,transparent 56%),linear-gradient(0deg,#030303 0%,rgba(3,3,3,.85) 9%,rgba(3,3,3,0) 30%)}
+.hero9 .hero5__in{z-index:2;will-change:transform,opacity}
+.hero9 .h9__fig{opacity:0;transition:opacity 1.4s ease .15s}
+.hero9 .h9__bg{clip-path:inset(0 0 0 100%);transition:clip-path 1.6s cubic-bezier(.2,.7,.1,1) .35s}
+.hero9.is-in .h9__fig{opacity:1}
+.hero9.is-in .h9__bg{clip-path:inset(0 0 0 0)}
+.hero9[data-v="2"] .h9__ghost{display:block;position:absolute;right:-2vw;top:50%;height:auto;width:min(100vh,1000px);transform-origin:center;translate:50% -50%;rotate:90deg;opacity:.55;will-change:transform}
+.hero9[data-v="2"] .h9__ghost{right:calc(2vw + 100px)}
+.hero9[data-v="2"] .h9__glow{background:radial-gradient(34% 50% at 75% 36%,rgba(200,40,28,.2),transparent 70%)}
+@media (max-width:760px){.hero9{display:block!important;min-height:0}.h9__stage{position:relative;inset:auto;height:auto;aspect-ratio:1200/1500;max-height:88svh;width:100%}.h9__bg img,.h9__fig img{object-position:60% 0%}.hero9::before{background:linear-gradient(0deg,#030303 0%,rgba(3,3,3,.96) 34%,rgba(3,3,3,.4) 52%,rgba(3,3,3,0) 68%)}.hero9 .hero5__in{margin-top:-42vw!important;padding-top:0!important;padding-bottom:64px!important}.hero9[data-v="2"] .h9__ghost{width:96vw;right:auto;left:50%;top:44%;translate:-50% -50%;margin-left:36vw;opacity:.5}.h9__fig{transform-origin:60% 6%}}
+@media (max-width:760px){.h9__stage{-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}}
+.hero9 .h9__bg{clip-path:none!important;transition:none!important}
+.h9__ghost{overflow:visible}
+.hero9 .h9__glow{background:radial-gradient(28% 46% at 70% 34%,rgba(255,107,26,.2),transparent 70%),radial-gradient(34% 50% at 72% 40%,rgba(200,40,28,.14),transparent 70%)!important}
+@media (min-width:761px){.hero9[data-v="2"] .h9__ghost{right:calc(min(100svh,1040px)*.36)!important;width:calc(min(100svh,1040px)*.9)!important;opacity:.62}}
+.hero9::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(3,3,3,0) 0%,rgba(3,3,3,.75) 55%,#030303 100%)}
+.hero9 .h9__grain{-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 92%);mask-image:linear-gradient(180deg,#000 60%,transparent 92%)}
+@media (max-width:760px){.hero9 .hero5__in{padding-bottom:28px!important}}
+.hero9::after{background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,rgba(3,3,3,0) 0%,rgba(3,3,3,.75) 55%,#030303 100%)!important;
+ -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 40%);mask-image:linear-gradient(180deg,transparent 0%,#000 40%)}
+@media (min-width:761px){.hero9[data-v="2"] .h9__ghost{right:calc(2vw + 92px)!important;width:min(100vh,1000px)!important;opacity:.6}}
+.hero9 .hero8__line{height:3px!important;min-width:0;background:linear-gradient(90deg,#7a1a0e 0%,#c8281c 35%,#ff6b1a 100%)!important;box-shadow:0 0 22px rgba(255,107,26,.4);border-radius:3px}
+@media (min-width:761px){.hero9[data-v="2"] .h9__ghost{width:min(86vh,880px)!important}}
+.hero9 .hero8__line{height:4px!important}
+.hero5 .lead{font-size:clamp(17px,1.5vw,20px);line-height:1.6;color:var(--bone-2);margin:0 0 18px}
+h1.kl{margin:0;font-weight:400}
+.hero9 .hero5__in{padding-left:max(var(--gutter),env(safe-area-inset-left,0px));padding-right:max(var(--gutter),env(safe-area-inset-right,0px))}
+.hero9 .hero5__in,.hero9 .hero5__in *{box-sizing:border-box}
+.h9__acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 30px;margin-top:30px}
+.h9__acts .hero8__more{margin-top:0}
+@media (max-width:760px){.h9__acts{gap:18px 24px;margin-top:26px}}
+@media (prefers-reduced-motion:reduce){.hero9 .h9__fig{transition:none;opacity:1}}
+/* the question section that follows: no reel any more, the question stands centred on the page's own grain */
+.hero--vid { height: 200vh; }
+.hero--vid .stage { background: transparent; }
+@media (min-width: 701px) {
+  html .hq__t { justify-content: center !important; }
+  html .hq__t > div { width: min(86vw, 1100px) !important; text-align: center; }
+}
+@media (max-width: 700px) { html .hq__t { align-items: center !important; } }
 </style>
 </head>
 <body>
@@ -1546,24 +1622,27 @@ a.o-note:hover { color: var(--bone); text-decoration-color: var(--orange); }
 
 <nav class="nav wrap" id="nav" aria-label="Main navigation">
   <a class="nav__brand" href="#top" aria-label="Kristers Ansons - home">Ansons<span class="sq"></span></a>
-  <ul class="nav__links"><li><a href="#elites-fitness">Performance</a></li><li><a href="#tavs-profils">Profile</a></li><li><a href="#pieredze">Method</a></li><li><a href="#klienti">Clients</a></li><li><a href="#darbs">Process</a></li><li><a href="#mentor">Offer</a></li></ul>
+  <ul class="nav__links"><li><a href="../par-mani.html">About me</a></li><li><a href="#elites-fitness">Performance</a></li><li><a href="#tavs-profils">Profile</a></li><li><a href="#pieredze">Method</a></li><li><a href="#klienti">Clients</a></li><li><a href="#darbs">Process</a></li><li><a href="#mentor">Offer</a></li></ul>
   <div class="nav__end"><a class="cta cta--sm" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Work with me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a><a class="nav__lang" href="../" hreflang="lv" lang="lv" aria-label="Latviski">LV</a></div>
 </nav>
 <main id="top">
-<section class="hero hero--vid" id="hero">
+<header class="hero5 hero9" id="sakums" data-v="2" data-c="a">
+  <div class="h9__stage" aria-hidden="true">
+    <div class="h9__bg"><picture><source media="(max-width:760px)" srcset="../assets/hero-img/h-m-bg.webp"><img src="../assets/hero-img/h-d-bg.webp" alt=""></picture></div>
+    <div class="h9__glow"></div>
+    <svg class="h9__ghost" viewBox="0 -24 1000 262" overflow="visible" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="h9g" x1="0" x2="1"><stop offset="0" stop-color="#7a1a0e"/><stop offset=".45" stop-color="#c8281c"/><stop offset="1" stop-color="#ff6b1a"/></linearGradient></defs><text x="500" y="196" text-anchor="middle" font-family="'Anton LV', Anton, Impact, sans-serif" font-size="228" letter-spacing="6" fill="none" stroke="url(#h9g)" stroke-width="2.4">ANSONERI</text></svg>
+    <div class="h9__fig"><picture><source media="(max-width:760px)" srcset="../assets/hero-img/h-m-fig.webp"><img src="../assets/hero-img/h-d-fig.webp" alt="" fetchpriority="high"></picture></div>
+    <div class="h9__beam"></div><div class="h9__grain"></div>
+  </div>
+  <div class="hero5__in">
+    <h1 class="kl hero6__lock" aria-label="Kristers Ansons"><span class="kl__first" aria-hidden="true">Kristers</span><span class="kl__last" aria-hidden="true">Ansons<span class="kl__sq"></span></span></h1><span class="hero8__line"></span>
+    <p class="lead">Elite physical and psychological preparation enthusiast, hybrid athlete and sport scientist. Through experiments and theory to world-class fitness coaching.</p>
+    <p class="lead">With <span class="hl">14 years of experience</span> in high-performance sport and a <span class="hl">master's degree in sport science</span>, I feel like a book nerd with muscles. <span class="hl">30+ clients</span> have already had my help improving their health and fitness.</p>
+    <div class="h9__acts"><a class="cta" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Work with me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a><a class="hero8__more" href="../par-mani.html">Get to know me<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a></div>
+  </div>
+</header>
+<section class="hero hero--vid" id="hero" aria-label="Are you proud of how you look, feel and function?">
     <div class="stage">
-      <canvas class="vblur" id="vblur" width="54" height="96" aria-hidden="true"></canvas>
-      <div class="vframe" id="vframe">
-        <video id="heroVid" src="../assets/hero.mp4" poster="../assets/hero-poster.jpg" muted loop playsinline autoplay preload="auto" aria-label="Kristers training"></video>
-      </div>
-      <div class="vshade" id="shade" aria-hidden="true"></div>
-      <div class="hb hb--c" id="hb">
-        <h1 class="lockup" aria-label="Kristers Ansons"><span class="lockup__first" aria-hidden="true">Kristers</span><span class="lockup__last" aria-hidden="true">Ansons<span class="sq"></span></span></h1>
-        <span class="hb__line" aria-hidden="true"></span>
-        <p class="hb__desc">Fitness and mental performance coach</p>
-        <div class="hb__acts"><a class="cta" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Work with me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a></div>
-      </div>
-      <div class="reveal" id="reveal" hidden></div>
       <div class="hq" id="hq"><div class="hq__w" id="hqw" aria-hidden="true"></div>
         <div class="hq__t hq__a"><div><h2 class="hq__p">Are you proud<br>of how you look,<br>feel and function?</h2><span class="hq__sub">Find out below - 5 questions, 1 min</span></div></div>
         <div class="hq__t hq__b" aria-hidden="true"><div><p class="hq__p">Are you proud<br>of how you look,<br>feel and function?</p><span class="hq__sub">Find out below - 5 questions, 1 min</span></div></div></div>
@@ -1707,7 +1786,7 @@ a.o-note:hover { color: var(--bone); text-decoration-color: var(--orange); }
 
   /* the line under the hero name matches the name */
   function sizeType() {
-    const hb = $("#hb"), last = hb.querySelector(".lockup__last");
+    const hb = $("#hb"); if (!hb) return; const last = hb.querySelector(".lockup__last");
     hb.style.setProperty("--s-w", last.getBoundingClientRect().width + "px");
   }
 
@@ -1746,36 +1825,12 @@ a.o-note:hover { color: var(--bone); text-decoration-color: var(--orange); }
   });
 
   } else {
-    /* version C: video hero */
-    const vf = $("#vframe"), vid = $("#heroVid"), cv = $("#vblur");
-    if (reduce) { vid.removeAttribute("autoplay"); vid.pause(); }
-    /* the blurred room on desktop: the same video drawn tiny into a canvas, blurred by CSS - one video decode, not two */
-    if (cv && !reduce) {
-      const ctx = cv.getContext("2d");
-      const draw = () => { if (vw > 700 && cv.offsetParent !== null && vid.readyState >= 2) { try { ctx.drawImage(vid, 0, 0, cv.width, cv.height); } catch (e) {} } };
-      if ("requestVideoFrameCallback" in vid) { const loop = () => { draw(); vid.requestVideoFrameCallback(loop); }; vid.requestVideoFrameCallback(loop); }
-      else setInterval(draw, 66);
-      vid.addEventListener("loadeddata", draw);
-    }
-    /* pause the video when the hero is off screen, to save battery */
-    if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { if (reduce) return; e.isIntersecting ? vid.play().catch(() => {}) : vid.pause(); }).observe(hero);
-    /* Safari can refuse the very first autoplay (still loading, power saving): try again when the video is ready and on the first touch, scroll or key */
-    const kick = () => { if (!reduce && vid.paused && hero.getBoundingClientRect().bottom > 0 && scrollY < innerHeight * 2.2) vid.play().catch(() => {}); };
-    vid.addEventListener("canplay", kick, { once: true });
-    ["pointerdown", "touchstart", "scroll", "keydown"].forEach((ev) => addEventListener(ev, kick, { once: true, passive: true }));
+    /* image hero (4 Dec 2026): the bar and its ANSONS. arrive once the hero name has scrolled away */
+    const top9 = track($("#sakums"));
     scenes.push(() => {
-      const t = prog(hero);
-      nav.classList.toggle("is-solid", t > .4 || scrollY > geo.get(hero).top + geo.get(hero).h - vh); nav.classList.toggle("is-on", scrollY > 30);
-      if (!near(hero) && hp === t) return false;
-      hp = reduce ? t : smooth(hp, t);
-      const out = ease(seg(hp, 0, .3)), r = ease(seg(hp, .4, .75));
-      setVar(hb, "--nO", (1 - out).toFixed(3));
-      setVar(hb, "--nY", (out * vh * .05).toFixed(1) + "px");
-      setVar(vf, "--vy", lerp(0, vw > 700 ? -12 : -24, hp).toFixed(1) + "px");
-      setVar(reveal, "--rO", r.toFixed(3));
-      setVar(reveal, "--rY", lerp(40, 0, r).toFixed(1) + "px");
-      reveal.classList.toggle("is-on", r > .5);
-      return hp !== t;
+      const g = geo.get(top9);
+      nav.classList.toggle("is-solid", scrollY > g.top + g.h - 120); nav.classList.toggle("is-on", scrollY > 30);
+      return false;
     });
   }
 
@@ -1968,6 +2023,20 @@ a.o-note:hover { color: var(--bone); text-decoration-color: var(--orange); }
 
 </script>
 <script>
+/* image hero: the figure fades in, the picture drifts a little slower than the page, the text a little faster */
+(() => {
+  const H = document.getElementById("sakums"); if (!H) return;
+  const st = H.querySelector(".h9__stage"), tx = H.querySelector(".hero5__in");
+  requestAnimationFrame(() => H.classList.add("is-in"));
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let raf = 0;
+  const go = () => { raf = 0; const y = Math.max(0, scrollY), h = H.offsetHeight; if (y > h * 1.2) return;
+    st.style.transform = "translate3d(0," + (y * .14).toFixed(1) + "px,0)";
+    tx.style.transform = "translate3d(0," + (-y * .06).toFixed(1) + "px,0)"; tx.style.opacity = Math.max(0, 1 - y / h * .9).toFixed(3); };
+  addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(go); }, { passive: true }); go();
+})();
+</script>
+<script>
 /* hero: the name gives way to the question, then a dark-to-white wave rises over the reel */
 (() => {
   const hero = document.getElementById("hero"), hq = document.getElementById("hq"), w = document.getElementById("hqw"), vid = document.getElementById("heroVid");
@@ -1977,10 +2046,10 @@ a.o-note:hover { color: var(--bone); text-decoration-color: var(--orange); }
   const fineP = matchMedia("(hover: hover) and (pointer: fine)").matches;
   const measure = () => { vh = innerHeight; vw = innerWidth; top = hero.getBoundingClientRect().top + scrollY; total = hero.offsetHeight - vh; H = w.offsetHeight; };
   const tick = () => { raf = 0;
-    const t = total > 0 ? clamp((scrollY - top) / total) : 0;
-    hq.style.setProperty("--qO", ease(seg(t, .343, .582)).toFixed(3));
-    hq.style.setProperty("--qY", ((1 - ease(seg(t, .343, .582))) * 24).toFixed(1) + "px");
-    const wt = ease(seg(t, .685, 1.47)), hz = vh * 1.9 + (-vh * .12 - vh * 1.9) * wt;
+    const tr = total > 0 ? (scrollY - top) / total : 0, t = clamp(tr), q = ease(seg(tr, -.7, -.12));
+    hq.style.setProperty("--qO", q.toFixed(3));
+    hq.style.setProperty("--qY", ((1 - q) * 24).toFixed(1) + "px");
+    const wt = ease(seg(t, .3, 2.05)), hz = vh * 1.9 + (-vh * .12 - vh * 1.9) * wt;
     w.style.transform = "translate3d(0," + (hz - H * .6).toFixed(1) + "px,0)";
     hq.style.setProperty("--hl", hz.toFixed(1) + "px");
     if (vid) { if (wt >= .78 && !vid.paused) vid.pause(); else if (wt < .78 && vid.paused && t > 0 && t < 1 && !matchMedia("(prefers-reduced-motion: reduce)").matches) vid.play().catch(() => {}); }

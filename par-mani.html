@@ -1,14 +1,1113 @@
-<!doctype html>
-<html lang="lv">
-<head>
-<meta charset="utf-8">
-<title>Par mani - Kristers Ansons</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://ansoneri.com/#pieredze">
-<meta http-equiv="refresh" content="0; url=index.html#pieredze">
-<script>location.replace("index.html#pieredze")</script>
-</head>
-<body style="background:#030303;color:#f5f3ee;font:16px system-ui,sans-serif;padding:24px">
-<p>Šī lapa ir pārcelta. <a href="index.html#pieredze" style="color:#ff6b1a">Atvērt Par mani</a></p>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="lv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Par mani - Kristers Ansons, Ansoneri Fitness</title>
+<meta name="description" content="Kristers Ansons - bijušais profesionāls riteņbraucējs, HYROX un IRONMAN finišētājs, sporta zinātnes maģistrs un fitnesa treneris.">
+<link rel="canonical" href="https://ansoneri.com/par-mani">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Par mani - Kristers Ansons">
+<meta property="og:description" content="Bijušais profesionāls riteņbraucējs, HYROX un IRONMAN finišētājs, sporta zinātnes maģistrs un fitnesa treneris.">
+<meta property="og:image" content="https://ansoneri.com/assets/hero-poster.jpg">
+<meta property="og:type" content="profile">
+<link rel="stylesheet" href="assets/par-mani/ansoneri-kit.css"><style>b{font-weight:700;color:var(--bone)}
+.kick{display:inline-flex;align-items:center;gap:12px}
+.kick::before{content:"";width:9px;height:10px;background:var(--orange)}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;background:url(assets/par-mani/img/paper-rough.webp) center/900px,#070707;background-blend-mode:screen}
+.hero__media{position:absolute;right:0;top:0;bottom:0;width:min(62vw,100svh)}
+.hero__media img{width:100%;height:100%;object-fit:cover;object-position:70% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%),linear-gradient(180deg,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.hero__in{position:relative;z-index:2;padding:0 var(--gutter) 9vh;max-width:1240px;width:100%;margin:0 auto}
+.hero .first{font-family:var(--f-mono);font-weight:300;letter-spacing:.5em;text-transform:uppercase;font-size:clamp(12px,1.3vw,18px);color:var(--bone-2);margin:26px 0 10px}
+.hero h1{font-family:var(--f-surname);font-weight:400;text-transform:uppercase;font-size:clamp(84px,17vw,270px);line-height:.82;letter-spacing:.01em}
+.hero .role{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:14px;margin-top:20px;color:var(--orange)}
+.hero .lead{margin-top:18px;max-width:520px}
+@media (max-width:900px){.hero__media{width:100%;height:68svh;bottom:auto}}
+/* timeline nav */
+.tnav{position:sticky;top:0;z-index:60;background:rgba(7,7,7,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(245,243,238,.08)}
+.tnav__in{position:relative;max-width:1240px;margin:0 auto;padding:0 var(--gutter);display:flex;overflow-x:auto;scrollbar-width:none}
+.tnav a{flex:1 0 auto;display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;padding:16px 18px 14px 0;color:var(--bone-3);transition:color .3s;min-width:150px}
+.tnav a span{font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;color:var(--bone-3);grid-row:span 2}
+.tnav a b{font-family:var(--f-display);font-weight:600;text-transform:uppercase;font-size:14px;letter-spacing:.04em;color:inherit}
+.tnav a i{font-style:normal;font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--bone-3);opacity:.8}
+.tnav a.on,.tnav a:hover{color:var(--bone)}
+.tnav a.on span{color:var(--orange)}
+.tnav__bar{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--signature);transition:transform .5s cubic-bezier(.2,.7,.2,1),width .5s}
+/* chapters */
+.ch{padding:calc(var(--space)*.85) 0}
+.chh{display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,90px)}
+.chh__no{font-family:var(--f-surname);font-size:clamp(110px,16vw,240px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(245,243,238,.3)}
+.band .chh__no{-webkit-text-stroke-color:rgba(3,3,3,.22)}
+.chh h2{font-size:clamp(40px,6vw,92px);padding-bottom:10px;margin-top:12px}
+.h3{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(28px,3.2vw,46px);line-height:1.08;margin:14px 0 22px}
+.lead{margin-bottom:18px}
+.lead i{font-style:italic}
+/* zigzag beats with sticky media */
+.beat{display:grid;gap:34px;margin-bottom:clamp(70px,10vw,140px)}
+.beat__m figure{margin:0}
+@media (min-width:1000px){
+ .beat{grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+ .beat--flip .beat__t{order:2}
+ .beat__t{padding-top:20px;min-height:70vh}
+ .beat__stick{position:sticky;top:96px}
+}
+.ph{position:relative;overflow:hidden;border-radius:16px}
+.ph img{width:100%;height:auto;display:block}
+.beat__m .ph img{max-height:78vh;object-fit:cover}
+.ph figcaption{position:absolute;left:14px;bottom:12px;z-index:2;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone);padding:6px 10px;border-radius:999px;background:rgba(7,7,7,.6);backdrop-filter:blur(6px)}
+.stack{display:grid;gap:12px}
+/* timeline list */
+.tl{list-style:none;display:grid;gap:0;margin-top:8px}
+.tl li{display:grid;grid-template-columns:72px 1fr;gap:18px;padding:20px 0;border-top:1px solid rgba(245,243,238,.12)}
+.tl__y{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;color:var(--orange);padding-top:6px}
+.tl b{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:21px;line-height:1.2}
+.tl span{display:block;color:var(--bone-2);font-size:15.5px;margin-top:5px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0;margin-top:28px}
+.stats div{padding:20px 18px 20px 0;border-top:1px solid rgba(245,243,238,.14)}
+.stats b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(46px,5vw,76px);line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{display:block;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-2);margin-top:10px}
+/* progress */
+.prog{margin:0 0 clamp(70px,10vw,140px)}
+.prog__row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.prog__i img{aspect-ratio:3/4;object-fit:cover}
+.prog__note{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-3);margin-top:14px}
+@media (max-width:700px){.prog__row{grid-template-columns:repeat(3,1fr);gap:6px}.prog__i figcaption{font-size:8px;left:6px;bottom:6px;padding:4px 6px}}
+/* band (education) */
+.band{--bh:clamp(260px,30vw,440px);position:relative;isolation:isolate;color:var(--ink);background:url(assets/par-mani/img/band-d2p.webp) top center/100% var(--bh) no-repeat,url(assets/par-mani/img/band-p2d.webp) bottom center/100% var(--bh) no-repeat,#f9f8f4;padding:calc(var(--bh) + 10px) 0 !important}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g) repeat;background-size:var(--gs);opacity:.5;pointer-events:none}
+.band .mono{color:var(--oxblood)}
+.band .lead{color:var(--text-on-bone)}
+.band b{color:var(--ink)}
+.band .h3,.band h2{color:var(--ink)}
+.cred{list-style:none;display:grid;gap:0;margin-top:18px}
+.cred li{display:grid;grid-template-columns:70px 1fr;gap:18px;padding:18px 0;border-top:1px solid rgba(3,3,3,.13)}
+.cred__k{font-family:var(--f-surname);font-size:28px;line-height:1;color:var(--red)}
+.cred b{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:19px;line-height:1.2}
+.cred span{display:block;color:var(--mute-on-bone);font-size:15px;margin-top:4px}
+.sci{display:grid;gap:14px;margin-top:22px}
+.sci__c{background:#0b0a09;color:var(--bone);border-radius:16px;padding:26px 26px 28px;position:relative;overflow:hidden}
+.sci__c::after{content:"";position:absolute;inset:0;background:var(--g) repeat;background-size:var(--gs);opacity:.45;mix-blend-mode:overlay;pointer-events:none}
+.sci__c:nth-child(2){background:linear-gradient(130deg,#1c0806,#5a120c 60%,#8f2c1f)}
+.sci__n{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;color:var(--orange)}
+.sci__c b{display:block;color:var(--bone) !important;font-family:var(--f-display);text-transform:uppercase;font-size:22px;margin:10px 0 8px}
+.sci__c p{color:var(--bone-2);font-size:15px;line-height:1.55}
+@media (min-width:800px){.sci{grid-template-columns:repeat(4,1fr)}}
+/* coaching */
+.steps{list-style:none;display:grid;gap:10px;margin-top:22px}
+.steps li{padding:20px 22px;border-radius:14px;background:rgba(245,243,238,.04);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1);display:grid;grid-template-columns:56px 1fr;column-gap:12px}
+.steps__n{font-family:var(--f-surname);font-size:38px;line-height:1;grid-row:span 2;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps b{font-family:var(--f-display);text-transform:uppercase;font-size:20px}
+.steps p{color:var(--bone-2);font-size:15px}
+.clients{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.clients img{aspect-ratio:3/4;object-fit:cover}
+@media (min-width:1000px){.clients{grid-template-columns:repeat(6,1fr)}}
+/* philosophy */
+.princ{display:grid;gap:0;margin-top:18px}
+.princ div{padding:22px 0;border-top:1px solid rgba(245,243,238,.14);display:grid;grid-template-columns:52px 1fr;column-gap:16px}
+.princ__n{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;color:var(--orange);padding-top:8px;grid-row:span 2}
+.princ b{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(22px,2.2vw,30px);line-height:1.1}
+.princ p{color:var(--bone-2);margin-top:6px}
+.life{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.life img{aspect-ratio:4/5;object-fit:cover}
+@media (max-width:700px){.life{grid-template-columns:1fr 1fr}.life figure:last-child{grid-column:span 2}.life figure:last-child img{aspect-ratio:16/10}}
+.offer-h{font-size:clamp(36px,5vw,72px);margin-top:14px}
+.plans{display:grid;gap:14px;margin-top:40px}
+.plan{position:relative;padding:28px;border-radius:18px;background:rgba(245,243,238,.04);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1);display:flex;flex-direction:column;gap:10px}
+.plan h3{font-family:var(--f-display);text-transform:uppercase;font-size:26px}
+.plan .amt{font-family:var(--f-surname);font-size:44px;line-height:1}
+.plan .amt small{font-family:var(--f-body);font-size:14px;color:var(--bone-2);margin-left:6px}
+.plan p{color:var(--bone-2);font-size:15px;flex:1}
+.plan .mono{color:var(--bone-3)}
+.plan__l{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+.plan--rec{background:linear-gradient(180deg,#140807,#0b0908);box-shadow:inset 0 0 0 1px rgba(255,107,26,.35),0 40px 90px -40px rgba(200,40,28,.5)}
+.badge{position:absolute;top:22px;right:22px;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--orange);color:#0b0a09}
+@media (min-width:900px){.plans{grid-template-columns:repeat(4,1fr)}}
+.foot{padding:var(--space) 0 64px;text-align:center}
+.foot .tag{margin-top:26px;color:var(--bone-2);font-family:var(--f-display);text-transform:uppercase;letter-spacing:.06em;font-size:15px}
+
+/* ===== v4 ===== */
+/* hero with office photo */
+.hero4{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero4__bg{position:absolute;inset:0}
+.hero4__bg picture,.hero4__bg img{display:block;width:100%;height:100%}
+.hero4__bg img{object-fit:cover;object-position:100% 0%}
+.hero4__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,3,3,.85) 0%,rgba(3,3,3,.45) 32%,rgba(3,3,3,0) 55%),linear-gradient(180deg,rgba(3,3,3,.35) 0%,transparent 20%,transparent 62%,var(--ink) 100%)}
+.hero4__in{position:relative;z-index:2;padding:0 var(--gutter) 10vh;max-width:1240px;width:100%;margin:0 auto}
+.hero4 .first{font-family:var(--f-mono);font-weight:300;letter-spacing:.5em;text-transform:uppercase;font-size:clamp(12px,1.3vw,18px);color:var(--bone-2);margin-bottom:10px}
+.hero4 h1{font-family:var(--f-surname);font-weight:400;text-transform:uppercase;font-size:clamp(84px,15vw,230px);line-height:.82}
+.hero4 .role{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:14px;margin-top:20px;color:var(--orange)}
+.hero4 .lead{margin-top:16px;max-width:500px}
+@media (max-width:999px){.hero4__bg{bottom:auto;height:72svh}.hero4__bg img{object-position:82% 25%}.hero4__bg::after{background:linear-gradient(180deg,rgba(3,3,3,.3) 0%,transparent 25%,transparent 55%,var(--ink) 100%)}}
+/* chapter header */
+.chh__y{font-family:var(--f-mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--bone-3)}
+.chh__sub{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(18px,1.8vw,24px);letter-spacing:.02em;line-height:1.35;max-width:760px;margin:-40px 0 clamp(50px,6vw,90px);color:var(--bone-2)}
+.ch{padding:calc(var(--space)*.8) 0}
+/* light chapters with plan streak transitions */
+.lite{--bh:clamp(240px,26vw,400px);position:relative;isolation:isolate;color:var(--ink);background:url(assets/par-mani/img/band-d2p.webp) top center/100% var(--bh) no-repeat,url(assets/par-mani/img/band-p2d.webp) bottom center/100% var(--bh) no-repeat,#f9f8f4;padding:calc(var(--bh) + 20px) 0 calc(var(--bh) + 20px)}
+.lite::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g) repeat;background-size:var(--gs);opacity:.5;pointer-events:none}
+.lite .lead{color:var(--text-on-bone)}
+.lite b{color:var(--ink)}
+.lite .h3,.lite h2,.lite .bw{color:var(--ink)}
+.lite .chh__no{-webkit-text-stroke-color:rgba(3,3,3,.22)}
+.lite .chh__y{color:var(--oxblood)}
+.lite .chh__sub{color:var(--mute-on-bone)}
+.lite .tl li{border-top-color:rgba(3,3,3,.13)}
+.lite .tl span{color:var(--mute-on-bone)}
+.lite .tl__y{color:var(--red)}
+.lite .stats div{border-top-color:rgba(3,3,3,.14)}
+.lite .stats b{background:linear-gradient(180deg,#ff6b1a,#c8281c 55%,#5a120c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lite .stats span{color:var(--oxblood)}
+.lite .princ div{border-top-color:rgba(3,3,3,.14)}
+.lite .princ p{color:var(--mute-on-bone)}
+.lite .princ__n{color:var(--red)}
+.lite .prog__note{color:var(--mute-on-bone)}
+.beat__t .h3:not(:first-child){margin-top:56px}
+/* image pair */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:clamp(70px,9vw,120px)}
+.pair img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.pair figure:first-child img{object-position:50% 40%}
+@media (min-width:1000px){.pair img{aspect-ratio:4/3}}
+/* RSU: never cut the head */
+.ph--top img,.beat__m .ph img{object-position:50% 12%}
+/* big words */
+.bw{font-family:var(--f-surname);font-weight:400;text-transform:uppercase;font-size:clamp(84px,11vw,176px);line-height:.86;letter-spacing:.01em;margin-bottom:22px}
+/* gallery */
+.gal{columns:2;column-gap:12px}
+.gal__i{break-inside:avoid;margin:0 0 12px}
+@media (min-width:900px){.gal{columns:3}}
+/* clients intro */
+.cl-intro{margin-top:20px;max-width:720px}
+/* philosophy header */
+.phh{margin-bottom:clamp(50px,7vw,100px)}
+.phh .chh__no{display:block;font-size:clamp(110px,16vw,240px)}
+.phh__t{font-size:clamp(48px,8vw,128px);line-height:.98;margin-top:10px}
+.grad-dark{background:linear-gradient(90deg,#5a120c,#c8281c 40%,#ff6b1a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.phh__s{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(20px,2.2vw,30px);line-height:1.3;margin-top:22px;color:var(--mute-on-bone)}
+.life{grid-template-columns:repeat(2,1fr)}
+@media (min-width:900px){.life{grid-template-columns:repeat(4,1fr)}}
+/* offer */
+.offer{padding:calc(var(--space)*.7) 0 calc(var(--space)*.4)}
+.offer .lead{margin-top:16px}
+
+/* ===== v5 ===== */
+/* plain digits everywhere: labels in Oswald (IBM Plex Mono has a dotted zero); KRISTERS keeps Plex Mono */
+:root{--f-mono:Oswald,"Arial Narrow",sans-serif;--seam:#170705}
+.lock__first{font-family:"IBM Plex Mono",ui-monospace,monospace!important}
+body::after{opacity:.15}
+.ph figcaption{font-size:11px;letter-spacing:.16em;font-weight:500}
+.tnav a span{font-size:12px;letter-spacing:.06em;font-weight:500}
+.tnav a i{font-size:11px;letter-spacing:.12em}
+.stats span,.tl__y,.prog__note,.plan__l{font-size:12px;letter-spacing:.14em;font-weight:500}
+.tl__y{font-size:14px;letter-spacing:.06em;padding-top:2px}
+
+/* ---------- hero: bench photo, washed out, grain ---------- */
+.hero5{position:relative;min-height:min(100svh,980px);display:flex;align-items:center;overflow:hidden;background:var(--ink)}
+.hero5__img{position:absolute;right:0;top:0;bottom:0;width:min(60vw,1000px)}
+.hero5__img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%),linear-gradient(180deg,#000 74%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%),linear-gradient(180deg,#000 74%,transparent 100%);mask-composite:intersect}
+.hero5__img img{width:100%;height:100%;object-fit:cover;object-position:62% 38%;filter:contrast(.86) saturate(.8) brightness(1.07) sepia(.06)}
+.hero5__img::after{content:"";position:absolute;inset:0;background:var(--g) repeat;background-size:110px;opacity:.45;mix-blend-mode:overlay;pointer-events:none}
+.hero5__in{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:clamp(110px,14vh,160px) var(--gutter) clamp(80px,10vh,120px)}
+.hero5__lock{--s:clamp(84px,12.5vw,196px)}
+.hero5__lock .lock__first{color:var(--bone-2)}
+.hero5__role{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:clamp(14px,1.2vw,17px);color:var(--orange);margin:clamp(22px,3vh,34px) 0 18px}
+.hero5 .lead{max-width:470px;margin-bottom:12px;color:var(--bone-2)}
+.hero5__facts{list-style:none;display:flex;gap:clamp(22px,3vw,44px);margin-top:28px;padding-top:22px;border-top:1px solid rgba(245,243,238,.14);max-width:470px}
+.hero5__facts b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(34px,3.2vw,46px);line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero5__facts span{display:block;font-family:var(--f-display);text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--bone-3);margin-top:8px}
+@media (max-width:999px){
+ .hero5{display:block;min-height:0}
+ .hero5__img{position:relative;width:100%;height:76svh;max-height:640px}
+ .hero5__img{-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+ .hero5__img img{object-position:58% 30%}
+ .hero5__in{margin-top:-22svh;padding-top:0;padding-bottom:70px}
+ .hero5__lock{--s:clamp(70px,22vw,140px)}
+}
+
+/* ---------- chapter header: number and text side by side, text centred on the number ---------- */
+.chh{display:flex;align-items:center;flex-wrap:nowrap;gap:clamp(16px,2.6vw,40px);margin-bottom:clamp(44px,6vw,90px)}
+.chh__no{flex:none;font-size:clamp(84px,14vw,220px);line-height:.78;padding-top:.04em}
+.chh__txt{min-width:0}
+.chh__y{font-family:var(--f-display);font-weight:500;font-size:clamp(12px,1vw,14px);letter-spacing:.22em;text-transform:uppercase;color:var(--bone-3);margin-bottom:12px}
+.chh h2{font-size:clamp(30px,5.2vw,84px);line-height:1.02;padding:0;margin:0}
+.chh__sub{margin:calc(clamp(44px,6vw,90px)*-.45) 0 clamp(50px,6vw,90px)}
+.chh--big h2{font-size:clamp(36px,7vw,118px);line-height:.98}
+.chh--big + .chh__sub{font-size:clamp(20px,2.2vw,30px)}
+@media (max-width:600px){.chh__y{margin-bottom:6px;font-size:11px}}
+
+/* ---------- transitions: one continuous gradient, one global grain, no hard line ---------- */
+.lite::before{display:none!important}
+.ch.dark{position:relative;background:linear-gradient(180deg,var(--seam) 0,#0e0504 16vh,#070303 32vh,var(--ink) 50vh,var(--ink) 100%)}
+.lite{--bh:clamp(300px,36vw,560px);padding:calc(var(--bh)*.92) 0 calc(var(--bh)*.92)!important;
+ background:linear-gradient(180deg,
+  var(--ink) 0,#0d0403 calc(var(--bh)*.08),#200806 calc(var(--bh)*.18),#3f0f09 calc(var(--bh)*.28),#6a1a0e calc(var(--bh)*.37),#9a2715 calc(var(--bh)*.45),#c93a1d calc(var(--bh)*.52),#e8602a calc(var(--bh)*.59),#f4874a calc(var(--bh)*.65),#f6aa7c calc(var(--bh)*.72),#f6c8aa calc(var(--bh)*.80),#f4ddcd calc(var(--bh)*.88),#f5ebe2 calc(var(--bh)*.94),#f5f3ee var(--bh),
+  #f5f3ee calc(100% - var(--bh)),
+  #f5ebe2 calc(100% - var(--bh)*.94),#f4ddcd calc(100% - var(--bh)*.88),#f6c8aa calc(100% - var(--bh)*.80),#f6aa7c calc(100% - var(--bh)*.72),#f4874a calc(100% - var(--bh)*.65),#e8602a calc(100% - var(--bh)*.59),#c93a1d calc(100% - var(--bh)*.52),#9a2715 calc(100% - var(--bh)*.45),#6a1a0e calc(100% - var(--bh)*.37),#3f0f09 calc(100% - var(--bh)*.28),#250a07 calc(100% - var(--bh)*.16),var(--seam) 100%)!important}
+.lite .chh__y{color:var(--oxblood)}
+.lite .chh__no{-webkit-text-stroke-color:rgba(3,3,3,.24)}
+
+/* ---------- beats ---------- */
+@media (min-width:1000px){
+ .beat--short .beat__t{min-height:0}
+ .beat--wide{grid-template-columns:.8fr 1.2fr}
+ .beat--wide.beat--flip{grid-template-columns:1.2fr .8fr}
+}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo .ph img{aspect-ratio:3/4;object-fit:cover;max-height:none}
+.beat__stick > .ph + .ph{margin-top:12px}
+
+/* feature card: pro seasons over a dark photo with grain */
+.feat{position:relative;overflow:hidden;border-radius:22px;min-height:clamp(440px,48vw,620px);display:flex;align-items:flex-end;isolation:isolate;margin-bottom:clamp(20px,4vw,40px)}
+.feat__bg{position:absolute;inset:0;z-index:-2;background:var(--img) 60% 30%/cover no-repeat;filter:saturate(.75) contrast(1.05)}
+.feat::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,3,3,.94) 0%,rgba(6,3,3,.78) 42%,rgba(6,3,3,.35) 75%,rgba(6,3,3,.55) 100%),linear-gradient(0deg,rgba(6,3,3,.85),transparent 60%)}
+.feat::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--g) repeat;background-size:110px;opacity:.5;mix-blend-mode:overlay}
+.feat__in{padding:clamp(28px,5vw,64px);max-width:720px;color:var(--bone)}
+.lite .feat .h3{color:var(--bone)}
+.lite .feat .lead{color:var(--bone-2)}
+.lite .feat .stats div{border-top-color:rgba(245,243,238,.16)}
+.lite .feat .stats b{background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lite .feat .stats span{color:var(--bone-2)}
+
+/* functional image: body centred */
+.beat__m .ph img[src*="form-func"]{object-position:50% 30%}
+/* RSU: whole head, never zoomed */
+.ph--full img{max-height:none!important;object-fit:contain!important;aspect-ratio:auto}
+
+/* ---------- HYROX / IRONMAN collages ---------- */
+.bw{font-size:clamp(72px,8.6vw,138px)}
+.hx{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hx__main{grid-column:1/-1}
+.hx__main img{aspect-ratio:4/3!important;object-fit:cover;object-position:50% 22%;max-height:none!important}
+.hx__s img{aspect-ratio:1/1;object-fit:cover;max-height:none!important}
+.imx{display:grid;gap:10px}
+.imx__top{position:relative}
+.imx__fin img{aspect-ratio:16/10;object-fit:cover;object-position:62% 40%;max-height:none!important}
+.imx__medal{position:absolute!important;right:-14px;bottom:-60px;width:34%;border-radius:14px;box-shadow:0 0 0 5px var(--bone),0 24px 50px -18px rgba(0,0,0,.6);z-index:2}
+.imx__medal img{aspect-ratio:3/4;object-fit:cover;object-position:50% 100%;max-height:none!important}
+.imx__row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px;width:calc(66% - 10px)}
+.imx__row img{aspect-ratio:4/5;object-fit:cover;max-height:none!important}
+@media (max-width:700px){.imx__row{width:100%;margin-top:52px}.imx__medal{width:36%;right:6px}}
+.stats--4{grid-template-columns:repeat(2,1fr)}
+@media (min-width:1300px){.stats--4{grid-template-columns:repeat(4,1fr)}}
+.stats--4 b{font-size:clamp(38px,3.6vw,58px)}
+
+/* ---------- gallery: fixed 3 x 2 ---------- */
+.gal{columns:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.gal__i{margin:0}
+.gal__i img{aspect-ratio:4/5;object-fit:cover}
+@media (min-width:900px){.gal{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- science: big blended photo + 4 principles in the corner ---------- */
+.blend{position:relative;border-radius:24px;overflow:hidden;isolation:isolate;min-height:clamp(560px,56vw,760px);display:flex;align-items:flex-end;margin-top:clamp(20px,4vw,50px)}
+.blend{background:#0b0706}
+.blend img{position:absolute;right:0;top:0;width:66%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-2;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%);mask-image:linear-gradient(90deg,transparent 0%,#000 38%)}
+.blend::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 70% at 18% 90%,rgba(200,40,28,.22),transparent 70%),linear-gradient(0deg,rgba(8,4,3,.55),transparent 40%)}
+.blend::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--g) repeat;background-size:110px;opacity:.45;mix-blend-mode:overlay}
+.blend__card{padding:clamp(26px,4vw,54px);max-width:640px;color:var(--bone)}
+.lite .blend .h3{color:var(--bone);margin-top:0}
+.sci4{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px}
+.sci4 div{border-top:1px solid rgba(245,243,238,.18);padding-top:14px}
+.sci4__n{font-family:var(--f-surname);font-size:24px;line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lite .sci4 b{display:block;color:var(--bone);font-family:var(--f-display);text-transform:uppercase;font-size:clamp(16px,1.4vw,20px);margin:8px 0 6px;line-height:1.15}
+.sci4 p{color:var(--bone-2);font-size:14.5px;line-height:1.5}
+.blend__cap{position:absolute;right:16px;top:16px;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.16em;font-size:11px;color:var(--bone);padding:6px 10px;border-radius:999px;background:rgba(7,7,7,.55);backdrop-filter:blur(6px)}
+@media (max-width:760px){.blend{min-height:0;display:block}.blend img{position:relative;width:100%;height:auto;aspect-ratio:4/3;z-index:0;-webkit-mask-image:none;mask-image:none}.blend::before{background:linear-gradient(180deg,transparent 30%,rgba(8,4,3,.95) 55%)}.blend__card{position:relative;margin-top:-80px;z-index:1}.sci4{grid-template-columns:1fr}}
+
+/* ---------- coaching ---------- */
+.steps li{grid-template-columns:60px 1fr}
+.steps p{line-height:1.55}
+.cl-intro{max-width:760px;margin:clamp(30px,5vw,60px) 0 0}
+
+/* ---------- philosophy ---------- */
+.lifeh{max-width:720px;margin-bottom:22px}
+.lifeh .h3{margin-bottom:12px}
+
+/* ---------- offer ---------- */
+.offer{position:relative;padding:clamp(120px,16vh,180px) 0 calc(clamp(260px,30vw,440px) + 40px)!important;
+ background:linear-gradient(180deg,var(--seam) 0,#0e0504 16vh,var(--ink) 40vh,var(--ink) calc(100% - clamp(260px,30vw,440px)),#200806 calc(100% - clamp(260px,30vw,440px)*.78),#6a1a0e calc(100% - clamp(260px,30vw,440px)*.6),#c93a1d calc(100% - clamp(260px,30vw,440px)*.46),#f4874a calc(100% - clamp(260px,30vw,440px)*.33),#f6c8aa calc(100% - clamp(260px,30vw,440px)*.18),#f5f3ee 100%)}
+.offer-h{font-size:clamp(48px,8vw,128px);line-height:.95}
+.offer-q{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(20px,2.4vw,32px);letter-spacing:.02em;margin-top:18px;color:var(--bone)}
+.offer .lead{color:var(--bone-2)}
+.plans{gap:16px;margin-top:44px}
+.plan{padding:0;overflow:hidden;gap:0;background:linear-gradient(180deg,#151110,#0b0908);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1)}
+.plan__img{position:relative;aspect-ratio:4/3;overflow:hidden}
+.plan__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.plan:hover .plan__img img{transform:scale(1.04)}
+.plan__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(11,9,8,.9)),var(--g) repeat;background-size:auto,110px;mix-blend-mode:normal}
+.plan__k{position:absolute;left:16px;top:16px;z-index:2;font-family:var(--f-display);font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:11px;padding:6px 10px;border-radius:999px;background:var(--bone);color:var(--ink)}
+.plan__b{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.plan h3{font-size:28px;line-height:1.05}
+.plan .amt{font-size:52px;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.plan .amt small{-webkit-text-fill-color:var(--bone-2)}
+.plan p{color:var(--bone-2);font-size:15px;line-height:1.55}
+.plan__l{display:inline-flex;align-items:center;gap:8px;color:var(--orange)}
+.plan__l svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.plan--rec{background:linear-gradient(160deg,#3a0d08 0%,#5a120c 40%,#8f2414 100%);box-shadow:inset 0 0 0 1px rgba(255,107,26,.45),0 50px 100px -40px rgba(200,40,28,.65)}
+.plan--rec .plan__img::after{background:linear-gradient(180deg,transparent 40%,rgba(58,13,8,.95)),var(--g) repeat;background-size:auto,110px}
+.plan--rec p{color:#f1d9cc}
+.plan--rec .amt{background:linear-gradient(180deg,#fff,#f6ceb4 50%,#ff9a52);-webkit-background-clip:text;background-clip:text;color:transparent}
+.badge{top:16px;right:16px;z-index:2}
+.offer .principle-it{margin-top:clamp(60px,8vw,110px);text-align:center;font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(20px,2.4vw,32px);color:var(--bone-2)}
+
+/* ---------- footer like ansoneri.com, with the KRISTERS / ANSONS lockup ---------- */
+.foot5{background:#f5f3ee;color:#5f5951;padding:clamp(30px,5vh,60px) 0 max(36px,env(safe-area-inset-bottom,0px));text-align:center}
+.foot5__lock{--s:clamp(44px,6vw,72px);align-items:flex-start}
+.foot5__lock .lock__first{color:#5f5951}
+.foot5__lock .lock__name{color:#1b1917}
+.foot5__line{height:2px;max-width:420px;margin:24px auto 22px;border-radius:2px;background:var(--signature)}
+.foot5__row{display:flex;flex-direction:column;align-items:center;gap:18px;font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:12px}
+.foot5__social{display:inline-flex;align-items:center;gap:16px}
+.foot5__social a{color:inherit}
+.foot5__social a:first-child{margin-right:6px}
+.foot5__ico{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(46,42,38,.28)}
+.foot5__ico svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.foot5__copy{margin-top:28px;font-family:var(--f-display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+
+/* ===== v6 ===== */
+@property --oa{syntax:"<angle>";inherits:false;initial-value:0deg}
+:root{--seam:#0c0a08;--gf:url(assets/par-mani/img/grain-film.png)}
+
+/* ---------- lockup exactly as on ansoneri.com (KRISTERS = 0.205 x surname) ---------- */
+.kl{--ka-size:36px;display:inline-flex;flex-direction:column;align-items:flex-start;line-height:1;color:var(--bone)}
+.kl__first{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:300;font-size:max(calc(var(--ka-size)*.205),8px);line-height:.75;letter-spacing:.37em;margin-right:-.37em;margin-left:calc(var(--ka-size)*.133);text-transform:uppercase;color:var(--bone-2);margin-bottom:calc(var(--ka-size)*.15)}
+.kl__last{font-family:var(--f-surname);font-weight:400;font-size:var(--ka-size);line-height:.86;text-transform:uppercase;white-space:nowrap;display:inline-block;transform:scaleX(1.17);transform-origin:0 0;margin-right:.52em}
+.kl__sq{display:inline-block;width:.1045em;height:.122em;margin-left:.045em;background:var(--orange);vertical-align:baseline}
+.hero6__lock{--ka-size:clamp(84px,11.5vw,184px);margin-bottom:clamp(26px,3.4vh,40px)}
+
+/* ---------- headings: Latvian diacritics need air between lines ---------- */
+.chh h2{line-height:1.14!important;padding-bottom:.04em}
+.chh--big h2{line-height:1.08!important}
+.h3{line-height:1.16}
+.offer-h{line-height:1.05!important}
+.chh{margin-bottom:clamp(50px,6.5vw,100px)}
+.chh__no{line-height:.8}
+
+/* ---------- grain like ansoneri.com on every ground ---------- */
+.ch.dark{background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,var(--seam) 0,#080706 18vh,#050404 32vh,var(--ink) 46vh,var(--ink) 100%)!important}
+/* previous streak transitions, ends locked to the section colours so nothing shows a line */
+.lite{--bh:clamp(320px,38vw,600px);padding:calc(var(--bh)*.96) 0 calc(var(--bh)*.9)!important;
+ background:var(--gf) 0 0/128px repeat,url(assets/par-mani/img/band6-d2p.webp) top center/100% var(--bh) no-repeat,url(assets/par-mani/img/band6-p2d.webp) bottom center/100% var(--bh) no-repeat,#f5f3ee!important}
+.ch .wrap>:last-child{margin-bottom:0!important}
+.ch.dark{padding-bottom:clamp(90px,11vw,150px)!important}
+
+/* ---------- hero ---------- */
+.hero5 .lead{max-width:500px}
+.hero5__facts{max-width:500px}
+
+/* ---------- cycling ---------- */
+.teams{list-style:none;margin:22px 0 6px;display:grid;gap:0}
+.teams li{display:grid;grid-template-columns:minmax(0,1fr);padding:12px 0;border-top:1px solid rgba(245,243,238,.16)}
+.teams b{font-family:var(--f-display);text-transform:uppercase;font-size:18px;letter-spacing:.02em;color:var(--bone)}
+.teams span{color:var(--bone-2);font-size:14.5px;margin-top:2px}
+@media (min-width:800px){.teams li{grid-template-columns:260px 1fr;align-items:baseline;gap:16px}}
+
+/* ---------- fitness ---------- */
+.prog{margin-top:calc(clamp(70px,10vw,140px)*-.45)}
+.prog__f{margin:0}
+.prog__f figcaption{margin-top:14px;padding-right:6px}
+.prog__f figcaption b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(28px,2.6vw,38px);line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.prog__f figcaption span{display:block;margin-top:8px;font-size:14.5px;line-height:1.5;color:var(--bone-2)}
+@media (max-width:700px){.prog__f figcaption span{font-size:12.5px}}
+.ticks{list-style:none;margin-top:22px;display:grid;gap:10px}
+.ticks li{position:relative;padding-left:22px;font-size:16px;line-height:1.55;color:var(--bone-2)}
+.ticks li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--orange)}
+.beat__m .ph img[style*="aspect-ratio:auto"]{aspect-ratio:auto!important}
+
+/* ---------- HYROX: main + four stations ---------- */
+.hx{grid-template-columns:repeat(4,1fr)!important}
+.hx__s img{aspect-ratio:2/3!important;object-fit:cover}
+@media (max-width:700px){.hx{grid-template-columns:repeat(2,1fr)!important}}
+
+/* ---------- outside sport: plain body text ---------- */
+.intro{max-width:780px;margin:calc(clamp(50px,6.5vw,100px)*-.4) 0 clamp(40px,5vw,70px)}
+
+/* ---------- science ---------- */
+@media (min-width:1000px){.beat--tight{gap:48px;margin-bottom:clamp(56px,7vw,100px)}}
+.blend__card .h3{line-height:1.12}
+
+/* ---------- coaching ---------- */
+.stats b small{font-size:.55em;letter-spacing:.01em}
+
+/* ---------- philosophy: photo on the right that dissolves into the page ---------- */
+.pblend{position:relative;min-height:clamp(620px,62vw,820px);display:flex;align-items:center;margin-bottom:clamp(60px,8vw,110px)}
+.pblend img{position:absolute;right:0;top:0;width:60%;height:100%;object-fit:cover;object-position:52% 40%;border-radius:0;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 22%,#000 46%),linear-gradient(180deg,transparent 0,#000 12%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 22%,#000 46%),linear-gradient(180deg,transparent 0,#000 12%,#000 86%,transparent 100%);mask-composite:intersect}
+.pblend__t{position:relative;z-index:1;max-width:560px}
+.pblend__t .lead{margin-bottom:14px}
+.princ6{display:grid;gap:0;margin-top:26px}
+.princ6>div{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:start;padding:20px 0;border-top:1px solid rgba(3,3,3,.13)}
+.princ6__n{font-family:var(--f-surname);font-size:56px;line-height:.9;background:linear-gradient(180deg,#ff6b1a,#c8281c 60%,#5a120c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.princ6 b{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:21px;line-height:1.2;color:var(--ink)}
+.princ6 p{margin-top:6px;font-size:15.5px;line-height:1.55;color:var(--mute-on-bone)}
+@media (max-width:899px){.pblend{display:block;min-height:0}.pblend img{position:relative;width:100%;height:auto;aspect-ratio:4/5;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}.pblend__t{margin-top:-60px}}
+
+/* ---------- offer ---------- */
+.offer{--bh:clamp(320px,38vw,600px);padding:clamp(120px,16vh,180px) 0 calc(var(--bh) + 30px)!important;
+ background:var(--gf) 0 0/128px repeat,url(assets/par-mani/img/band6-d2p.webp) bottom center/100% var(--bh) no-repeat,linear-gradient(180deg,var(--seam) 0,#070605 16vh,var(--ink) 36vh,var(--ink) 100%)!important}
+.offer-sub{max-width:620px}
+.plan__img img{filter:brightness(.58) saturate(.8) contrast(1.06)}
+.plan__img::after{background:linear-gradient(180deg,rgba(11,9,8,.15) 0%,transparent 35%,rgba(11,9,8,.92)),var(--gf) repeat!important;background-size:auto,128px!important}
+.plan--rec{position:relative;background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,#17120f,#050505 55%)!important;box-shadow:0 0 0 1px rgba(255,107,26,.18),0 40px 120px -30px rgba(255,107,26,.42),0 0 90px -20px rgba(200,40,28,.35)!important}
+.plan--rec .plan__img::after{background:linear-gradient(180deg,transparent 35%,rgba(10,8,7,.96)),var(--gf) repeat!important;background-size:auto,128px!important}
+.plan--rec p{color:var(--bone-2)}
+.plan--rec .amt{font-size:64px;background:linear-gradient(180deg,#f5f3ee 30%,#ff6b1a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.o-orbit{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:4}
+.o-band{position:absolute;inset:0;border-radius:inherit;padding:2.5px;background:conic-gradient(from var(--oa),transparent 0 50%,rgba(255,107,26,0) 52%,rgba(255,107,26,.85) 72%,#ff6b1a 84%,#fff1e2 92%,transparent 97%);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:o-orbit 8s linear infinite}
+@keyframes o-orbit{to{--oa:360deg}}
+@media (prefers-reduced-motion:reduce){.o-band{animation:none;--oa:200deg}}
+.close6{margin-top:clamp(90px,11vw,150px);display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center}
+.close6__q{font-family:var(--f-surname);text-transform:uppercase;font-size:clamp(36px,5vw,88px);line-height:1.2;letter-spacing:.045em;word-spacing:.08em;color:var(--bone)}
+
+/* ---------- footer: one lockup, ANSONS centred, line follows it ---------- */
+.foot5{text-align:center}
+.foot6__lock{display:inline-flex;flex-direction:column;align-items:stretch}
+.foot6__kl{--ka-size:clamp(56px,7vw,88px);color:#1b1917}
+.foot6__kl .kl__first{color:#6a645c}
+.foot6__lock .foot5__line{max-width:none;width:100%;margin:22px 0 26px}
+
+.gk{background:linear-gradient(90deg,#e4432a 0%,#ff6b1a 45%,#f6ceb4 85%,#f5f3ee 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.04em}
+@media (min-width:900px){.pblend img{width:55%!important}}
+.pblend__t{max-width:500px}
+
+/* ===== v7 ===== */
+/* hero: more air, softer and longer fade, a touch more contrast, finer grain */
+.hero6__lock{margin-bottom:clamp(40px,5.5vh,64px)!important}
+.hero5__img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.06) 8%,rgba(0,0,0,.2) 17%,rgba(0,0,0,.42) 27%,rgba(0,0,0,.68) 38%,rgba(0,0,0,.88) 50%,#000 62%),linear-gradient(180deg,#000 70%,rgba(0,0,0,.6) 86%,transparent 100%)!important;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.06) 8%,rgba(0,0,0,.2) 17%,rgba(0,0,0,.42) 27%,rgba(0,0,0,.68) 38%,rgba(0,0,0,.88) 50%,#000 62%),linear-gradient(180deg,#000 70%,rgba(0,0,0,.6) 86%,transparent 100%)!important}
+.hero5__img{width:min(68vw,1120px)!important}
+.hero5__img img{filter:contrast(1.1) brightness(.84) saturate(.84)!important}
+.hero5__img::after{background-size:64px!important;opacity:.28!important}
+@media (max-width:999px){.hero5__img{width:100%!important;-webkit-mask-image:linear-gradient(180deg,#000 50%,rgba(0,0,0,.5) 75%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 50%,rgba(0,0,0,.5) 75%,transparent 100%)!important}}
+.ul{background:linear-gradient(90deg,#c8281c,#ff6b1a) 0 100%/100% 2px no-repeat;padding-bottom:1px;color:var(--bone)}
+.hl{background:linear-gradient(90deg,#e4432a,#ff6b1a 60%,#f6ceb4);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;position:relative}
+.hl::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,#c8281c,#ff6b1a)}
+.hero7__words{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px}
+.hero7__words li{font-family:var(--f-surname);text-transform:uppercase;font-size:clamp(26px,2.4vw,36px);line-height:1;letter-spacing:.02em;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* nav: off screen at the start, slides in after the hero; line fills as you scroll */
+.tnav{position:fixed!important;top:0;left:0;right:0;transform:translateY(-110%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.tnav.show{transform:none}
+.tnav__bar{transition:width .12s linear!important}
+
+/* beats whose pictures match the text block: heading at the picture top, text end at the picture bottom */
+.beat__t>:first-child,.beat__t>.h3:first-child{margin-top:0!important}
+@media (min-width:1000px){
+ .beat--fit{align-items:stretch!important;margin-bottom:clamp(50px,6vw,90px)}
+ .beat--fit .beat__m,.beat--fit .beat__stick{height:100%;position:static}
+ .beat--fit .duo{height:100%}
+ .beat--fit .duo .ph,.beat--fit .stack .ph{height:100%;margin:0}
+ .beat--fit .duo img,.beat--fit .stack img{height:100%;max-height:none!important;aspect-ratio:auto!important;object-fit:cover}
+ .beat--fit .stack{height:100%;display:grid;grid-template-rows:1.25fr 1fr;gap:12px}
+}
+.stack{display:grid;gap:12px}
+.lite .tl li{border-top-color:rgba(3,3,3,.12);padding:12px 0;grid-template-columns:96px 1fr}
+.lite .tl b{font-size:18px}
+.lite .tl span{font-size:14.5px;margin-top:2px}
+.tl span:empty{display:none}
+.lite .tl__y{font-size:13px;letter-spacing:.04em;color:var(--red);padding-top:3px}
+
+/* pro seasons card: the shadow reaches past the middle, the right side stays bright */
+.feat::before{background:linear-gradient(90deg,rgba(6,3,3,.96) 0%,rgba(6,3,3,.9) 38%,rgba(6,3,3,.6) 56%,rgba(6,3,3,.12) 76%,rgba(6,3,3,0) 100%),linear-gradient(0deg,rgba(6,3,3,.6),transparent 50%)!important}
+.feat__bg{background-position:75% 30%!important}
+.feat__in{max-width:640px}
+.feat .lead{margin-bottom:10px}
+.lite{padding-bottom:calc(var(--bh)*.76)!important}
+
+/* HYROX main: whole body, Lemon Gym at the top */
+.hx__main img{aspect-ratio:3/4!important;object-position:50% 0!important}
+@media (min-width:1000px){.hx{grid-template-columns:repeat(4,1fr)!important}.hx__main{grid-column:1/-1}}
+
+/* IRONMAN: legs with their times under the pictures, total under the medal */
+.imx__row{width:100%!important;grid-template-columns:1fr 1fr 1fr .95fr!important;align-items:start;gap:12px!important;margin-top:12px!important}
+.imx__leg{margin:0}
+.imx__leg img{aspect-ratio:4/5;object-fit:cover;max-height:none!important}
+.imx__leg figcaption,.imx__tot{margin-top:10px}
+.imx__leg figcaption b,.imx__tot b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(28px,2.6vw,40px);line-height:1;background:linear-gradient(180deg,#ff6b1a,#c8281c 55%,#5a120c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.imx__leg figcaption span,.imx__tot span{display:block;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:11.5px;color:var(--mute-on-bone);margin-top:6px}
+.imx__tot{align-self:end;text-align:right;padding-top:80px}
+.imx__tot b{font-size:clamp(40px,3.8vw,60px)}
+.imx__medal{width:30%!important;right:0!important;bottom:-70px!important}
+
+/* outside sport: number where the dark begins */
+.ch.dark{padding-top:clamp(54px,6vw,90px)!important}
+
+/* science */
+.ph--rsu{max-width:330px;margin:0 auto!important}
+.ph--rsu img{width:100%;height:auto}
+.blend{background:url(assets/par-mani/img/streak-dark.webp) center/cover no-repeat,#0b0706!important;align-items:flex-start!important}
+.blend img{width:62%!important;object-position:70% 30%!important;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 16%,rgba(0,0,0,.7) 34%,#000 52%)!important;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 16%,rgba(0,0,0,.7) 34%,#000 52%)!important}
+.blend::before{background:linear-gradient(0deg,rgba(8,4,3,.5),transparent 35%)!important}
+.blend__card{padding-top:clamp(40px,5vw,70px)!important}
+.sci4 div{border-top:0!important;padding-top:4px!important}
+
+/* coaching: four steps in one row under the intro */
+.steps--row{grid-template-columns:repeat(4,1fr);gap:12px;margin:-30px 0 clamp(60px,8vw,110px)}
+.steps--row li{grid-template-columns:1fr;row-gap:8px}
+.steps--row .steps__n{font-family:var(--f-surname);font-size:44px;line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:999px){.steps--row{grid-template-columns:1fr 1fr;margin-top:0}}
+@media (max-width:560px){.steps--row{grid-template-columns:1fr}}
+.stats b small{font-size:.72em!important;font-weight:700}
+
+/* philosophy: picture fades on both sides, grain, he stands at two thirds */
+.pblend img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 22%,#000 44%,#000 82%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 86%,transparent 100%)!important;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 22%,#000 44%,#000 82%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 86%,transparent 100%)!important;object-position:50% 40%!important}
+.pblend::after{content:"";position:absolute;right:0;top:0;width:55%;height:100%;background:var(--gf) 0 0/96px repeat;opacity:.5;mix-blend-mode:multiply;pointer-events:none}
+@media (max-width:899px){.pblend::after{display:none}}
+
+/* offer: cards like ansoneri.com, with pictures */
+.offer7{display:grid;grid-template-columns:1fr 1fr 1.25fr 1fr;gap:20px;align-items:center;margin-top:50px}
+.oc{--c:255,107,26;position:relative;border-radius:16px;overflow:hidden;background:var(--gf) 0 0/128px repeat,rgba(3,3,3,.9);box-shadow:inset 0 0 0 1px rgba(var(--c),.22),0 30px 60px -30px rgba(0,0,0,.9);display:flex;flex-direction:column}
+.oc--plan{--c:245,243,238}.oc--call{--c:214,52,34}
+.oc__img{position:relative;aspect-ratio:16/10;overflow:hidden}
+.oc__img img{width:100%;height:100%;object-fit:cover;filter:brightness(.55) saturate(.8) contrast(1.06)}
+.oc__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(5,5,5,.96)),var(--gf) repeat;background-size:auto,128px}
+.oc__b{position:relative;padding:22px 26px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
+.oc__b::before{content:"";position:absolute;left:26px;right:26px;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--c),.9),transparent)}
+.oc h3{font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.06em;font-size:20px;color:#ff6b1a}
+.oc--call h3{color:#d63422}
+.oc__price{font-family:var(--f-display);font-weight:700;font-size:52px;line-height:1;color:var(--bone)}
+.oc__price .cur{font-size:.5em;vertical-align:.7em;margin-left:3px;color:#ff6b1a}
+.oc--call .oc__price .cur{color:#d63422}
+.oc__price small{font-family:var(--f-display);font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-3);margin-left:10px}
+.oc p{color:var(--bone);font-size:15px;line-height:1.55}
+.oc__feats{list-style:none;display:flex;flex-direction:column;gap:9px;padding-top:14px;border-top:1px solid rgba(245,243,238,.1)}
+.oc__feats li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.5;color:#e9e6e0}
+.oc__feats li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:#ff6b1a}
+.oc--call .oc__feats li::before{background:#a8231a}
+.oc__btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:12px;padding:16px;border-radius:8px;background:#050505;box-shadow:inset 0 0 0 1px rgba(245,243,238,.18);font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.24em;font-size:12px;color:var(--bone);transition:box-shadow .3s}
+.oc__btn:hover{box-shadow:inset 0 0 0 1px rgba(255,107,26,.7)}
+.oc__btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.oc--mentor{background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,#17120f,#050505 55%);box-shadow:inset 0 0 0 1px rgba(255,107,26,.25),0 0 120px -20px rgba(255,107,26,.38),0 60px 120px -40px rgba(200,40,28,.5);text-align:center}
+.oc--mentor .oc__b{align-items:center;padding:24px 30px 30px}
+.oc--mentor .oc__img{aspect-ratio:16/9}
+.oc__badge{margin-top:-40px;position:relative;z-index:2;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:11px;color:#fff;padding:7px 14px;border-radius:999px;background:linear-gradient(90deg,#c8281c,#ff6b1a)}
+.oc__tag{font-family:var(--f-display);font-size:13px;letter-spacing:.42em;margin-right:-.42em;text-transform:uppercase;color:rgba(245,243,238,.6)}
+.oc--mentor h3{font-size:26px;letter-spacing:.1em;color:var(--bone);margin-top:-6px}
+.oc__mprice{font-family:var(--f-display);font-weight:700;font-size:112px;line-height:.95;background:linear-gradient(180deg,#f5f3ee 30%,#ff6b1a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.oc__mprice .cur{font-size:.42em;vertical-align:.95em;margin-left:4px}
+.oc__per{margin-top:-6px;font-family:var(--f-display);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-2)}
+.oc__hook{font-size:17px!important;font-weight:500}
+.oc__mfeats{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;text-align:left;width:100%;padding-top:18px;border-top:1px solid rgba(245,243,238,.1)}
+.oc__mfeats li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45;color:var(--bone-2)}
+.oc__mfeats svg{width:16px;height:16px;flex:none;margin-top:2px;color:#ff6b1a;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.oc__btn--main{align-self:stretch;margin-top:6px;box-shadow:inset 0 0 0 1px rgba(255,107,26,.6)}
+@media (max-width:1100px){.offer7{grid-template-columns:1fr 1fr}.oc--mentor{grid-column:1/-1;order:-1}}
+@media (max-width:640px){.offer7{grid-template-columns:1fr}.oc__mfeats{grid-template-columns:1fr}.oc__mprice{font-size:88px}}
+
+/* closing line exactly in the ansoneri.com style */
+.close7{margin-top:clamp(100px,12vw,160px);display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center}
+.close7__q{font-family:var(--f-display);font-weight:600;text-transform:uppercase;font-size:clamp(40px,5.6vw,84px);line-height:1.1;letter-spacing:.01em;color:var(--bone)}
+.close7__sub{font-family:var(--f-body);font-size:18px;line-height:1.5;color:var(--bone-2)}
+
+/* footer: same bone and grain as the end of the transition */
+.foot5{background:var(--gf) 0 0/128px repeat,#f5f3ee!important}
+.offer{padding-bottom:var(--bh)!important}
+.stats{display:flex!important;flex-wrap:wrap;gap:0 44px}
+.stats>div{min-width:120px}
+.lite .feat b{color:var(--bone)}
+.lite{padding-bottom:calc(var(--bh)*.86)!important}
+@media (min-width:1000px){.beat--steps{margin-bottom:40px!important}.steps--row{margin-top:0}}
+.offer7{grid-template-columns:.9fr .9fr 1.4fr .9fr}
+.oc__mfeats{grid-template-columns:1fr}
+.oc__b{padding:20px 22px 24px}
+.oc__price{font-size:46px}
+@media (max-width:1100px){.offer7{grid-template-columns:1fr 1fr}.oc__mfeats{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.offer7{grid-template-columns:1fr}.oc__mfeats{grid-template-columns:1fr}}
+
+/* ===== v8 ===== */
+/* one signature gradient rule: deep red -> orange (no pale end) */
+:root{--sig-l:linear-gradient(90deg,#7a1a0e 0%,#c8281c 45%,#ff6b1a 100%);--sig-d:linear-gradient(90deg,#c8281c 0%,#e4432a 40%,#ff6b1a 100%);--sig-v:linear-gradient(180deg,#ff6b1a 0%,#e4432a 50%,#b3281a 100%)}
+.grad-dark,.grad-text{background:var(--sig-l)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.gk{background:var(--sig-d)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.stats b,.lite .stats b,.prog__f figcaption b,.steps--row .steps__n,.sci4__n,.princ6__n,.imx__leg figcaption b,.imx__tot b{background:var(--sig-v)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.lite .stats b,.princ6__n,.imx__leg figcaption b,.imx__tot b{background:linear-gradient(180deg,#ff6b1a,#c8281c 55%,#7a1a0e)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.stats b{text-transform:uppercase}
+
+/* hero */
+.hero5{background:var(--gf) 0 0/128px repeat,var(--ink)!important}
+.hero5__img img{object-position:62% 72%!important}
+.hero5__img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.06) 8%,rgba(0,0,0,.2) 17%,rgba(0,0,0,.42) 27%,rgba(0,0,0,.68) 38%,rgba(0,0,0,.88) 50%,#000 62%),linear-gradient(180deg,#000 56%,rgba(0,0,0,.55) 78%,rgba(0,0,0,.15) 92%,transparent 100%)!important;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.06) 8%,rgba(0,0,0,.2) 17%,rgba(0,0,0,.42) 27%,rgba(0,0,0,.68) 38%,rgba(0,0,0,.88) 50%,#000 62%),linear-gradient(180deg,#000 56%,rgba(0,0,0,.55) 78%,rgba(0,0,0,.15) 92%,transparent 100%)!important}
+.hero6__lock{margin-bottom:0!important}
+.hero8__line{display:block;height:2px;width:min(420px,70%);border-radius:2px;background:var(--signature);margin:22px 0 clamp(34px,4.5vh,52px)}
+.hl{background:var(--sig-d);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+.hl::after{display:none!important}
+.hero8__more{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--bone-2)}
+.hero8__more svg{width:16px;height:16px;fill:none;stroke:#ff6b1a;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero8__more:hover{color:var(--bone)}
+
+/* HYROX: four framed shots on the left, full-body flex in the corner */
+.hx8{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;align-items:end}
+.hx8__grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hx8__s{margin:0;border-radius:12px;box-shadow:0 0 0 5px var(--bone),0 20px 40px -18px rgba(0,0,0,.5)}
+.hx8__s img{aspect-ratio:4/5;object-fit:cover;max-height:none!important}
+.hx8__main{margin:0}
+.hx8__main img{aspect-ratio:auto!important;max-height:none!important;object-fit:contain}
+@media (max-width:700px){.hx8{grid-template-columns:1fr}}
+
+/* IRONMAN: times centred under each picture, total in the free cell */
+.imx__leg figcaption,.imx__tot{text-align:center}
+.imx__tot{align-self:end;padding-top:0;margin-bottom:6px}
+
+/* education: the full photo, text on the darkened left */
+.edu{position:relative;border-radius:24px;overflow:hidden;isolation:isolate;min-height:clamp(620px,62vw,820px);display:flex;align-items:center;margin-bottom:clamp(60px,8vw,110px);background:#100506}
+.edu img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 20%;z-index:-2}
+.edu::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,4,4,.95) 0%,rgba(8,4,4,.9) 34%,rgba(8,4,4,.55) 50%,rgba(8,4,4,.08) 66%,transparent 80%),linear-gradient(0deg,rgba(8,4,4,.4),transparent 30%)}
+.edu::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--gf) 0 0/110px repeat;opacity:.55;pointer-events:none}
+.edu__t{padding:clamp(28px,4.5vw,60px);max-width:600px}
+.lite .edu .lead{color:var(--bone-2)}
+.lite .edu .lead b{color:var(--bone)}
+.lite .edu .cred li{border-top-color:rgba(245,243,238,.16)}
+.lite .edu .cred b{color:var(--bone)}
+.lite .edu .cred span{color:var(--bone-2)}
+.edu .cred__k{color:#ff6b1a}
+@media (max-width:760px){.edu{display:block;min-height:0}.edu img{position:relative;height:auto;aspect-ratio:4/3;z-index:0;object-position:70% 20%}.edu::before{background:linear-gradient(180deg,transparent 30%,rgba(8,4,4,.97) 58%)}.edu__t{margin-top:-90px;position:relative}}
+
+/* science card: neutral dark streaks, no orange cast */
+.blend{background:url(assets/par-mani/img/streak-grey.webp) center/cover no-repeat,#0a0a0a!important}
+.blend::before{background:linear-gradient(0deg,rgba(6,6,6,.55),transparent 40%)!important}
+
+/* offer: four equal cards; mentoring marked by the moving line and the badge */
+.offer7{grid-template-columns:repeat(4,1fr)!important;align-items:stretch!important}
+.oc__b::before{display:none!important}
+.oc--mentor{text-align:left!important}
+.oc--mentor .oc__b{align-items:stretch!important;padding:20px 22px 24px!important}
+.oc--mentor .oc__img{aspect-ratio:16/10!important}
+.oc--mentor h3{font-size:20px!important;letter-spacing:.06em!important;color:#ff6b1a!important;margin-top:0!important}
+.oc__badge{position:absolute;left:16px;top:16px;margin:0!important}
+.oc--mentor .oc__price{background:linear-gradient(180deg,#f5f3ee 35%,#ff6b1a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.oc--mentor .oc__price small{-webkit-text-fill-color:var(--bone-3)}
+.oc--mentor .oc__price .cur{-webkit-text-fill-color:#ff6b1a}
+@media (max-width:1100px){.offer7{grid-template-columns:1fr 1fr!important}.oc--mentor{grid-column:auto;order:0}}
+@media (max-width:640px){.offer7{grid-template-columns:1fr!important}}
+.lite{padding-bottom:calc(var(--bh)*1.02)!important}
+/* ===== v9 ===== */
+/* ---------- HERO: the cover figure, layered, with parallax ---------- */
+.hero9{position:relative;min-height:min(100svh,1040px);display:flex!important;align-items:center;overflow:hidden;background:#060606!important;isolation:isolate}
+.hero9 .hero5__img{display:none}
+.h9__stage{position:absolute;inset:0;z-index:0;will-change:transform}
+.h9__bg,.h9__fig{position:absolute;inset:0;will-change:transform}
+.h9__bg img,.h9__fig img{display:block;width:100%;height:100%;object-fit:cover;object-position:100% 0%}
+.h9__fig{transform-origin:76% 20%}
+.h9__fig img{filter:brightness(1.07) contrast(1.06)}
+.h9__glow{position:absolute;inset:0;mix-blend-mode:screen;pointer-events:none;
+ background:radial-gradient(28% 46% at 74% 34%,rgba(255,107,26,.24),transparent 70%),radial-gradient(20% 30% at 70% 20%,rgba(255,154,82,.14),transparent 70%)}
+.h9__beam{position:absolute;inset:0;pointer-events:none;opacity:0;mix-blend-mode:screen}
+.h9__grain{position:absolute;inset:0;background:var(--gf) 0 0/128px repeat;opacity:.55;mix-blend-mode:screen;pointer-events:none}
+.h9__ghost{display:none}
+/* fade into the page + darkness behind the text */
+.hero9::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:linear-gradient(90deg,rgba(4,4,4,.9) 0%,rgba(4,4,4,.62) 26%,rgba(4,4,4,.18) 44%,transparent 56%),linear-gradient(0deg,#030303 0%,rgba(3,3,3,.85) 9%,rgba(3,3,3,0) 30%)}
+.hero9 .hero5__in{z-index:2;will-change:transform,opacity}
+/* intro */
+.hero9 .h9__fig{opacity:0;transition:opacity 1.4s ease .15s}
+.hero9 .h9__bg{clip-path:inset(0 0 0 100%);transition:clip-path 1.6s cubic-bezier(.2,.7,.1,1) .35s}
+.hero9.is-in .h9__fig{opacity:1}
+.hero9.is-in .h9__bg{clip-path:inset(0 0 0 0)}
+/* v2: vertical ghost wordmark behind the body */
+.hero9[data-v="2"] .h9__ghost{display:block;position:absolute;right:-2vw;top:50%;height:auto;width:min(100vh,1000px);transform-origin:center;translate:50% -50%;rotate:90deg;opacity:.55;will-change:transform}
+.hero9[data-v="2"] .h9__ghost{right:calc(2vw + 100px)}
+.hero9[data-v="2"] .h9__glow{background:radial-gradient(34% 50% at 75% 36%,rgba(200,40,28,.2),transparent 70%)}
+/* v3: spotlight - closer, brighter, light from above */
+.hero9[data-v="3"] .h9__fig{transform:scale(1.16)}
+.hero9[data-v="3"] .h9__bg{opacity:.75}
+.hero9[data-v="3"] .h9__fig img{filter:brightness(1.14) contrast(1.1)}
+.hero9[data-v="3"] .h9__glow{background:radial-gradient(28% 50% at 75% 38%,rgba(255,107,26,.34),transparent 70%),radial-gradient(60% 40% at 70% 100%,rgba(200,40,28,.2),transparent 70%)}
+.hero9[data-v="3"] .h9__beam{opacity:1;background:conic-gradient(from 180deg at 76% -12%,transparent 0deg,transparent 160deg,rgba(255,214,180,.11) 172deg,rgba(255,236,214,.17) 180deg,rgba(255,214,180,.11) 188deg,transparent 200deg,transparent 360deg)}
+/* switcher (temporary, for choosing a version) */
+.h9__switch{position:fixed;left:16px;bottom:16px;z-index:90;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 14px;border-radius:999px;background:rgba(10,10,10,.82);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(245,243,238,.14);font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--bone-2)}
+.h9__switch span{margin-right:4px}
+.h9__switch button{all:unset;cursor:pointer;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-surname);font-size:15px;color:var(--bone)}
+.h9__switch button.on{background:linear-gradient(135deg,#c8281c,#ff6b1a);color:#fff}
+@media (max-width:760px){
+ .hero9{display:block!important;min-height:0}
+ .h9__stage{position:relative;inset:auto;height:auto;aspect-ratio:1200/1500;max-height:88svh;width:100%}
+ .h9__bg img,.h9__fig img{object-position:60% 0%}
+ .hero9::before{background:linear-gradient(0deg,#030303 0%,rgba(3,3,3,.96) 34%,rgba(3,3,3,.4) 52%,rgba(3,3,3,0) 68%)}
+ .hero9 .hero5__in{margin-top:-42vw!important;padding-top:0!important;padding-bottom:64px!important}
+ .hero9[data-v="2"] .h9__ghost{width:96vw;right:auto;left:50%;top:44%;translate:-50% -50%;margin-left:36vw;opacity:.5}
+ .hero9[data-v="3"] .h9__fig{transform:scale(1.1)}
+ .h9__fig{transform-origin:60% 6%}
+}
+
+/* ---------- beats: media matches the text, subtle frame ---------- */
+.beat__t{min-height:0!important}
+@media (min-width:1000px){
+ .beat--fill{align-items:stretch!important}
+ .beat--fill .beat__m{height:100%}
+ .beat--fill .beat__stick>.ph{height:100%;min-height:420px;margin:0}
+ .beat--fill .beat__stick>.ph img{height:100%!important;max-height:none!important;aspect-ratio:auto!important;object-fit:cover}
+ .beat--card{gap:clamp(28px,3vw,48px)!important}
+ .beat--card .beat__t{padding:clamp(18px,2.4vw,38px) clamp(8px,1.4vw,22px) clamp(18px,2.4vw,38px) clamp(14px,1.8vw,28px)}
+ .beat--card.beat--flip .beat__t{padding:clamp(18px,2.4vw,38px) clamp(14px,1.8vw,28px) clamp(18px,2.4vw,38px) clamp(8px,1.4vw,22px)}
+}
+.beat--card{border-radius:26px;padding:clamp(12px,1.3vw,18px);background:linear-gradient(160deg,rgba(245,243,238,.055),rgba(245,243,238,.015) 60%);box-shadow:inset 0 0 0 1px rgba(245,243,238,.09),0 30px 60px -40px rgba(0,0,0,.8)}
+.beat--card .ph{border-radius:16px}
+
+/* mobile: heading, then picture, then the story */
+@media (max-width:999px){
+ .beat{display:flex!important;flex-direction:column;gap:0!important}
+ .beat__t{display:contents}
+ .beat__t>*{order:2}
+ .beat__t>:first-child{order:0}
+ .beat__m{order:1;margin:16px 0 22px;width:100%}
+ .beat__m .ph img{max-height:none}
+ .beat--card{padding:14px 14px 20px}
+ .beat--card .beat__t>*{margin-left:6px;margin-right:6px}
+ .beat--card .beat__t>:first-child{margin-top:10px}
+ .beat--fill .beat__stick>.ph img{aspect-ratio:4/5;object-fit:cover}
+ .beat--fill.beat--steps .beat__stick>.ph img{aspect-ratio:4/3}
+ .beat--phil .beat__stick>.ph img{aspect-ratio:4/5}
+}
+
+/* ---------- fitness ---------- */
+.prog__zoom{transform:scale(1.6);transform-origin:50% 42%}
+
+/* ---------- HYROX: pictures exactly as tall as the text ---------- */
+@media (min-width:1000px){
+ .beat--hx{align-items:stretch!important}
+ .beat--hx .hx8{height:100%}
+ .beat--hx .hx8{align-items:stretch}
+ .beat--hx .hx8__grid{grid-template-rows:1fr 1fr;height:100%}
+ .beat--hx .hx8__s,.beat--hx .hx8__main{height:100%}
+ .beat--hx .hx8__s img,.beat--hx .hx8__main img{height:100%!important;aspect-ratio:auto!important;object-fit:cover}
+ .beat--hx .hx8__main img{object-position:50% 20%}
+ .beat--hx .bw{line-height:.86}
+}
+/* IRONMAN: total right under the medal */
+@media (min-width:701px){.imx__tot{align-self:start!important;text-align:center!important;padding-top:66px!important;margin:0!important}}
+
+/* ---------- outside sport ---------- */
+@media (min-width:1000px){
+ .chh--one h2 br{display:none}
+ .chh--one h2{white-space:nowrap;font-size:clamp(30px,4.6vw,76px)!important}
+ .arp{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,3vw,44px);align-items:stretch}
+ .arp__l{display:flex;flex-direction:column}
+ .arp .intro{margin:0 0 26px!important;max-width:none}
+ .arp__duo{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-height:260px}
+ .arp__duo .ph,.arp__g .ph{margin:0;height:100%}
+ .arp__duo img,.arp__g img{height:100%;width:100%;aspect-ratio:auto!important;object-fit:cover}
+ .arp__g{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+}
+@media (max-width:999px){
+ .arp .intro{margin-bottom:24px}
+ .arp__l{display:flex;flex-direction:column}
+ .arp__duo{order:3;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+ .arp__g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .arp{display:flex;flex-direction:column}
+ .arp__l{display:contents}
+ .arp .intro{order:1}.arp__g{order:2}
+ .arp__duo img,.arp__g img{aspect-ratio:4/5;object-fit:cover}
+}
+
+/* ---------- education: whole cap visible, him to the right, deeper left shadow ---------- */
+.edu9{background:#0b0606}
+.edu9 img{left:auto!important;right:-4%;width:auto!important;height:108%!important;top:0!important;object-fit:contain!important;object-position:right top!important;max-width:none}
+.edu9::before{background:linear-gradient(90deg,#0b0606 0%,#0b0606 30%,rgba(11,6,6,.93) 40%,rgba(11,6,6,.6) 50%,rgba(11,6,6,.15) 60%,transparent 70%),linear-gradient(0deg,rgba(8,4,4,.5),transparent 28%)!important}
+.edu9 .edu__t{max-width:560px}
+@media (max-width:760px){.edu9 img{position:relative;right:auto;width:100%!important;height:auto!important;aspect-ratio:4/3;object-fit:cover!important;object-position:62% 10%!important}}
+
+/* science card: bigger title, items spread to fill */
+.blend{align-items:stretch!important}
+.blend__card{display:flex;flex-direction:column;justify-content:space-between;gap:40px;max-width:720px!important;padding-bottom:clamp(36px,4.5vw,64px)!important}
+.blend__h{font-family:var(--f-display);font-weight:600;text-transform:uppercase;font-size:clamp(34px,3.8vw,58px);line-height:1.06;color:var(--bone);letter-spacing:.005em}
+.blend .sci4{grid-template-columns:1fr 1fr!important;gap:30px 40px!important}
+.blend .sci4__n{font-size:34px!important}
+.lite .blend .sci4 b{font-size:clamp(19px,1.7vw,24px)!important;margin:10px 0 8px!important}
+.blend .sci4 p{font-size:16px!important;line-height:1.55}
+@media (max-width:760px){.blend .sci4{grid-template-columns:1fr!important;gap:22px!important}.blend__card{gap:26px}}
+
+/* ---------- coaching ---------- */
+.beat--steps{margin-bottom:14px!important}
+.steps--row{margin-top:0!important}
+/* image in the corner, fading into the section */
+.cblend{position:relative;display:flex;justify-content:flex-end;align-items:center;min-height:clamp(580px,50vw,760px);margin:clamp(70px,9vw,130px) 0 clamp(40px,5vw,70px)}
+.cblend>img{position:absolute;top:0;left:calc(50% - 50vw);width:min(62vw,1000px);height:100%;object-fit:cover;object-position:60% 45%;z-index:0;filter:brightness(.92);
+ -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 38%,rgba(0,0,0,.55) 62%,transparent 92%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(90deg,#000 0%,#000 38%,rgba(0,0,0,.55) 62%,transparent 92%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%);mask-composite:intersect}
+.cblend__t{position:relative;z-index:1;max-width:540px}
+.cblend__t .h3{margin-top:0}
+.stats--duo{flex-wrap:nowrap!important;gap:0 38px!important;margin-top:26px}
+.stats--duo>div{min-width:0!important;padding-right:0!important}
+.stats--duo b{font-size:clamp(40px,3.6vw,56px)!important;height:1em;display:flex!important;align-items:flex-end}
+.stats--duo>div:nth-child(2) b{font-family:var(--f-display)!important;font-weight:500!important;font-size:clamp(24px,2.1vw,32px)!important;letter-spacing:.06em;height:clamp(40px,3.6vw,56px);padding-bottom:.08em}
+@media (max-width:899px){
+ .cblend{display:block;min-height:0}
+ .cblend>img{position:relative;left:calc(-1*var(--gutter));width:100vw;height:auto;aspect-ratio:4/3;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+ .cblend__t{margin-top:-40px}
+ .stats--duo{gap:0 26px!important}
+}
+
+/* ---------- philosophy ---------- */
+.beat--phil{margin-bottom:clamp(60px,8vw,110px)!important}
+.beat--phil .princ6{margin-top:18px}
+.lifex{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,3vw,48px);padding:clamp(20px,2.6vw,36px);border-radius:28px;background:var(--gf) 0 0/110px repeat,linear-gradient(160deg,#16100d,#070606 70%);color:var(--bone);box-shadow:0 40px 80px -50px rgba(0,0,0,.7)}
+.lifex__t{padding:clamp(6px,1.4vw,22px) 0 clamp(6px,1.4vw,22px) clamp(4px,1vw,14px);display:flex;flex-direction:column}
+.lite .lifex .h3{color:var(--bone);margin-top:0;font-size:clamp(34px,3.6vw,54px)}
+.lite .lifex .lead{color:var(--bone-2);margin:10px 0 18px}
+.lifex__k{list-style:none;display:grid;gap:0;margin-top:auto}
+.lifex__k li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:14px 0;border-top:1px solid rgba(245,243,238,.12)}
+.lifex__k span{font-family:var(--f-surname);font-size:30px;line-height:1;background:var(--sig-v);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lifex__k b{font-family:var(--f-display);text-transform:uppercase;font-size:18px;letter-spacing:.03em;color:var(--bone)}
+.lifex__k p{font-size:14.5px;color:var(--bone-2);margin-top:3px}
+.lifex__g{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-height:520px}
+.lifex__g .ph{margin:0;height:100%}
+.lifex__g img{width:100%;height:100%;aspect-ratio:auto!important;object-fit:cover}
+.lifex__a{grid-row:span 2}
+.lifex__d{grid-column:span 2}
+.lifex__d img{object-position:50% 62%}
+@media (max-width:899px){
+ .lifex{grid-template-columns:1fr;padding:18px}
+ .lifex__g{grid-template-columns:1fr 1fr;grid-template-rows:auto;min-height:0}
+ .lifex__a{grid-row:auto;grid-column:span 2}.lifex__a img{aspect-ratio:16/11!important}
+ .lifex__b img,.lifex__c img{aspect-ratio:4/5!important}
+ .lifex__d img{aspect-ratio:16/10!important}
+}
+@media (max-width:760px){.h9__stage{-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}.h9__switch{left:auto;right:12px;bottom:12px;transform:scale(.86);transform-origin:right bottom}}
+/* fill fixes: the picture never sets the height, the text does */
+@media (min-width:1000px){
+ .beat--fill .beat__m{position:relative!important;min-height:440px}
+ .beat--fill .beat__stick{position:absolute!important;inset:0;height:auto!important}
+ .beat--fill .beat__stick>.ph{min-height:0}
+ .beat--hx .beat__m{position:relative!important;min-height:420px}
+ .beat--hx .beat__stick{position:absolute!important;inset:0;height:auto!important}
+ .chh--one h2{font-size:clamp(28px,3.9vw,62px)!important}
+}
+.prog__i img.prog__zoom{transform:scale(1.6)!important;transform-origin:50% 40%!important}
+.lifex__k{margin-top:8px}
+.lifex__t{justify-content:center}
+.lifex__g{min-height:0}
+.lifex__a img{object-position:50% 40%}
+.beat__stick img[src*="rsu-lecture"]{transform:scale(1.32);transform-origin:26% 60%}
+@media (max-width:899px){.stats--duo{flex-wrap:wrap!important;gap:6px 28px!important}.stats--duo>div{flex:1 1 130px}.stats--duo>div:nth-child(2) b{font-size:22px!important}}
+/* ===== v10 ===== */
+/* ---------- hero: version 2 only, calm scroll ---------- */
+.hero9 .h9__bg{clip-path:none!important;transition:none!important}
+.h9__switch{left:16px}
+.h9__ghost{overflow:visible}
+.hero9 .h9__glow{background:radial-gradient(28% 46% at 70% 34%,rgba(255,107,26,.2),transparent 70%),radial-gradient(34% 50% at 72% 40%,rgba(200,40,28,.14),transparent 70%)!important}
+@media (min-width:761px){
+ /* sits with its last letters behind the arm; the body is in front */
+ .hero9[data-v="2"] .h9__ghost{right:calc(min(100svh,1040px)*.36)!important;width:calc(min(100svh,1040px)*.9)!important;opacity:.62}
+}
+/* soft hand-over into the first chapter: no line */
+.hero9::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(3,3,3,0) 0%,rgba(3,3,3,.75) 55%,#030303 100%)}
+.hero9 .h9__grain{-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 92%);mask-image:linear-gradient(180deg,#000 60%,transparent 92%)}
+@media (max-width:760px){.hero9 .hero5__in{padding-bottom:28px!important}}
+
+/* colour variants (A = current) */
+.hero9[data-c="b"] .hl{background:none!important;-webkit-text-fill-color:var(--bone);color:var(--bone)!important;font-weight:700}
+.hero9[data-c="b"] .hero8__line{background:#ff6b1a;height:2px;width:min(150px,40%)}
+.hero9[data-c="b"] .h9__ghost text{stroke:rgba(245,243,238,.34)}
+.hero9[data-c="b"] .hero8__more svg{stroke:var(--bone)}
+.hero9[data-c="c"] .kl__first{color:#ff8a45}
+.hero9[data-c="c"] .hero8__line{height:3px;width:min(600px,86%);background:linear-gradient(90deg,#c8281c,#ff6b1a 40%,#f6ceb4 75%,rgba(246,206,180,0));box-shadow:0 0 22px rgba(255,107,26,.45)}
+.hero9[data-c="c"] .hl{background:linear-gradient(90deg,#ff9a52,#f6ceb4)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.hero9[data-c="c"] .h9__ghost text{fill:rgba(200,40,28,.2);stroke:none}
+
+/* ---------- chapter 03 heading ---------- */
+.chh__sub2{font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(20px,2.2vw,32px);line-height:1.2;margin-top:10px;color:var(--mute-on-bone)}
+.dark .chh__sub2{color:var(--bone-2)}
+.beat--hx .bw,.beat .bw{margin-bottom:18px}
+
+/* ---------- panels: the picture owns the corner, the panel runs on under the text ---------- */
+.beat--card{padding:0!important;overflow:hidden}
+.beat--card .ph{border-radius:0!important}
+@media (min-width:1000px){
+ .beat--card{grid-template-columns:.9fr 1.1fr!important;gap:0!important}
+ .beat--card.beat--flip{grid-template-columns:1.1fr .9fr!important}
+ .beat--card .beat__t,.beat--card.beat--flip .beat__t{padding:clamp(30px,3.4vw,56px) clamp(28px,3.4vw,56px)!important}
+ .beat--card .beat__m{min-height:480px!important}
+}
+@media (max-width:999px){
+ .beat--card{padding:0 0 22px!important}
+ .beat--card .beat__m{order:0!important;margin:0 0 18px!important}
+ .beat--card .beat__t>:first-child{order:1!important;margin-top:0!important}
+ .beat--card .beat__t>*{margin-left:18px!important;margin-right:18px!important}
+ .beat--card .beat__stick>.ph img{aspect-ratio:4/5!important;object-fit:cover}
+ .beat--card .beat__stick>.ph img[src*="gym-curl"]{object-position:50% 8%!important}
+ .beat--card .beat__stick>.ph img[src*="form-func"]{aspect-ratio:3/4!important;object-position:50% 28%!important}
+ .beat--card.beat--steps .beat__stick>.ph img{aspect-ratio:4/3!important;object-position:50% 80%!important}
+}
+
+/* ---------- outside sport: dance photo shows more of him ---------- */
+.arp img[src*="hob-dance"]{object-position:28% 40%!important}
+
+/* ---------- education: background layer instead of img on desktop (Safari) ---------- */
+.edu__bg{display:none}
+@media (min-width:761px){
+ .edu9>img{display:none}
+ .edu__bg{display:block;position:absolute;inset:0;z-index:-2;background:url(assets/par-mani/img/rsu-wide.webp) right -3% top 0/auto 108% no-repeat}
+}
+.edu .lead b.gk{font-weight:700}
+@media (max-width:760px){
+ .edu9{padding:0}
+ .edu9>img{position:relative!important;display:block;width:100%!important;height:auto!important;aspect-ratio:1/1!important;object-fit:cover!important;object-position:64% 0%!important;
+  -webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+ .edu9::before{background:none!important}
+ .edu9 .edu__t{margin-top:-24px!important;position:relative}
+}
+
+/* ---------- science card: dark grain, no blur ---------- */
+.blend{background:var(--gf) 0 0/110px repeat,linear-gradient(160deg,#16100d,#070606 70%)!important}
+.blend::after{opacity:.35!important}
+@media (max-width:760px){
+ .blend img{width:100%!important;position:relative!important;height:auto!important;aspect-ratio:4/3;object-position:62% 30%!important;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 55%,transparent 100%)!important}
+ .blend::before{background:none!important}
+ .blend__card{margin-top:-50px!important;padding-top:0!important}
+}
+
+/* ---------- cycling feature card on phones: picture on top, text on dark ---------- */
+@media (max-width:760px){
+ .feat{display:block!important;min-height:0!important;background:#060403}
+ .feat__bg{position:relative!important;inset:auto!important;height:82vw;background-position:72% 30%!important;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+ .feat::before{background:none!important}
+ .feat__in{margin-top:-60px;position:relative;padding-top:0!important}
+}
+
+/* ---------- coaching: corner picture on phones spans the screen ---------- */
+.cblend>img{max-width:none!important}
+.stats--duo>div:nth-child(2) b{font-family:var(--f-surname)!important;font-weight:400!important;font-size:clamp(40px,3.6vw,56px)!important;letter-spacing:0!important;padding:0!important}
+@media (max-width:899px){.stats--duo>div:nth-child(2) b{font-size:clamp(40px,11vw,52px)!important}.stats--duo{flex-wrap:nowrap!important}}
+
+/* ---------- lifestyle: fewer words, bigger pictures, community biggest ---------- */
+@media (min-width:900px){
+ .lifex{grid-template-columns:.62fr 1.38fr!important}
+ .lifex__g{grid-template-columns:1fr 1fr .78fr!important;grid-template-rows:1.25fr 1fr!important;min-height:620px!important}
+ .lifex__a{grid-column:1 / 3!important;grid-row:1!important}
+ .lifex__b{grid-column:3!important;grid-row:1 / 3!important}
+ .lifex__c{grid-column:1!important;grid-row:2!important}
+ .lifex__d{grid-column:2!important;grid-row:2!important}
+}
+.lifex__a img{object-position:50% 55%!important}
+.lifex__b img{object-position:50% 30%!important}
+.lifex__k li{grid-template-columns:46px 1fr!important;align-items:center;padding:12px 0!important}
+.lifex__k b{font-size:17px}
+@media (max-width:899px){
+ .lifex__a{grid-column:span 2!important}.lifex__a img{aspect-ratio:16/11!important}
+ .lifex__b{grid-column:auto!important;grid-row:auto!important}.lifex__b img,.lifex__c img{aspect-ratio:4/5!important}
+ .lifex__d{grid-column:span 2!important}.lifex__d img{aspect-ratio:16/10!important}
+}
+
+/* ---------- tighter, still clean, colour changes between chapters ---------- */
+.ch.dark{padding-bottom:clamp(44px,5vw,80px)!important}
+@media (max-width:760px){
+ .lite{--bh:210px!important}
+ .ch.dark{padding-top:30px!important;padding-bottom:36px!important}
+ .chh{margin-bottom:30px!important}
+}
+.hero9::after{background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,rgba(3,3,3,0) 0%,rgba(3,3,3,.75) 55%,#030303 100%)!important;
+ -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 40%);mask-image:linear-gradient(180deg,transparent 0%,#000 40%)}
+.beat__stick img[src*="rsu-lecture2"]{transform:none!important}
+@media (min-width:900px){.lifex__g{min-height:540px!important;grid-template-rows:1.3fr 1fr!important}}
+/* ===== v11 ===== */
+@media (min-width:761px){
+ .hero9[data-v="2"] .h9__ghost{right:calc(2vw + 92px)!important;width:min(100vh,1000px)!important;opacity:.6}
+}
+/* signature line: thicker, runs exactly to the dot */
+.hero9 .hero8__line{height:3px!important;min-width:0;background:linear-gradient(90deg,#7a1a0e 0%,#c8281c 35%,#ff6b1a 100%)!important;box-shadow:0 0 22px rgba(255,107,26,.4);border-radius:3px}
+
+/* lifestyle: four pillars side by side, each with a short meaning */
+.lifex2{padding:clamp(22px,3vw,44px);border-radius:28px;background:var(--gf) 0 0/110px repeat,linear-gradient(160deg,#16100d,#070606 70%);color:var(--bone);box-shadow:0 40px 80px -50px rgba(0,0,0,.7)}
+.lifex2__h{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,70px);align-items:end;margin-bottom:clamp(22px,2.6vw,36px)}
+.lite .lifex2 .h3{color:var(--bone);margin:0;font-size:clamp(34px,3.6vw,54px)}
+.lite .lifex2 .lead{color:var(--bone-2);margin:0;max-width:620px}
+.lifex2__row{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.2vw,18px)}
+.lifex2__c{margin:0}
+.lifex2__c .ph{margin:0;border-radius:16px}
+.lifex2__c img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.lifex2__c figcaption{position:static!important;background:none!important;padding:16px 2px 4px!important;backdrop-filter:none!important;text-transform:none!important;letter-spacing:0!important;font-family:var(--f-body)!important;color:var(--bone)!important}
+.lifex2__c figcaption span{display:block;font-family:var(--f-surname);font-size:28px;line-height:1;background:var(--sig-v);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lifex2__c figcaption b{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:19px;letter-spacing:.03em;margin:8px 0 6px;color:var(--bone)}
+.lifex2__c figcaption p{font-size:14.5px;line-height:1.5;color:var(--bone-2)}
+@media (max-width:899px){.lifex2__h{grid-template-columns:1fr;gap:10px}.lifex2__row{grid-template-columns:1fr 1fr;gap:14px 10px}.lifex2{padding:18px}}
+
+/* outside sport: the race photo is framed on him */
+.arp img[src*="race-drift-r"]{object-position:47% 62%!important}
+.arp img[src*="hob-dance"]{object-position:35% 35%!important}
+@media (min-width:761px){.hero9[data-v="2"] .h9__ghost{width:min(86vh,880px)!important}}
+.hero9 .hero8__line{height:4px!important}
+/* "Dažādi mērķi": the picture is already dark where the text begins */
+@media (min-width:900px){
+ .cblend>img{-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 26%,rgba(0,0,0,.6) 44%,rgba(0,0,0,.18) 60%,transparent 74%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%)!important;
+  mask-image:linear-gradient(90deg,#000 0%,#000 26%,rgba(0,0,0,.6) 44%,rgba(0,0,0,.18) 60%,transparent 74%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%)!important}
+}
+/* ===== v12: About hero with the reel ===== */
+.hero12 .hv__frame{position:absolute;top:0;bottom:0;right:0;width:min(56vw,calc(min(100svh,1040px)*.8));overflow:hidden;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%,#000 100%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%,#000 100%)}
+.hero12 .hv__frame video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:brightness(.78) contrast(1.08) saturate(.95)}
+.hero12 .h9__grain{z-index:1}
+@media (max-width:760px){
+ .hero12 .h9__stage{aspect-ratio:4/5!important}
+ .hero12 .hv__frame{inset:0;width:100%;-webkit-mask-image:none;mask-image:none}
+ .hero12 .hv__frame video{object-position:50% 22%}
+}
+
+:root{--g:url("/assets/par-mani/img/grain.png")}
+/* site version (4 Dec 2026): reel content sits higher next to the name; a way back to the home page */
+.hero12 .hv__frame video{object-position:50% 52%}
+@media (max-width:760px){.hero12 .hv__frame video{object-position:50% 42%}}
+.pm-home{position:absolute;z-index:6;top:max(22px,env(safe-area-inset-top,0px));left:max(var(--gutter),env(safe-area-inset-left,0px));display:inline-flex;align-items:center;gap:10px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--bone-2);text-decoration:none}
+.pm-home b{font-family:var(--f-surname);font-weight:400;font-size:22px;letter-spacing:.02em;color:var(--bone);display:inline-block;transform:scaleX(1.17);transform-origin:0 50%;margin-right:8px}
+.pm-home b i{display:inline-block;width:.1045em;height:.122em;margin-left:.045em;background:var(--orange)}
+.pm-home:hover{color:var(--bone)}
+</style></head><body>
+<header class="hero5 hero9 hero12" id="hero" data-v="v" data-c="a">
+  <div class="h9__stage hv" aria-hidden="true">
+    <div class="hv__frame"><video id="heroVid" src="assets/hero.mp4" poster="assets/hero-poster.jpg" muted loop playsinline autoplay preload="auto"></video></div>
+    <div class="h9__grain"></div>
+  </div>
+  <a class="pm-home" href="index.html" aria-label="Uz sākumlapu"><b>Ansons<i></i></b>Sākumlapa</a>
+  <div class="hero5__in">
+    <span class="kl hero6__lock"><span class="kl__first">Kristers</span><span class="kl__last">Ansons<span class="kl__sq"></span></span></span><span class="hero8__line"></span>
+    <p class="lead">Elites fiziskās un psiholoģiskās sagatavotības entuziasts, hibrīdatlēts un sporta zinātnieks. Cauri eksperimentiem un teoriju uz pasaules līmeņa fitnesa koučingu.</p>
+    <p class="lead">Ar <span class="hl">14 gadu pieredzi</span> augstu sasniegumu sportā un <span class="hl">maģistra grādu sporta zinātnē</span>, jūtos kā grāmatu nūģis ar muskuļiem. Jau <span class="hl">30+ klienti</span> ir saņēmuši manu palīdzību savas veselības un fitnesa formas uzlabošanā.</p>
+    <a class="hero8__more" href="#ritenis">Iepazīsti mani tuvāk, lasot zemāk<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15.5M6 13.5l6 6 6-6"/></svg></a>
+  </div>
+</header>
+
+<nav class="tnav" id="tnav"><div class="tnav__in"><a href="#ritenis" data-k="ritenis"><span>01</span><b>Riteņbraukšana</b><i>2012-2024</i></a><a href="#forma" data-k="forma"><span>02</span><b>Fitness</b><i>2024-2025</i></a><a href="#sezona" data-k="sezona"><span>03</span><b>HYROX + IRONMAN</b><i>2026</i></a><a href="#arpus" data-k="arpus"><span>04</span><b>Ārpus sporta</b><i>Hobiji</i></a><a href="#izglitiba" data-k="izglitiba"><span>05</span><b>Izglītība</b><i>Zinātne</i></a><a href="#koucings" data-k="koucings"><span>06</span><b>Koučings</b><i>Cilvēki</i></a><a href="#filozofija" data-k="filozofija"><span>07</span><b>Filozofija</b><i>Sistēma</i></a><em class="tnav__bar"></em></div></nav>
+<main><section class="ch lite" id="ritenis"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">01</span><div class="chh__txt"><h2 class="disp"><span class="grad-dark">Kā sākās</span> manas<br>sportiskās gaitas</h2></div></header><div class="beat  beat--fit"><div class="beat__t"><h3 class="h3 rv">Turpinot ģimenes tradīciju</h3><p class="lead rv">Riteņbraukšanā mani ieveda tēvs - <b>Uldis Ansons</b>, 10-kārtējs PSRS čempions riteņbraukšanā, gan šosejā, gan trekā. Sākām braukt abi: tēvs - lai uzturētu veselību, es - lai kļūtu veselīgāks. Daudz sēdēju pie datora un daudz ēdu, tāpēc sports man bija vajadzīgs.</p><p class="lead rv">Ar laiku sapratu, ka šajā sporta veidā varu kaut ko sasniegt. Murjāņu sporta ģimnāzijā no 8. līdz 12. klasei uzreiz bija nopietna treniņu sistēma un profesionāls dzīvesveids - un arī pirmie rezultāti: Latvijas čempiona tituli un starptautiskas sacensības Latvijas izlases sastāvā jauniešos un junioros.</p></div><div class="beat__m"><div class="beat__stick"><div class="duo"><figure class="ph rv"><img src="assets/par-mani/img/cyc-youth-green.webp" alt="Kristers jaunībā zaļā kreklā uz riteņa" loading="lazy" style="object-position:50% 40%"><figcaption>Pirmie gadi</figcaption></figure><figure class="ph rv"><img src="assets/par-mani/img/cyc-youth-race.webp" alt="Kristers jauniešu sacensībās" loading="lazy" style="object-position:55% 50%"><figcaption>Jauniešu sacensības</figcaption></figure></div></div></div></div><div class="beat beat--flip beat--fit"><div class="beat__t"><h3 class="h3 rv">Profesionālās riteņbraukšanas karjera</h3><p class="lead rv">No Latvijas izlases jauniešos un junioros līdz komandām Itālijā, Igaunijā un Francijā.</p><ol class="tl"><li class="rv"><span class="tl__y">2013-2014</span><div><b>Latvijas jauniešu čempions</b><span></span></div></li><li class="rv"><span class="tl__y">2015</span><div><b>Vairākkārtējs Latvijas jaunatnes čempions</b><span></span></div></li><li class="rv"><span class="tl__y">2017</span><div><b>Vairākkārtējs Latvijas junioru čempions</b><span>Individuālais brauciens, grupas brauciens un kritērijs.</span></div></li><li class="rv"><span class="tl__y">2017</span><div><b>Eiropas čempionāts</b><span>14. vieta junioru grupas braucienā.</span></div></li><li class="rv"><span class="tl__y">2018</span><div><b>Riga Cycling Team</b><span></span></div></li><li class="rv"><span class="tl__y">2019</span><div><b>Amore &amp; Vita - Prodir</b><span>Itālija, UCI kontinentālā komanda.</span></div></li><li class="rv"><span class="tl__y">2020</span><div><b>Baltic Chain Cycling</b><span></span></div></li><li class="rv"><span class="tl__y">2021</span><div><b>Tartu Cycling / Ampler</b><span>Igaunija.</span></div></li><li class="rv"><span class="tl__y">2022-2024</span><div><b>EC Saint-Étienne Loire</b><span>Francija.</span></div></li><li class="rv"><span class="tl__y">Elite</span><div><b>Latvijas čempions</b><span>Kritērija braucienā un kalnā braukšanā.</span></div></li></ol></div><div class="beat__m"><div class="beat__stick"><div class="stack"><figure class="ph rv"><img src="assets/par-mani/img/cyc-peloton.webp" alt="Kristers Tour of Estonia sacensībās" loading="lazy"><figcaption>Tour of Estonia 2024</figcaption></figure><figure class="ph rv"><img src="assets/par-mani/img/cyc-podium-hand.webp" alt="Kristers uz pjedestāla" loading="lazy" style="object-position:50% 30%"><figcaption>LVM Latvijas kauss, gravel distance</figcaption></figure></div></div></div></div><div class="feat rv"><div class="feat__bg" style="--img:url('assets/par-mani/img/cyc-podium-2024hd.webp')"></div><div class="feat__in">
+  <h3 class="h3">Ko ieguvu no 6 sezonām<br>profesionālajā riteņbraukšanā</h3>
+  <p class="lead">Sporta zinātnes pamatus apguvu praksē: periodizāciju, slodzes plānošanu, atjaunošanos un to, kā izskatās darbs ar treneri augstākajā līmenī.</p>
+  <p class="lead">Man bija tas gods mācīties un pilnveidoties pie sava mentora <b>Toma Flakša</b> - viena no vadošajiem riteņbraukšanas treneriem Latvijā un starptautiski atzīta trenera.</p>
+  <div class="stats "><div class="rv"><b>30+</b><span>uzvaras riteņbraukšanā</span></div><div class="rv"><b>4</b><span>valstu komandas</span></div><div class="rv"><b><small>EČ / PČ</small></b><span>dalība Eiropas un pasaules čempionātos</span></div></div>
+ </div></div></div></section><section class="ch dark" id="forma"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">02</span><div class="chh__txt"><h2 class="disp">No riteņbraukšanas<br>uz <span class="gk">vispusīgu fitnesu</span></h2></div></header><div class="beat  beat--card beat--fill"><div class="beat__t"><h3 class="h3 rv">Fiziskās formas attīstība</h3><p class="lead rv">Pēc riteņbraukšanas karjeras beigām mainījās mani mērķi. Riteņbraukšanā galvenais fokuss bija izturība un zems svars. Tam beidzoties, jaunais mērķis bija attīstīt <b>spēku un funkcionalitāti, pieaudzēt muskuļus</b> un veidot vizuālo tēlu.</p><p class="lead rv">Riteņbraukšana man deva elites izturību, bet spēks, muskulatūra un ikdienas funkcionalitāte nāca no sporta zāles un dažādiem citiem treniņiem ar tiem pašiem principiem. Tā padziļināti apguvu fitnesa pamatprincipus, kurus tagad nododu tālāk saviem klientiem.</p></div><div class="beat__m"><div class="beat__stick"><figure class="ph rv"><img src="assets/par-mani/img/gym-curl.webp" alt="Kristers zālē" loading="lazy" style="object-position:50% 0%"></figure></div></div></div><div class="prog rv"><h3 class="h3">Vizuālās formas attīstība</h3><div class="prog__row"><figure class="prog__f rv"><div class="ph prog__i"><img src="assets/par-mani/img/prog-1-youth.webp" alt="Kristers 2014. gadā" loading="lazy"></div><figcaption><b>2014</b><span>Muskuļi redzami galvenokārt zemā tauku procenta dēļ. Lielākais fokuss - izturība.</span></figcaption></figure><figure class="prog__f rv"><div class="ph prog__i"><img src="assets/par-mani/img/prog-2-after-cycling.webp" alt="Kristers 2024. gadā" loading="lazy"></div><figcaption><b>2024</b><span>Tie paši muskuļi, nedaudz šķiedrainiāki: ļoti zems tauku procents no profesionālās riteņbraukšanas, bet bez muskuļu apjoma.</span></figcaption></figure><figure class="prog__f rv"><div class="ph prog__i"><img src="assets/par-mani/img/prog-3-now.webp" alt="Kristers 2026. gadā" loading="lazy" class="prog__zoom"></div><figcaption><b>2026</b><span>Vispusīga attīstība, īpaši ķermeņa augšdaļā. Veselīgs tauku procents un labākie bodybuildinga principi muskuļu tonusam un balansam.</span></figcaption></figure></div></div><div class="beat beat--flip beat--card beat--fill"><div class="beat__t"><h3 class="h3 rv">Funkcionalitāte</h3><p class="lead rv">Mana ķermeņa mērķis nav tikai izskats. Liela daļa ir arī <b>funkcionalitāte, spēks un lokanība</b>, kā arī izturība un jauda.</p><p class="lead rv">Funkcionalitāte nozīmē spēju brīvi kustēties jebkurā vecumā un justies tāpat kā bērnībā.</p><p class="lead rv">Praksē tas ir spēt pacelt, nest, skriet, lēkt un mainīt virzienu bez sāpēm un bailēm no traumām. Tāpēc manos treniņos spēks, kustību amplitūda, līdzsvars un kardio iet kopā.</p><ul class="ticks rv"><li>To var sākt attīstīt jebkurā vecumā.</li><li>Ikvienam, kurš nav profesionāls sportists, tie ir pamatelementi, ko attīstīt.</li><li>Pievēršot tam uzmanību, tu ieguldi veselīgās un laimīgās vecumdienās.</li></ul></div><div class="beat__m"><div class="beat__stick"><figure class="ph rv"><img src="assets/par-mani/img/form-func2.webp" alt="Kristers sānskatā pie balkona durvīm" loading="lazy" style="object-position:50% 10%"></figure></div></div></div></div></section><section class="ch lite" id="sezona"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">03</span><div class="chh__txt"><h2 class="disp">2026. gads</h2><p class="chh__sub2">Divas lielas ambīcijas</p></div></header><div class="beat  beat--wide beat--hx"><div class="beat__t"><div class="bw rv"><span class="grad-dark">HYROX</span></div><p class="lead rv">Pirmais HYROX - uzreiz Pro kategorijā. Programmu veidoju pats: pētīju pasaules līmeņa treneru metodes, analizēju tās un ar dažādu mākslīgā intelekta rīku palīdzību izveidoju personalizētu plānu, kurā apvienoju stipro pušu uzturēšanu ar vājo pušu pilnveidošanu. Tehniku apguvu Latvijas vadošo HYROX treneru vadībā.</p><p class="lead rv">Sacensībās finišēju ar laiku 1:12 - tikai 2 minūtes no sava mērķa. 2027. gadā plānoju startēt atkal, ar to pašu plānu, uzlabotu ar jaunākajām zināšanām.</p></div><div class="beat__m"><div class="beat__stick"><div class="hx8"><div class="hx8__grid"><figure class="ph hx8__s rv"><img src="assets/par-mani/img/hx-run2.webp" alt="Skrējiens HYROX Rīga" loading="lazy"></figure><figure class="ph hx8__s rv"><img src="assets/par-mani/img/hx-push2.webp" alt="Sled push HYROX Rīga" loading="lazy"></figure><figure class="ph hx8__s rv"><img src="assets/par-mani/img/hx-row.webp" alt="Airēšana HYROX Rīga" loading="lazy"></figure><figure class="ph hx8__s rv"><img src="assets/par-mani/img/hx-pull2.webp" alt="Sled pull HYROX Rīga" loading="lazy"></figure></div><figure class="ph hx8__main rv"><img src="assets/par-mani/img/hx-flex3.webp" alt="Kristers HYROX Rīga skatuvē" loading="lazy"></figure></div></div></div></div><div class="beat beat--flip beat--wide"><div class="beat__t"><div class="bw rv"><span class="grad-dark">IRONMAN</span></div><p class="lead rv">3,8 km peldēšana, 180 km velo un maratons. Mentāli tam gatavojos visu gadu, bet fiziski profesionāli tam pievērsos aptuveni mēnesi pirms sacensībām.</p><p class="lead rv">Mainīgi laikapstākļi, celšanās piecos no rīta un visa diena kustībā. Fiziski tas bija viens no grūtākajiem izaicinājumiem, mentāli to sāku just aptuveni 2 stundas pirms finiša. Finišēju pat 2 stundas ātrāk, nekā biju plānojis.</p><p class="lead rv">Plānošana un loģistika ar komandu, profesionāli treniņi un atjaunošanās process, pielāgots uzturs un psiholoģiskie treniņi palīdzēja sasniegt šo mērķi ar pirmo piegājienu.</p></div><div class="beat__m"><div class="beat__stick"><div class="imx"><div class="imx__top"><figure class="ph imx__fin rv"><img src="assets/par-mani/img/im-finish.webp" alt="Kristers šķērso IRONMAN Tallinn finiša līniju" loading="lazy"></figure><figure class="ph imx__medal rv"><img src="assets/par-mani/img/im-medal.webp" alt="Kristers ar IRONMAN Tallinn medaļu" loading="lazy"></figure></div><div class="imx__row"><figure class="imx__leg rv"><div class="ph"><img src="assets/par-mani/img/im-swim.webp" alt="Peldēšana IRONMAN Tallinn" loading="lazy"></div><figcaption><b>1:29</b><span>Peldēšana 3,8 km</span></figcaption></figure><figure class="imx__leg rv"><div class="ph"><img src="assets/par-mani/img/im-bike.webp" alt="Velo IRONMAN Tallinn" loading="lazy"></div><figcaption><b>4:51</b><span>Velo 180 km</span></figcaption></figure><figure class="imx__leg rv"><div class="ph"><img src="assets/par-mani/img/im-run.webp" alt="Skriešana IRONMAN Tallinn" loading="lazy"></div><figcaption><b>4:07</b><span>Skriešana 42,2 km</span></figcaption></figure><div class="imx__tot rv"><b>10:50</b><span>Kopā</span></div></div></div></div></div></div></div></section><section class="ch dark" id="arpus"><div class="wrap"><header class="chh rv chh--one"><span class="chh__no" aria-hidden="true">04</span><div class="chh__txt"><h2 class="disp"><span class="gk">Ārpus</span> profesionālā sporta</h2></div></header><div class="arp"><div class="arp__l"><div class="intro rv"><p class="lead">Sportošanu nesaistu tikai ar treniņiem sporta zālē. Ikdienā veidoju Ansoneri Fitness pārgājienus, kuros aicinu aktīvus cilvēkus pavadīt laiku kopā. Esmu pieņēmis izaicinājumu „Pagrabs”, piedalījies dažādos sportiskos pasākumos un regulāri izkopis savas sporta deju prasmes.</p><p class="lead">Tā attīstu sevi ne tikai vispusīgi fiziski, bet arī pilnveidoju savu mentālo un intelektuālo bagātību.</p></div><div class="arp__duo"><figure class="ph gal__i rv"><img src="assets/par-mani/img/race-drift-r.webp" alt="Dažāda veida sportiski pasākumi" loading="lazy"><figcaption>Dažāda veida sportiski pasākumi</figcaption></figure><figure class="ph gal__i rv"><img src="assets/par-mani/img/hob-handstand.webp" alt="Spēja kustēties ikdienā" loading="lazy"><figcaption>Spēja kustēties ikdienā</figcaption></figure></div></div><div class="arp__g"><figure class="ph gal__i rv"><img src="assets/par-mani/img/hob-hike-crew.webp" alt="Ansoneri Fitness pārgājieni" loading="lazy"><figcaption>Ansoneri Fitness pārgājieni</figcaption></figure><figure class="ph gal__i rv"><img src="assets/par-mani/img/hob-dance.webp" alt="Sporta deju sacensības" loading="lazy"><figcaption>Sporta deju sacensības</figcaption></figure><figure class="ph gal__i rv"><img src="assets/par-mani/img/hob-challenge.webp" alt="Izaicinājums „Pagrabs”" loading="lazy"><figcaption>Izaicinājums „Pagrabs”</figcaption></figure><figure class="ph gal__i rv"><img src="assets/par-mani/img/hob-hike-beach.webp" alt="70 km pārgājiens gar jūru" loading="lazy"><figcaption>70 km pārgājiens gar jūru</figcaption></figure></div></div></div></section><section class="ch lite" id="izglitiba"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">05</span><div class="chh__txt"><h2 class="disp"><span class="grad-dark">Zinātne un izglītība</span><br>kā pamats manai pieredzei</h2></div></header><div class="edu edu9 rv"><div class="edu__bg" aria-hidden="true"></div><img src="assets/par-mani/img/rsu-wide.webp" alt="Kristers RSU izlaidumā" loading="lazy"><div class="edu__t"><p class="lead rv">Mana zinātkāre ir pamatā manai padziļinātajai izglītībai. Metodes, ko izmantoju praksē, arvien vairāk izlaižu caur zinātnes, teorijas un pētījumu bāzi.</p><p class="lead rv">Viss, ko lietoju pats un dodu saviem klientiem, ir zinātniski pamatots - zelta standarts <b class="gk">treniņu teorijā, uztura zinātnē un psiholoģiskajā sagatavošanā</b>.</p><ul class="cred"><li class="rv"><span class="cred__k">MSc</span><div><b>Sporta zinātnes maģistrs</b><span>Specializācija - psiholoģiskā sagatavošana.</span></div></li><li class="rv"><span class="cred__k">BSc</span><div><b>Divas bakalaura kvalifikācijas</b><span>Šosejas riteņbraukšanas vecākais treneris un sporta skolotājs.</span></div></li><li class="rv"><span class="cred__k">RSU</span><div><b>Jaunais pētnieks</b><span>Akadēmiski un starptautiski projekti, kuros piedalos kā laborants, vecākais laborants, jaunais pētnieks un eksperts partnerību veidošanā.</span></div></li><li class="rv"><span class="cred__k">PhD</span><div><b>Ceļā uz doktorantūru</b><span>Pašlaik gaidu atbildi par uzņemšanu doktorantūrā sporta zinātnē.</span></div></li></ul></div></div><div class="beat beat--flip beat--tight beat--fill"><div class="beat__t"><h3 class="h3 rv">Akadēmiskā domāšana</h3><p class="lead rv">Universitātē esmu ne tikai students, bet arī pētnieks un vieslektors, un drīzumā vadīšu lekcijas par sportistu psiholoģisko sagatavošanu un testēšanu. Strādāju ar psiholoģiskās diagnostikas metodēm un starptautiskā pētījumā par sportistu labbūtību.</p><p class="lead rv">Mani iedvesmo pieeja, ko popularizē tādas zinātnes rokzvaigznes kā Dr. Endrjū Hūbermens un Dr. Pīters Attija: padziļināti izpētīt noteiktas veselības tēmas, lasīt jaunākos un zelta standarta pētījumus, analizēt tos un pārbaudīt - gan uz sevis, gan darbā ar klientiem.</p><p class="lead rv">Mans mērķis ir uzzināt par fitnesu un veselību cik vien iespējams daudz un pārvērst to vienkāršā, saprotamā sistēmā, kurai var sekot ikviens. Tā akadēmiskā domāšana kļūst par praksi.</p></div><div class="beat__m"><div class="beat__stick"><figure class="ph rv"><img src="assets/par-mani/img/rsu-lecture2.webp" alt="Kristers RSU konferencē stāsta par determinācijas testu" loading="lazy" style="object-position:50% 45%"></figure></div></div></div><div class="blend rv"><img src="assets/par-mani/img/rsu-blazer.webp" alt="Kristers diskusijā RSU" loading="lazy"><div class="blend__card"><h3 class="blend__h">Zinātnes <span class="gk">pievienotā vērtība</span><br>manai metodei</h3><div class="sci4"><div><span class="sci4__n">01</span><b>Sporta zinātne</b><p>Periodizācija, progresīvā slodze un testi. Treniņš tiek plānots posmos, lai forma augtu, nevis tiktu iztērēta.</p></div><div><span class="sci4__n">02</span><b>Uztura zinātne</b><p>Enerģija, olbaltumvielas un uzturs ap treniņu - lai ķermenis atjaunojas un pielāgojas, nevis tikai nogurst.</p></div><div><span class="sci4__n">03</span><b>Sporta psiholoģija</b><p>Motivācija, mērķi, uzmanība un ieradumi. Bieži tieši galva izšķir, vai plāns tiek izpildīts.</p></div><div><span class="sci4__n">04</span><b>Akadēmiskā domāšana</b><p>Kritiski lasīt pētījumus, šķirot faktus no mītiem un katru metodi vispirms pārbaudīt.</p></div></div></div></div></div></section><section class="ch dark" id="koucings"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">06</span><div class="chh__txt"><h2 class="disp">Kā es izmantoju savas<br><span class="gk">zināšanas koučingā</span></h2></div></header><div class="beat  beat--card beat--fill beat--steps"><div class="beat__t"><h3 class="h3 rv">Individuāla pieeja</h3><p class="lead rv">Mans koučings sākas nevis ar gatavu plānu, bet ar individuālu interviju: iztaujāju par tavu pagātni, traumām un vēlmēm.</p><p class="lead rv">Zinātne man dod pamatprincipus, bet tas, kā tos pielietot, ir atkarīgs no tava mērķa, budžeta, grafika un sportiskās vēstures. Tāpēc katra sadarbība iet cauri četriem soļiem.</p></div><div class="beat__m"><div class="beat__stick"><figure class="ph rv"><img src="assets/par-mani/img/desk-two-clean.webp" alt="Kristers strādā ar klienta plānu" loading="lazy" style="object-position:50% 78%"></figure></div></div></div><ol class="steps steps--row"><li class="rv"><span class="steps__n">01</span><b>Konteksts</b><p>Pirmā saruna, pilnais profils un testi. Noskaidroju tavus mērķus, ierobežojumus un to, kā izskatās tava īstā nedēļa - darbs, ģimene, miegs un stress.</p></li><li class="rv"><span class="steps__n">02</span><b>Plānošana</b><p>Plāns, kas iederas tavā dzīvē: treniņi pa dienām, uzturs, atjaunošanās un mentālie rīki. Slodze atbilst tavam līmenim, laikam un mērķim.</p></li><li class="rv"><span class="steps__n">03</span><b>Mentorings un pieskatīšana</b><p>Iknedēļas atskaite, saziņa un atbalsts - gan fiziski, gan mentāli. Ja nedēļa neiet, plāns mainās tajā pašā nedēļā.</p></li><li class="rv"><span class="steps__n">04</span><b>Pielāgošana un testēšana</b><p>Ik pēc 4 nedēļām atkārtoti testi un pārskats - kas strādā, kas jāmaina un kāds ir nākamais mērķis.</p></li></ol><div class="cblend rv"><img src="assets/par-mani/img/desk-curved.webp" alt="Kristers analizē tehnikas video" loading="lazy"><div class="cblend__t"><h3 class="h3 rv">Dažādi mērķi, viena sistēma</h3><p class="lead rv">Tavs mērķis var būt noskriet pirmos 5 kilometrus, pirmais maratons vai pat IRONMAN. Tā var būt arī labāka forma un enerģija biznesā un ikdienā.</p><p class="lead rv">Katram klientam izmantoju to pašu sistēmu: pamatprincipus ņemu no savas pieredzes, bet pielāgoju individuālām vajadzībām.</p><p class="lead rv">Esmu strādājis ar iesācējiem, riteņbraucējiem, elites sportistiem un biznesa klientiem Latvijā un ārzemēs - veidojot treniņu plānus un koučojot, kā tos iekļaut ikdienas grafikā.</p><div class="stats stats--duo"><div class="rv"><b>30+</b><span>klienti ar individuālu plānu</span></div><div class="rv"><b>3</b><span>valstis: Latvija, Indija, Nīderlande</span></div></div></div></div><div class="cl-intro rv"><h3 class="h3">Katra klienta darbs ir <span class="gk">individuāls</span></h3><p class="lead">Katram savs mērķis, savs sākumpunkts un savs progress - tāpēc arī katrs plāns ir citāds. No šīs pieredzes izauga <b>Ansoneri Fitness</b>.</p></div><div class="clients"><figure class="ph cl rv"><img src="assets/par-mani/img/client-1.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="assets/par-mani/img/client-2.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="assets/par-mani/img/client-3.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="assets/par-mani/img/client-4.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="assets/par-mani/img/client-5.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="assets/par-mani/img/client-6.webp" alt="Kristers ar klientu" loading="lazy"></figure></div></div></section><section class="ch lite" id="filozofija"><div class="wrap"><header class="chh rv chh--big"><span class="chh__no" aria-hidden="true">07</span><div class="chh__txt"><h2 class="disp">Ansoneri Fitness<br><span class="grad-dark">filozofija</span></h2></div></header><div class="beat  beat--fill beat--phil"><div class="beat__t"><p class="lead rv">Mans sauklis - „uzzīmēts laboratorijā, pārbaudīts laukumā” - ir Ansoneri Fitness pamatā. Te apvienoju to, ko apguvu sporta karjeras laikā, izmēģināju uz sevis, izlasīju zinātnē un noskaidroju, kas maniem klientiem strādā vislabāk.</p>
+  <p class="lead rv">Tāpēc fitness nav tikai treniņi. Tas ir tavs dzīvesveids, kopējā labsajūta, tēls un ilgtspējīga uzvedība.</p><div class="princ6"><div class="rv"><span class="princ6__n">01</span><div><b>Ilgtspējīga domāšana</b><p>Nevis 30 dienu izaicinājums, bet ieradumi, kas paliek gadiem. Mērķis ir forma, ko vari noturēt, nevis tikai uz brīdi sasniegt.</p></div></div><div class="rv"><span class="princ6__n">02</span><div><b>Mūsdienīgi principi</b><p>Pētījumos balstīta metodika, dati un tehnoloģijas. Ja kaut kas nestrādā vai nav pierādīts, to neizmantoju - bez mītiem un modes tendencēm.</p></div></div><div class="rv"><span class="princ6__n">03</span><div><b>Spēja attīstīties</b><p>Plāns aug kopā ar tevi. Katrs posms sagatavo nākamajam, un ar katru mēnesi labāk saproti, kā strādā tavs ķermenis.</p></div></div></div></div><div class="beat__m"><div class="beat__stick"><figure class="ph rv"><img src="assets/par-mani/img/life-pool2.webp" alt="Kristers pie baseina" loading="lazy" style="object-position:50% 45%"></figure></div></div></div><div class="lifex2 rv"><div class="lifex2__h"><h3 class="h3">Dzīvesveids</h3><p class="lead">Tas, kas notiek ārpus treniņiem, nosaka, cik daudz tu spēj izturēt ilgtermiņā. Mans dzīvesveids balstās četros pīlāros.</p></div><div class="lifex2__row"><figure class="lifex2__c rv"><div class="ph"><img src="assets/par-mani/img/hike-group.webp" alt="Kopiena" loading="lazy" style="object-position:50% 60%"></div><figcaption><span>01</span><b>Kopiena</b><p>Vieta, kur ar aktīviem cilvēkiem pārrunājam jaunākās fitnesa tendences.</p></figcaption></figure><figure class="lifex2__c rv"><div class="ph"><img src="assets/par-mani/img/food.webp" alt="Uzturs" loading="lazy" style="object-position:50% 40%"></div><figcaption><span>02</span><b>Uzturs</b><p>Atbilstošs un pielāgots manām ikdienas sportiskajām vajadzībām.</p></figcaption></figure><figure class="lifex2__c rv"><div class="ph"><img src="assets/par-mani/img/recovery-sauna.webp" alt="Atjaunošanās" loading="lazy" style="object-position:50% 40%"></div><figcaption><span>03</span><b>Atjaunošanās</b><p>Veids, kā pēc iespējas ātrāk atgūties starp slodzēm. Atpūta ir ļoti svarīga, lai spētu izturēt slodzi ilgtermiņā.</p></figcaption></figure><figure class="lifex2__c rv"><div class="ph"><img src="assets/par-mani/img/recovery-1.webp" alt="Mentālā labsajūta" loading="lazy" style="object-position:50% 25%"></div><figcaption><span>04</span><b>Mentālā labsajūta</b><p>Dažādas lietas, ko daru, lai ikdienā uzturētu optimismu un optimistisku skatu uz dzīvi.</p></figcaption></figure></div></div></div></section>
+<section class="offer"><div class="wrap">
+  <h2 class="disp rv offer-h">Sāksim <span class="gk">kopā</span></h2>
+  <p class="lead rv offer-sub">Izvēlies, kas tev der vislabāk - sākot ar patstāvīgu plānu līdz pat pilna laika mentoringam.</p><div class="offer7"><article class="oc oc--fp rv"><div class="oc__img"><img src="assets/par-mani/img/offer-fp2.webp" alt="PDF plāns" loading="lazy" style="object-position:50% 12%"></div><div class="oc__b"><h3>PDF plāns</h3><div class="oc__price">29<span class="cur">€</span><small>vienreiz</small></div><p>2 mēnešu plāns iesācējiem „Fitnesa pamati” - uzreiz e-pastā.</p><ul class="oc__feats"><li>Treniņi, uzturs un padomi</li><li>Gym, kardio un funkcionālie treniņi</li><li>Sāc jau šodien</li></ul><a class="oc__btn" href="https://payhip.com/b/WHw8V" target="_blank" rel="noopener">Saņemt plānu</a></div></article><article class="oc oc--plan rv"><div class="oc__img"><img src="assets/par-mani/img/desk-pdf.webp" alt="Plāns tieši tev" loading="lazy" style="object-position:50% 38%"></div><div class="oc__b"><h3>Plāns tieši tev</h3><div class="oc__price">150<span class="cur">€</span><small>vienreiz</small></div><p>Personalizēts plāns 2 mēnešiem. Es to izveidoju, tu seko pats.</p><ul class="oc__feats"><li>Sākuma saruna un tavs profils</li><li>Treniņu plāns un uztura vadlīnijas</li><li>Stratēģiskā konsultācija</li></ul><a class="oc__btn" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pasūtīt plānu</a></div></article><article class="oc oc--mentor rv"><span class="o-orbit" aria-hidden="true"><span class="o-band"></span></span><div class="oc__img"><img src="assets/par-mani/img/offer-mentor2.webp" alt="Mentorings - saruna pie galda" loading="lazy" style="object-position:50% 50%"><span class="oc__badge">Ātrākais rezultāts</span></div><div class="oc__b"><h3>Mentorings</h3><div class="oc__price">300<span class="cur">€</span><small>mēnesī</small></div><p>Viss, kas nepieciešams fitnesa apgūšanai un savas veselības un dzīves kvalitātes uzlabošanai.</p><ul class="oc__feats"><li>4 konsultācijas mēnesī</li><li>Plāns pielāgots katru nedēļu</li><li>Iknedēļas atskaite un testi</li><li>Treniņu, uztura un dzīvesveida plāns</li></ul><a class="oc__btn oc__btn--main" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pieteikties</a></div></article><article class="oc oc--call rv"><div class="oc__img"><img src="assets/par-mani/img/offer-consult.webp" alt="Konsultācija" loading="lazy" style="object-position:50% 50%"></div><div class="oc__b"><h3>Konsultācija</h3><div class="oc__price">50<span class="cur">€</span><small>stundā</small></div><p>Viena saruna specifiskam risinājumam.</p><ul class="oc__feats"><li>Klātienē Rīgā vai tiešsaistē</li><li>Atbildes uz taviem jautājumiem</li><li>Skaidrs nākamais solis</li></ul><a class="oc__btn" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pieteikt konsultāciju</a></div></article></div>
+  <div class="close7 rv"><p class="close7__q">Cik tālu tu esi<br>no savas labākās formas?</p><span class="close7__sub">5 jautājumi, 1 minūte</span><a class="cta" href="index.html#tavs-profils">Uzzināt</a></div>
+</div></section>
+</main>
+<footer class="foot5"><div class="wrap">
+  <div class="foot6__lock"><span class="kl foot6__kl"><span class="kl__first">Kristers</span><span class="kl__last">Ansons<span class="kl__sq"></span></span></span><div class="foot5__line"></div></div>
+  <div class="foot5__row"><span class="foot5__social"><a href="privatuma-politika.html">Privātuma politika</a><a class="foot5__ico" href="https://www.instagram.com/ansons_k/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a><a class="foot5__ico" href="https://www.linkedin.com/in/kristers-ansons-109006262/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5v6M8 7.6v.1M11.5 16.5v-6M11.5 13.2c0-1.6 1-2.7 2.4-2.7s2.3 1 2.3 2.7v3.3"/></svg></a></span></div>
+  <p class="foot5__copy">© 2026 Ansoneri, Rīga</p>
+</div></footer>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var links=[].slice.call(document.querySelectorAll('.tnav a')),bar=document.querySelector('.tnav__bar'),nav=document.getElementById('tnav'),hero=document.querySelector('.hero5'),secs=[].slice.call(document.querySelectorAll('section.ch'));
+function tick(){var y=scrollY,vh=innerHeight;nav.classList.toggle('show',y>hero.offsetHeight-80);
+ var mid=y+vh*.45,idx=0,p=0;secs.forEach(function(s,i){if(mid>=s.offsetTop){idx=i;p=Math.min(1,(mid-s.offsetTop)/s.offsetHeight)}});
+ links.forEach(function(a,i){a.classList.toggle('on',i===idx)});var a=links[idx],f=links[0].offsetLeft;bar.style.transform='translateX('+f+'px)';bar.style.width=(a.offsetLeft-f+a.offsetWidth*p)+'px';
+ if(window.innerWidth<900&&nav._i!==idx){nav._i=idx;nav.querySelector('.tnav__in').scrollTo({left:a.offsetLeft-20,behavior:'smooth'})}}
+addEventListener('scroll',tick,{passive:true});
+var H=document.getElementById('hero'),st=H.querySelector('.h9__stage'),bg=H.querySelector('.h9__bg'),fg=H.querySelector('.h9__fig'),gh=H.querySelector('.h9__ghost'),gl=H.querySelector('.h9__glow'),tx=H.querySelector('.hero5__in');
+var red=window.matchMedia('(prefers-reduced-motion: reduce)').matches,raf=0;
+function para(){raf=0;var y=Math.max(0,scrollY),h=H.offsetHeight;if(y>h*1.2)return;var k=Math.min(1,y/h);
+ st.style.transform='translate3d(0,'+(y*.14)+'px,0)';
+ tx.style.transform='translate3d(0,'+(-y*.06)+'px,0)';tx.style.opacity=Math.max(0,1-k*.9);}
+var hv=document.getElementById('heroVid');if(hv&&'IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].isIntersecting?hv.play().catch(function(){}):hv.pause()}).observe(H);
+['pointerdown','touchstart','scroll'].forEach(function(ev){addEventListener(ev,function(){if(hv&&hv.paused&&scrollY<innerHeight)hv.play().catch(function(){})},{once:true,passive:true})});
+if(!red){addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(para)},{passive:true});para();}
+var kl=H.querySelector('.kl'),ln=H.querySelector('.hero8__line');function lw(){var a=kl.getBoundingClientRect(),q=kl.querySelector('.kl__sq').getBoundingClientRect();ln.style.width=(q.right-a.left)+'px'}lw();addEventListener('resize',lw);if(document.fonts)document.fonts.ready.then(lw);
+requestAnimationFrame(function(){H.classList.add('is-in')});addEventListener('resize',tick);tick();
+links.forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var t=document.getElementById(a.dataset.k);var h=t.querySelector('.chh');window.scrollTo({top:h.getBoundingClientRect().top+scrollY-110,behavior:'smooth'})})});
+})();
+</script>
+</body></html>
