@@ -770,8 +770,8 @@ label.q__t small { display: inline !important; margin-left: 10px; }
   const REC = {
     consult: ["Konsultācija", "50 €", "Sāksim ar sarunu par veselību un to, kas tevi ierobežo. Plāns sekos, kad zināsim, kas ir droši tavā situācijā."],
     start: ["Konsultācija", "50 €", "Sāksim ar vienu sarunu. Izrunāsim tavu profilu, un tu aiziesi ar skaidriem pirmajiem soļiem. Ja gribēsi iet tālāk, no šīs sarunas varam turpināt ar mentorship."],
-    plan: ["Patstāvīgais plāns", "150 €", "Tavs pamats ir stabils, un ritmu tu proti noturēt. Personīgs plāns dos virzienu, ko vari izpildīt {pats|pati}."],
-    mentor: ["Elite Coaching Mentorship", "300 € mēnesī", "Tev noderēs struktūra un kāds, kas palīdz noturēt ritmu. Viss vienā cenā: konsultācijas, testi, materiāli, treniņu plāns un pielāgošana katru nedēļu."],
+    plan: ["Plāns tieši tev", "150 €", "Tavs pamats ir stabils, un ritmu tu proti noturēt. Personīgs plāns dos virzienu, ko vari izpildīt {pats|pati}."],
+    mentor: ["Mentorings", "300 € mēnesī", "Tev noderēs struktūra un kāds, kas palīdz noturēt ritmu. Viss vienā cenā: konsultācijas, testi, materiāli, treniņu plāns un pielāgošana katru nedēļu."],
   };
   const band = (v) => (v < 45 ? 0 : v < 70 ? 1 : 2);
   const READY = ["Daudz neizmantota potenciāla", "Stabila bāze", "Tuvu savam potenciālam"];
@@ -906,7 +906,7 @@ label.q__t small { display: inline !important; margin-left: 10px; }
     "Slodze": "Load", "Kapacitāte": "Capacity",
     /* recommendation and offer */
     "Konsultācija": "Consultation", "Sāksim ar vienu sarunu. Izrunāsim tavu profilu, un tu aiziesi ar skaidriem pirmajiem soļiem. Ja gribēsi iet tālāk, no šīs sarunas varam turpināt ar mentorship.": "We start with one conversation. We go through your profile and you leave with clear first steps. If you want to go further, we can continue with mentorship from there.", "Kad būsi {gatavs|gatava}": "When you are ready", "Sākuma saruna, tavs profils, treniņu plāns un uztura vadlīnijas. Es to izveidoju, tu seko {pats|pati}.": "A starting conversation, your profile, a training plan and nutrition guidelines. I build it, you follow it.", "Sarunas beigās zināsi savus pirmos soļus un to, vai tev der iet tālāk.": "By the end of the conversation you will know your first steps and whether going further suits you.", "Sāksim ar sarunu par veselību un to, kas tevi ierobežo. Plāns sekos, kad zināsim, kas ir droši tavā situācijā.": "We will start with a conversation about your health and what is limiting you. The plan will follow once we know what is safe in your situation.",
-    "Patstāvīgais plāns": "Self-guided plan", "Tavs pamats ir stabils, un ritmu tu proti noturēt. Personīgs plāns dos virzienu, ko vari izpildīt {pats|pati}.": "Your base is solid and you know how to keep a rhythm. A personal plan will give you a direction you can follow on your own.",
+    "Plāns tieši tev": "A plan made for you", "Mentorings": "Mentorship", "Personalizēts plāns 2 mēnešiem. Es to izveidoju, tu seko {pats|pati}.": "A personal plan for 2 months. I build it, you follow it yourself.", "Stratēģiskā konsultācija": "Strategy consultation", "Tavs pamats ir stabils, un ritmu tu proti noturēt. Personīgs plāns dos virzienu, ko vari izpildīt {pats|pati}.": "Your base is solid and you know how to keep a rhythm. A personal plan will give you a direction you can follow on your own.",
     "Tev noderēs struktūra un kāds, kas palīdz noturēt ritmu. Viss vienā cenā: konsultācijas, testi, materiāli, treniņu plāns un pielāgošana katru nedēļu.": "You will benefit from structure and someone who helps you keep the rhythm. Everything in one price: consultations, tests, materials, a training plan and adjustments every week.",
     " Tu teici, ka tev der plāns, ko izpildi {pats|pati}.": " You said a plan you follow on your own suits you.",
     " Tu teici, ka tev palīdzētu regulāra pārbaude. Tieši to dod mentorship.": " You said regular check-ins would help you. That is exactly what mentorship gives.",
@@ -1118,12 +1118,12 @@ label.q__t small { display: inline !important; margin-left: 10px; }
   /* what each starting point includes - the same offer as on the home page (#mentor) */
   const CHECK = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>`;
   const OFFER = {
-    mentor: { tag: "Elite Coaching", t: "Mentorship", price: "300 €", per: "mēnesī", badge: "Ātrākais rezultāts",
+    mentor: { tag: "Elite Coaching", t: "Mentorings", price: "300 €", per: "mēnesī", badge: "Ātrākais rezultāts",
       hook: "Personīgi veidots plāns, ko realizējam kopā. Es esmu blakus katru nedēļu, un viss nepieciešamais ir iekļauts.",
       feats: ["4 konsultācijas mēnesī", "Plāns pielāgots katru nedēļu", "Iknedēļas atskaite: es laicīgi pamanu, kad tev nesanāk", "Regulāra testēšana un progresa salīdzināšana", "Treniņu, uztura un dzīvesveida plāns", "Vērtīgi uzziņas materiāli, kas paliek tev"], cmp: true },
-    plan: { tag: "Sākuma plāns", t: "Patstāvīgais plāns", price: "150 €", per: "vienreiz", badge: "",
-      hook: "Sākuma plāns patstāvīgai lietošanai. Es to izveidoju, tu seko {pats|pati}.",
-      feats: ["Sākuma saruna un tavs profils", "Treniņu plāns un uztura vadlīnijas", "Plāns, kas balstīts uz tavām 3 prioritātēm", "Ja dzīvē kaut kas mainās, plāns jāveido no jauna"], cmp: true },
+    plan: { tag: "Sākuma plāns", t: "Plāns tieši tev", price: "150 €", per: "vienreiz", badge: "",
+      hook: "Personalizēts plāns 2 mēnešiem. Es to izveidoju, tu seko {pats|pati}.",
+      feats: ["Sākuma saruna un tavs profils", "Treniņu plāns un uztura vadlīnijas", "Plāns, kas balstīts uz tavām 3 prioritātēm", "Stratēģiskā konsultācija"], cmp: true },
     consult: { tag: "Pirmais solis", t: "Konsultācija", price: "50 €", per: "stundā", badge: "",
       hook: "Viena saruna par tavu jautājumu. Klātienē Rīgā vai tiešsaistē.",
       feats: ["Izrunājam šo profilu un to, kas tevi ierobežo", "Atbildes uz taviem jautājumiem", "Skaidrs nākamais solis", "Ja vajag, palīdzu saprast, pie kura speciālista vērsties"], cmp: false },
@@ -1163,10 +1163,10 @@ label.q__t small { display: inline !important; margin-left: 10px; }
     const tags = [a.age ? esc(a.age) + T(" gadi", " years old") : "", a.freq ? esc(a.freq) + T(" treniņi nedēļā", " sessions a week") : "", a.exp ? T("Pieredze: ", "Experience: ") + esc(optLabel(a.exp)).toLowerCase() : "", a.time ? esc(L(a.time)) + T(" nedēļā treniņiem", " a week for training") : ""].filter(Boolean).map((t) => `<span>${t}</span>`).join("")
       + (a.goal || []).map((x) => `<span class="goal">${esc(L(x))}</span>`).join("");
     const ALT = {
-      mentor: ["Alternatīva", "Patstāvīgais plāns", "150 € vienreiz", "Sākuma saruna, tavs profils, treniņu plāns un uztura vadlīnijas. Es to izveidoju, tu seko {pats|pati}. Plāns netiek pielāgots katru nedēļu: ja dzīvē kaut kas mainās, tas jāveido no jauna."],
-      plan: ["Ja gribi vairāk atbalsta", "Elite Coaching Mentorship", "300 € mēnesī", "Plāns, ko pielāgoju katru nedēļu, 4 konsultācijas mēnesī un iknedēļas atskaite: es laicīgi pamanu, kad tev nesanāk."],
-      start: a.Cinv === "50-150 €" ? ["Alternatīva", "Patstāvīgais plāns", "150 € vienreiz", "Sākuma saruna, tavs profils, treniņu plāns un uztura vadlīnijas. Es to izveidoju, tu seko {pats|pati}."]
-        : ["Kad būsi {gatavs|gatava}", "Elite Coaching Mentorship", "300 € mēnesī", "Plāns, ko pielāgoju katru nedēļu, 4 konsultācijas mēnesī un iknedēļas atskaite: es laicīgi pamanu, kad tev nesanāk."],
+      mentor: ["Alternatīva", "Plāns tieši tev", "150 € vienreiz", "Sākuma saruna, tavs profils, treniņu plāns un uztura vadlīnijas. Es to izveidoju, tu seko {pats|pati}. Plāns netiek pielāgots katru nedēļu: ja dzīvē kaut kas mainās, tas jāveido no jauna."],
+      plan: ["Ja gribi vairāk atbalsta", "Mentorings", "300 € mēnesī", "Plāns, ko pielāgoju katru nedēļu, 4 konsultācijas mēnesī un iknedēļas atskaite: es laicīgi pamanu, kad tev nesanāk."],
+      start: a.Cinv === "50-150 €" ? ["Alternatīva", "Plāns tieši tev", "150 € vienreiz", "Sākuma saruna, tavs profils, treniņu plāns un uztura vadlīnijas. Es to izveidoju, tu seko {pats|pati}."]
+        : ["Kad būsi {gatavs|gatava}", "Mentorings", "300 € mēnesī", "Plāns, ko pielāgoju katru nedēļu, 4 konsultācijas mēnesī un iknedēļas atskaite: es laicīgi pamanu, kad tev nesanāk."],
     }[r.rec];
     const alt = ALT ? `<div class="rec__alt"><span class="mono">${L(ALT[0])}</span><div class="rec__alt-h"><b>${L(ALT[1])}</b><em>${L(ALT[2])}</em></div><p>${L(ALT[3])}</p></div>` : "";
     const STEP3 = L({ mentor: "48 stundu laikā pēc sarunas saņem plānu pirmajam mēnesim.", plan: "48 stundu laikā pēc sarunas saņem savu plānu.", consult: "Sarunas beigās zināsi, kas ir droši tavā situācijā un ar ko sākt.", start: "Sarunas beigās zināsi savus pirmos soļus un to, vai tev der iet tālāk." }[r.rec]);
