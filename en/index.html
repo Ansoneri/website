@@ -1633,6 +1633,89 @@ h1.kl{margin:0;font-weight:400}
 .fp-strip__go svg{width:18px;height:18px;transition:transform .3s linear}
 .fp-strip:hover .fp-strip__go svg{transform:translateX(4px)}
 @media (max-width:640px){.fp-strip{grid-template-columns:104px 1fr;gap:16px;padding:10px 16px 10px 10px;margin-top:40px}.fp-strip__d{font-size:14px}.fp-strip__go{letter-spacing:.14em;font-size:11px}.fp-strip__go b{font-size:18px;margin-right:6px}}
+
+/* 5 Dec 2026 (Kristers): the hero is one balanced group. Picture, rim light, figure and ANSONERI live in one 16:9 frame as tall as the hero,
+   so a very wide screen shows the whole torso; the frame and the name+text are centred together, keeping the gap between them; ANSONERI sits
+   right beside the body, its last letters behind the arm. */
+@media (min-width: 761px) {
+  #sakums { --H: min(100svh, 1040px); --B: calc(var(--H) * 1.7778);
+    --ka: clamp(84px, min(11.5vw, calc(var(--H) * .2)), 184px); --T: calc(var(--ka) * 3.56); --g: calc(var(--H) * .117);
+    --tl: calc(var(--B) * .626 - var(--g) - var(--T));
+    --X: max(calc(var(--gutter) - var(--tl)), min(calc((100vw - var(--tl) - var(--B) * .93) / 2), calc(100vw - var(--B) * .95))); background: #0e0e0e !important; }
+  #sakums .hero6__lock { --ka-size: var(--ka); }
+  #sakums .h9__stage { inset: auto; left: var(--X); top: calc(50% - var(--H) / 2); width: var(--B); height: var(--H);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 18%, #000 92%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 18%, #000 92%, transparent 100%); }
+  #sakums .h9__bg img, #sakums .h9__fig img { object-fit: cover; object-position: 50% 50%; }
+  #sakums[data-v="2"] .h9__ghost { left: 84.2% !important; right: auto !important; top: 50% !important; translate: -50% -50% !important; width: calc(var(--H) * .9) !important; }
+  #sakums .hero5__in { max-width: none !important; margin: 0 !important; padding-left: calc(var(--X) + var(--tl)) !important; padding-right: var(--gutter) !important; }
+}
+
+/* 5 Dec 2026 (Kristers chose version A): "How my method was built" is the road from cycling to today, five stops, each opens its Par mani chapter */
+.va__road{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;position:relative}
+.va__road::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:linear-gradient(90deg,#7a1a0e,#c8281c 30%,#ff6b1a 70%,rgba(245,243,238,.8));opacity:.9}
+.va__st a{display:grid;gap:10px;color:var(--bone);text-decoration:none;position:relative}
+.va__dot{width:16px;height:16px;border-radius:50%;background:#160504;box-shadow:inset 0 0 0 2px #ff6b1a}
+.va__y{font:500 11px/1.2 var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#ff9a5c;margin-top:6px}
+.va__img{display:block;aspect-ratio:4/5;border-radius:12px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.va__img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s linear}
+.va__st a:hover img{transform:scale(1.04)}
+.va__t{font-family:var(--f-display);font-weight:600;font-size:clamp(22px,1.8vw,30px);line-height:1.1;text-transform:uppercase;margin-top:-34px;position:relative}
+.va__d{font-size:15px;line-height:1.5;color:rgba(245,243,238,.72)}
+.va__end{display:flex;justify-content:center;margin-top:52px}
+@media (max-width:1000px){
+ .va__road{grid-template-columns:1fr;gap:0;margin-top:36px;padding-left:28px}
+ .va__road::before{left:7px;right:auto;top:8px;bottom:8px;width:2px;height:auto;background:linear-gradient(180deg,#7a1a0e,#c8281c 30%,#ff6b1a 70%,rgba(245,243,238,.8))}
+ .va__st a{grid-template-columns:104px 1fr;grid-template-rows:auto auto 1fr;column-gap:16px;row-gap:4px;padding:0 0 28px}
+ .va__dot{position:absolute;left:-28px;top:2px}
+ .va__y{grid-column:1/-1;margin:0 0 6px}
+ .va__img{grid-row:2/5;aspect-ratio:1;-webkit-mask-image:none;mask-image:none;border-radius:10px}
+ .va__t{margin:0;font-size:22px}
+ .va__d{font-size:14px}
+ .va__end{margin-top:24px}
+}
+/* the red is a little darker (Kristers, 5 Dec 2026): w2's red, the red run and its waves keep the same gradient at ~74% */
+.wipe--down .wipe__img { background-image: url("../assets/gen/wipe-down-soft-d.webp"); }
+.wipe--down { background: linear-gradient(180deg, #f5f3ee 50%, #380a07 50%); }
+#darbs .mvB__dot { background: #380a07; }
+.redrun { background:
+    radial-gradient(ellipse 120% 9% at 28% 16%, rgba(83,16,10,.30), rgba(83,16,10,0) 70%),
+    radial-gradient(ellipse 110% 8% at 74% 31%, rgba(16,3,2,.26), rgba(16,3,2,0) 70%),
+    radial-gradient(ellipse 120% 9% at 38% 47%, rgba(74,14,9,.26), rgba(74,14,9,0) 70%),
+    radial-gradient(ellipse 110% 8% at 68% 62%, rgba(16,3,2,.24), rgba(16,3,2,0) 70%),
+    linear-gradient(180deg, #380a07 0%, #320a06 26%, #2d0805 50%, #270704 calc(100% - 70vh), #180403 calc(100% - 48vh), #0a0302 calc(100% - 26vh), rgba(3,3,3,0) 100%); }
+
+/* 5 Dec 2026 (Kristers): the PDF plan strip reads like the old Par mani card (PDF plāns, 29 € vienreiz, three points, Saņemt plānu) and sits above "Which one to choose?" on the home page */
+.fp-strip{display:grid;grid-template-columns:150px minmax(0,1fr) auto;align-items:center;gap:26px;max-width:900px;margin:64px auto 0;padding:14px 26px 14px 14px;border-radius:14px;background:rgba(245,243,238,.035);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1);color:var(--bone)}
+.fp-strip__img{display:block;aspect-ratio:1;border-radius:9px;overflow:hidden}
+.fp-strip__img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s linear}
+.fp-strip__img:hover img{transform:scale(1.04)}
+.fp-strip__b{display:grid;gap:8px;min-width:0}
+.fp-strip__top{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px}
+.fp-strip__t{margin:0;font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(20px,1.7vw,24px);line-height:1.1;text-transform:uppercase;letter-spacing:.02em;color:#ff6b1a}
+.fp-strip__p{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:28px;line-height:1;color:var(--bone)}
+.fp-strip__p .cur{font-size:.6em;color:#ff6b1a;margin-left:2px;vertical-align:.5em}
+.fp-strip__p small{font:500 10px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,243,238,.55);margin-left:10px;vertical-align:.3em}
+.fp-strip__d{margin:0;font-size:15px;line-height:1.5;color:rgba(245,243,238,.8)}
+.fp-strip__f{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;line-height:1.45;color:rgba(245,243,238,.62)}
+.fp-strip__f li{display:flex;align-items:center;gap:8px}
+.fp-strip__f li::before{content:"";width:5px;height:5px;background:#ff6b1a;flex:none}
+.fp-strip__btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:8px;background:#050505;box-shadow:inset 0 0 0 1px rgba(245,243,238,.28);color:var(--bone);text-decoration:none;font:500 11.5px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:box-shadow .3s linear}
+.fp-strip__btn:hover{box-shadow:inset 0 0 0 1px rgba(255,107,26,.7)}
+@media (max-width:760px){
+ .fp-strip{grid-template-columns:96px minmax(0,1fr);gap:14px 16px;padding:12px;margin-top:44px}
+ .fp-strip__img{align-self:start}
+ .fp-strip__f{display:grid;gap:3px;font-size:13px}
+ .fp-strip__btn{grid-column:1/-1;width:100%}
+}
+
+/* 5 Dec 2026 (Kristers): closing photo a little higher - it starts above the headline and sits level with the text; footer descriptor a little bolder */
+@media (min-width: 1000px) {
+  .endw__bg::after { transform: translateY(-9%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.28) 26%, rgba(0,0,0,.78) 52%, #000 72%), linear-gradient(180deg, rgba(0,0,0,.25) 0%, #000 24%, #000 84%, transparent 97%);
+    mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.28) 26%, rgba(0,0,0,.78) 52%, #000 72%), linear-gradient(180deg, rgba(0,0,0,.25) 0%, #000 24%, #000 84%, transparent 97%); }
+}
+.foot__row > span:first-child { font-weight: 500; color: #2e2a26; }
+.fp-strip,.fp-strip *{box-sizing:border-box}
 </style>
 </head>
 <body>
@@ -1691,13 +1774,11 @@ h1.kl{margin:0;font-weight:400}
 
 
 <div class="redrun">
-<section class="ds ds3 on-red" id="pieredze"><div class="wrap">
-  <header class="sect-head"><h2 class="sect">How my method was built</h2><p class="sect-lead">Education, sport and working with people.</p></header>
-  <div class="ds__cols">
-    <article class="ds__col"><div class="ds__media"><img class="ds__one" src="../assets/v6/edu-graduation-solo.webp" alt="Kristers at his graduation, Riga Stradins University" style="width:100%;height:100%;object-fit:cover;object-position:50% 0%"></div><h3 class="ds__t">Education</h3><div class="ds__stats"><div class="ds__s"><span class="ds__v">MSc</span><p class="ds__l">in sport science</p><p class="ds__d">Mental preparation.</p></div><div class="ds__s"><span class="ds__v">BSc</span><p class="ds__l">in sport science</p><p class="ds__d">Cycling coach, PE teacher.</p></div><div class="ds__s"><span class="ds__v">RSU</span><p class="ds__l">junior researcher</p><p class="ds__d">On the path to a doctorate.</p></div><div class="ds__s"><span class="ds__v ds__v--w">Research</span><p class="ds__l">international projects</p><p class="ds__d">Sport-IE: Latvia, Lithuania, Taiwan.</p></div></div></article>
-    <article class="ds__col"><div class="ds__media ds__mosaic"><img class="m1" src="../assets/v6/sport-cycling.webp" alt="Kristers, arms raised, wins the criterium at the Riga cycling marathon 2024" style="object-position:50% 30%"><img class="m2" src="../assets/v6/sport-hyrox-flex.webp" alt="Kristers on the HYROX Riga podium" style="object-position:50% 22%"><img class="m3" src="../assets/v6/sport-ironman-finish.webp" alt="Kristers finishing IRONMAN Tallinn" style="object-position:72% 40%"></div><h3 class="ds__t">Sport</h3><div class="ds__stats"><div class="ds__s"><span class="ds__v ds__v--w ds__v--long">Cycling</span><p class="ds__l">6 years as a professional</p><p class="ds__d">2018-2024 · Latvian criterium champion, 2024</p></div><div class="ds__s"><span class="ds__v ds__v--w">HYROX</span><p class="ds__l">finish time 1:12</p><p class="ds__d">Riga 2026, Men Pro</p></div><div class="ds__s"><span class="ds__v ds__v--w">IRONMAN</span><p class="ds__l">finish time 10:50</p><p class="ds__d">Tallinn 2026</p></div><div class="ds__s"><span class="ds__v ds__v--w">Fitness</span><p class="ds__l">function, muscle, mobility</p></div></div></article>
-    <article class="ds__col" id="klienti"><div class="ds__media ds__grid6"><img src="../assets/v6/client-1.webp" alt="Kristers with a client in the gym" style="object-position:50% 30%"><img src="../assets/v6/client-run.webp" alt="Kristers running a race with a friend" style="object-position:50% 30%"><img src="../assets/v6/client-5.webp" alt="Kristers with a client at an outdoor session" style="object-position:50% 35%"><img src="../assets/v6/client-2.webp" alt="Kristers with a client in the gym" style="object-position:50% 30%"><img src="../assets/v6/client-3.webp" alt="Kristers with a client" style="object-position:50% 30%"><img src="../assets/v6/client-6.webp" alt="Kristers with a client in the gym" style="object-position:50% 40%"></div><h3 class="ds__t">Clients</h3><div class="ds__stats"><div class="ds__s"><span class="ds__v">30+</span><p class="ds__l">clients</p></div><div class="ds__s"><span class="ds__v ds__v--w">International</span><p class="ds__l">Riga, India, the Netherlands</p></div><div class="ds__s"><span class="ds__v ds__v--w">Individual</span><p class="ds__l">a personal approach, 1:1 sessions</p></div><div class="ds__s"><span class="ds__v ds__rot" id="rotV" aria-live="off">1 session</span><p class="ds__l">how long we work together</p><p class="ds__d">From one consultation to several years</p></div></div></article>
-  </div></div></section>
+<section class="ds ds3 on-red va" id="pieredze"><div class="wrap">
+  <header class="sect-head"><h2 class="sect">How my method was built</h2><p class="sect-lead">Everything I have learned is now a system I build for you.</p></header>
+  <ol class="va__road"><li class="va__st"><a href="../par-mani.html#ritenis"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2012-2024</span><span class="va__img"><img src="../assets/par-mani/img/cyc-podium-2024hd.webp" alt="Kristers on the Latvian championship podium, 2024" loading="lazy" style="object-position:50% 30%"></span><span class="va__t">Cycling</span><span class="va__d">6 professional seasons in Italy, Estonia and France. Latvian criterium champion, 2024.</span></a></li><li class="va__st"><a href="../par-mani.html#forma"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2024-2025</span><span class="va__img"><img src="../assets/par-mani/img/form-func2.webp" alt="Kristers after his cycling career" loading="lazy" style="object-position:50% 25%"></span><span class="va__t">Fitness</span><span class="va__d">From endurance to strength, muscle and function - on the same principles.</span></a></li><li class="va__st"><a href="../par-mani.html#sezona"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2026</span><span class="va__img"><img src="../assets/par-mani/img/im-finish.webp" alt="Kristers at the IRONMAN Tallinn finish" loading="lazy" style="object-position:50% 30%"></span><span class="va__t">HYROX + IRONMAN</span><span class="va__d">HYROX Pro 1:12 in Riga. IRONMAN 10:50 in Tallinn - 2 hours faster than planned.</span></a></li><li class="va__st"><a href="../par-mani.html#izglitiba"><span class="va__dot" aria-hidden="true"></span><span class="va__y">Science</span><span class="va__img"><img src="../assets/par-mani/img/rsu-lecture2.webp" alt="Kristers giving a lecture" loading="lazy" style="object-position:50% 30%"></span><span class="va__t">MSc and RSU</span><span class="va__d">Master of sport science, junior researcher at RSU, on the way to a doctorate.</span></a></li><li class="va__st" id="klienti"><a href="../par-mani.html#koucings"><span class="va__dot" aria-hidden="true"></span><span class="va__y">Today</span><span class="va__img"><img src="../assets/par-mani/img/client-1.webp" alt="Kristers with a client in the gym" loading="lazy" style="object-position:50% 30%"></span><span class="va__t">30+ clients</span><span class="va__d">In Riga, India and the Netherlands. Everything above - in one system for you.</span></a></li></ol>
+  <div class="va__end"><a class="cta cta--ghost" href="../par-mani.html">Learn more about me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a></div>
+</div></section>
 
 
 <section class="mv on-red" id="darbs" data-v="b" data-c="1">
@@ -1737,6 +1818,7 @@ h1.kl{margin:0;font-weight:400}
     <header class="sect-head"><h2 class="sect">Offer</h2><p class="sect-lead">From the first step to the full system.</p></header>
 <div class="o-tri" id="otri"><article class="o-card o-side t-plan"><span class="o-body" aria-hidden="true"></span><span class="o-wash" aria-hidden="true"></span><span class="o-edge" aria-hidden="true"></span><span class="o-spot" aria-hidden="true"></span><div class="o-inner"><h3>A plan made for you</h3><div class="o-sprice">150<span class="cur">€</span><small>one-off</small></div><p>A personal plan for 2 months. I build it, you follow it yourself.</p><ul class="o-feats"><li>A first conversation and your profile</li><li>Training plan and nutrition guidelines</li><li>Strategy consultation</li></ul><a class="cta cta--ghost" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Order the plan</a></div></article><article class="o-card o-mentor"><span class="o-halo o-halo--far" aria-hidden="true"><span class="o-band"></span></span><span class="o-halo o-halo--near" aria-hidden="true"><span class="o-band"></span></span><span class="o-orbit" aria-hidden="true"><span class="o-band"></span></span><span class="o-body" aria-hidden="true"></span><span class="o-wash" aria-hidden="true"></span><span class="o-edge" aria-hidden="true"></span><span class="o-spot" aria-hidden="true"></span><div class="o-inner"><span class="o-badge">Fastest results</span><span class="o-tag">Elite Coaching</span><h3>Mentorship</h3><div class="o-mprice">300<span class="cur">€</span></div><p class="o-per">per month</p><p class="o-hook">A personally built plan that we carry out together. I am with you every week, and everything you need is included.</p><ul class="o-mfeats"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>4 consultations a month</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Plan adjusted every week</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Weekly check-in: I notice early when things are not working</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Regular testing and progress comparison</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Training, nutrition and lifestyle plan</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Valuable reference materials that stay with you</span></li></ul><a class="cta" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Apply <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a><a class="o-note" href="../profils.html?lang=en">or start with the free profile</a></div></article><article class="o-card o-side t-call"><span class="o-body" aria-hidden="true"></span><span class="o-wash" aria-hidden="true"></span><span class="o-edge" aria-hidden="true"></span><span class="o-spot" aria-hidden="true"></span><div class="o-inner"><h3>Consultation</h3><div class="o-sprice">50<span class="cur">€</span><small>per hour</small></div><p>One conversation about your question.</p><ul class="o-feats"><li>In person in Riga or online</li><li>Answers to your questions</li><li>A clear next step</li></ul><a class="cta cta--ghost" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Book a consultation</a></div></article></div>
   
+<div class="fp-strip"><a class="fp-strip__img" href="https://payhip.com/b/WHw8V" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../assets/gen/fitnesa-pamati.webp" alt="" loading="lazy"></a><div class="fp-strip__b"><div class="fp-strip__top"><h3 class="fp-strip__t">PDF plan</h3><span class="fp-strip__p">29<span class="cur">€</span><small>one-off</small></span></div><p class="fp-strip__d">A 2-month plan for beginners, „Fitnesa pamati” (in Latvian) - straight to your e-mail.</p><ul class="fp-strip__f"><li>Training, nutrition and tips</li><li>Gym, cardio and functional training</li><li>Start today</li></ul></div><a class="fp-strip__btn" href="https://payhip.com/b/WHw8V" target="_blank" rel="noopener">Get the plan</a></div>
 <div class="cmp" aria-label="A plan made for you or mentorship">
   <h3 class="cmp__h">Which one to choose?</h3>
   <div class="cmp__t" role="table">
@@ -1751,19 +1833,19 @@ h1.kl{margin:0;font-weight:400}
   </div>
   <p class="cmp__note">In a study, people who trained with a coach beside them raised their load faster and gained more strength than those who did the same programme on their own (<a href="https://pubmed.ncbi.nlm.nih.gov/10862549/" target="_blank" rel="noopener">Mazzetti et al., 2000</a>).</p>
 </div>
-<a class="fp-strip" href="https://payhip.com/b/WHw8V" target="_blank" rel="noopener"><span class="fp-strip__img"><img src="../assets/gen/fitnesa-pamati.webp" alt="Ansoneri Fitnesa pamati - PDF plan" loading="lazy"></span><span class="fp-strip__b"><span class="fp-strip__eye">Start with a smaller step</span><span class="fp-strip__t">Fitnesa pamati</span><span class="fp-strip__d">An 8-week PDF plan in Latvian: training, nutrition and tips.</span><span class="fp-strip__go"><b>29 €</b>See the plan<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></span></span></a>
+
 </section>
 
-<section class="wipe wipe--up" id="w3" aria-label="Pro athlete results without a pro athlete schedule."><div class="wipe__stage"><div class="wipe__img"></div><div class="wipe__type wipe__a"><div><p class="wq">Pro athlete results without a pro athlete schedule.</p><span class="wipe__ans">A fitness system that saves you time.</span></div></div><div class="wipe__type wipe__b" aria-hidden="true"><div><p class="wq">Pro athlete results without a pro athlete schedule.</p><span class="wipe__ans">A fitness system that saves you time.</span></div></div></div></section>
+<section class="wipe wipe--up" id="w3" aria-label="Your fitness is the sum of your last 1000 choices."><div class="wipe__stage"><div class="wipe__img"></div><div class="wipe__type wipe__a"><div><p class="wq">Your fitness is the sum of your last 1000 choices.</p></div></div><div class="wipe__type wipe__b" aria-hidden="true"><div><p class="wq">Your fitness is the sum of your last 1000 choices.</p></div></div></div></section>
 
 <section class="endw" id="kontakti">
     <div class="endw__bg" style="--img:url('../assets/bench-g.webp')" aria-hidden="true"></div>
     <div class="endw__in wrap">
-      <h2 class="endw__h">Your fitness is the sum of your last 1000 choices.</h2>
-      <p class="endw__p">The next ones can be smarter. Start with the profile, and in our first conversation we will find what gives you the most.</p>
+      <h2 class="endw__h">Pro athlete results without a pro athlete schedule.</h2>
+      <p class="endw__p">Think about what you want to achieve and book a consultation. We will talk through the next steps from there.</p>
       <div class="endw__acts"><a class="cta" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Start your application <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a><a class="cta cta--ghost" href="../profils.html?lang=en">Full profile</a></div>
       <span class="close__note">The profile is free · consultation 50 €</span>
-      <p class="principle-it">Ansoneri principles - drawn in the lab, tested in the field</p>
+      <p class="principle-it">Strength and beauty, an unbeatable mind.</p>
     </div>
   </section>
 </main>
