@@ -336,8 +336,8 @@ TABLE = [
     ("en?'Menu':'Izvēlne'", "en?'Menu':'Menu'"),
     ("en?'Close menu':'Aizvērt izvēlni'", "en?'Close menu':'Close menu'"),
     # ---- round 3 (5 Dec 2026) ----
-    ('<p class="lead"><span class="hl">Elites fiziskās un psiholoģiskās sagatavotības entuziasts, hibrīdatlēts un sporta zinātnieks.</span> Cauri eksperimentiem un teorijām uz pasaules līmeņa fitnesa koučingu.</p>',
-     '<p class="lead"><span class="hl">Enthusiast of elite physical and psychological preparation, hybrid athlete and sport scientist.</span> Through experiments and theory to world-class fitness coaching.</p>'),
+    ('<p class="lead"><span class="hl">Elites fiziskās un psiholoģiskās sagatavotības treneris, hibrīdatlēts un sporta zinātnieks.</span> Cauri eksperimentiem un teorijām uz pasaules līmeņa fitnesa koučingu.</p>',
+     '<p class="lead"><span class="hl">Coach of elite physical and psychological preparation, hybrid athlete and sport scientist.</span> Through experiments and theory to world-class fitness coaching.</p>'),
     ('Mans koučings sākas nevis ar gatavu plānu, bet ar <span class="hl">individuālu interviju</span> par tavu pagātni, traumām un mērķiem. Tāpēc katra sadarbība ietver šos <span class="hl">4 soļus</span>, kas atkārtojas, līdz sasniedz savu ideālo formu un jūties pilnībā patstāvīgs turpināt bez manas palīdzības.',
      'My coaching does not start with a ready-made plan but with an <span class="hl">individual interview</span> about your past, injuries and goals. That is why every collaboration includes these <span class="hl">4 steps</span>, repeated until you reach your ideal shape and feel fully able to carry on without my help.'),
     ('Ar katru klientu vienojamies par precīzu pieeju - cik bieži tiekamies, kā sazināmies un ko mērām. Pieeja ir individuāla, bet sistēma, kas to vada, ir viena.',
