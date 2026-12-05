@@ -332,6 +332,9 @@ TABLE = [
     ("Spēks un daile, neuzvarams prāts.", "Strength and beauty, an unbeatable mind."),
     ("Apdomā, ko vēlies sasniegt, un piesakies uz konsultāciju. Par nākamajiem soļiem izrunāsim tālāk.",
      "Think about what you want to achieve and book a consultation. We will talk through the next steps from there."),
+    # ---- phone menu (5 Dec 2026) ----
+    ("en?'Menu':'Izvēlne'", "en?'Menu':'Menu'"),
+    ("en?'Close menu':'Aizvērt izvēlni'", "en?'Close menu':'Close menu'"),
     # ---- round 3 (5 Dec 2026) ----
     ('<p class="lead"><span class="hl">Elites fiziskās un psiholoģiskās sagatavotības entuziasts, hibrīdatlēts un sporta zinātnieks.</span> Cauri eksperimentiem un teorijām uz pasaules līmeņa fitnesa koučingu.</p>',
      '<p class="lead"><span class="hl">Enthusiast of elite physical and psychological preparation, hybrid athlete and sport scientist.</span> Through experiments and theory to world-class fitness coaching.</p>'),

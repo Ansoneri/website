@@ -1752,6 +1752,41 @@ h1.kl{margin:0;font-weight:400}
 
 /* map lead: "ķermenis un prāts" inline in the sentence, signature colour only (5 Dec 2026) */
 .mm-lead b.hl{display:inline!important;margin:0!important;font-family:inherit!important;font-size:inherit!important;line-height:inherit!important;text-transform:none!important;letter-spacing:0!important;text-wrap:wrap;padding:.06em 0 .12em}
+
+/* ---------- phone menu (5 Dec 2026) ---------- */
+.nav__burger{display:none}
+@media (max-width:900px){
+ .nav__burger{display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;width:44px;height:44px;margin-right:-8px;border:0;border-radius:22px;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent;flex:none}
+ .nav__burger span{display:block;width:22px;height:1.5px;background:var(--bone);border-radius:1px}
+ .nav:not(.is-on):not(.is-solid){opacity:1;pointer-events:none}
+ .nav:not(.is-on):not(.is-solid) .nav__lang{opacity:0;pointer-events:none}
+ .nav:not(.is-on):not(.is-solid) .nav__burger{pointer-events:auto;background:rgba(3,3,3,.38);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+ .nav__end{gap:8px!important}
+ .nav__end .cta svg{display:none}
+ .nav__end .cta{height:44px!important;padding:0 16px!important;letter-spacing:.16em!important}
+ .nav__end>.nav__lang{flex:none}
+}
+@media (max-width:374px){ .nav__end .cta{padding:0 12px!important;letter-spacing:.1em!important} .nav__end{gap:6px!important} }
+@media (max-width:340px){ .nav__end .cta{font-size:10px!important;padding:0 10px!important;letter-spacing:.06em!important} .nav__brand{font-size:20px!important} }
+.mnav{position:fixed;inset:0;z-index:70;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 18px) 26px calc(env(safe-area-inset-bottom,0px) + 30px);
+ background:radial-gradient(120% 60% at 100% 0%,rgba(122,26,14,.45),transparent 60%),rgba(5,4,4,.97);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+ opacity:0;visibility:hidden;transition:opacity .35s linear,visibility 0s linear .35s;overflow-y:auto}
+.mnav.is-open{opacity:1;visibility:visible;transition:opacity .35s linear}
+.mnav__top{display:flex;justify-content:space-between;align-items:center;height:44px}
+.mnav__brand{font-family:var(--f-surname);font-size:24px;line-height:1;text-transform:uppercase;transform:scaleX(1.17);transform-origin:left;color:var(--bone)}
+.mnav__brand .sq{display:inline-block;width:.2em;height:.2em;background:#ff6b1a;margin-left:.06em}
+.mnav__x{width:44px;height:44px;margin-right:-8px;border:0;background:transparent;position:relative;cursor:pointer}
+.mnav__x::before,.mnav__x::after{content:"";position:absolute;left:11px;right:11px;top:21px;height:1.5px;background:var(--bone);transform:rotate(45deg)}
+.mnav__x::after{transform:rotate(-45deg)}
+.mnav__line{height:2px;margin:22px 0 10px;background:linear-gradient(90deg,#7a1a0e 0%,#c8281c 26%,#ff6b1a 56%,#f4b49c 80%,#f5f3ee 100%);width:120px}
+.mnav ol{list-style:none;margin:0;padding:0;counter-reset:m}
+.mnav li{counter-increment:m;border-bottom:1px solid rgba(245,243,238,.09)}
+.mnav li a{display:flex;align-items:baseline;gap:16px;padding:15px 0;font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(26px,7.4vw,34px);line-height:1.15;text-transform:uppercase;color:var(--bone)}
+.mnav li a::before{content:"0" counter(m);font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;color:#ff9a5c;min-width:22px;transform:translateY(-6px)}
+.mnav li:first-child a{color:#ff7a2a}
+.mnav__end{margin-top:auto;padding-top:30px;display:flex;align-items:center;gap:14px}
+.mnav__end .cta{flex:1;opacity:1!important;pointer-events:auto!important}
+html.mnav-lock,html.mnav-lock body{overflow:hidden}
 </style>
 </head>
 <body>
@@ -1761,7 +1796,7 @@ h1.kl{margin:0;font-weight:400}
 <nav class="nav wrap" id="nav" aria-label="Galvenā navigācija">
   <a class="nav__brand" href="#top" aria-label="Kristers Ansons - sākums">Ansons<span class="sq"></span></a>
   <ul class="nav__links"><li><a href="par-mani.html">Par mani</a></li><li><a href="#elites-fitness">Veiktspēja</a></li><li><a href="#tavs-profils">Profils</a></li><li><a href="#pieredze">Metode</a></li><li><a href="#klienti">Klienti</a></li><li><a href="#darbs">Sadarbība</a></li><li><a href="#mentor">Piedāvājums</a></li></ul>
-  <div class="nav__end"><a class="cta cta--sm" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Sākt sadarbību <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a><a class="nav__lang" href="en/" hreflang="en" lang="en" aria-label="English">EN</a></div>
+  <div class="nav__end"><a class="cta cta--sm" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Sākt sadarbību <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a><a class="nav__lang" href="en/" hreflang="en" lang="en" aria-label="English">EN</a><button class="nav__burger" type="button" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button></div>
 </nav>
 <main id="top">
 <header class="hero5 hero9" id="sakums" data-v="2" data-c="a">
@@ -2315,6 +2350,27 @@ h1.kl{margin:0;font-weight:400}
   lead.addEventListener("transitionend", measure);
   if ("ResizeObserver" in window) new ResizeObserver(() => measure()).observe(sec);
   measure();
+})();
+</script>
+
+<script>
+(function(){
+  var nav=document.querySelector('#nav'), btn=nav&&nav.querySelector('.nav__burger'); if(!btn) return;
+  var en=(document.documentElement.lang||'').indexOf('en')===0;
+  btn.setAttribute('aria-label', en?'Menu':'Izvēlne');
+  var m=document.createElement('div'); m.className='mnav'; m.id='mnav'; m.setAttribute('role','dialog'); m.setAttribute('aria-modal','true'); m.setAttribute('aria-label', en?'Menu':'Izvēlne');
+  var links=[].slice.call(nav.querySelectorAll('.nav__links a')).map(function(a){return '<li><a href="'+a.getAttribute('href')+'">'+a.textContent+'</a></li>'}).join('');
+  var cta=nav.querySelector('.nav__end .cta'), lang=nav.querySelector('.nav__lang');
+  m.innerHTML='<div class="mnav__top"><a class="mnav__brand" href="#top">Ansons<span class="sq"></span></a><button class="mnav__x" type="button" aria-label="'+(en?'Close menu':'Aizvērt izvēlni')+'"></button></div><div class="mnav__line"></div><ol>'+links+'</ol><div class="mnav__end"></div>';
+  if(cta) m.querySelector('.mnav__end').appendChild(cta.cloneNode(true));
+  if(lang) m.querySelector('.mnav__end').appendChild(lang.cloneNode(true));
+  document.body.appendChild(m);
+  function set(o){ m.classList.toggle('is-open',o); document.documentElement.classList.toggle('mnav-lock',o); btn.setAttribute('aria-expanded',o?'true':'false'); if(o) m.querySelector('.mnav__x').focus(); else btn.focus({preventScroll:true}); }
+  btn.addEventListener('click',function(){set(true)});
+  m.querySelector('.mnav__x').addEventListener('click',function(){set(false)});
+  m.addEventListener('click',function(e){ var a=e.target.closest('a'); if(a) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&m.classList.contains('is-open')) set(false); });
+  matchMedia('(min-width:901px)').addEventListener('change',function(q){ if(q.matches) set(false); });
 })();
 </script>
 </body></html>
