@@ -56,8 +56,6 @@ TABLE = [
      '<a class="nav__lang" href="../" hreflang="lv" lang="lv" aria-label="Latviski">LV</a>'),
 
     # ---- hero ----
-    ('<p class="lead">Elites fiziskās un psiholoģiskās sagatavotības entuziasts, hibrīdatlēts un sporta zinātnieks. Cauri eksperimentiem un teorijām uz pasaules līmeņa fitnesa koučingu.</p>',
-     '<p class="lead">Elite physical and psychological preparation enthusiast, hybrid athlete and sport scientist. Through experiments and theory to world-class fitness coaching.</p>'),
     ('<p class="lead">Ar <span class="hl">14 gadu pieredzi</span> augstu sasniegumu sportā un <span class="hl">maģistra grādu sporta zinātnē</span>, jūtos kā grāmatu nūģis ar muskuļiem. Jau <span class="hl">30+ klienti</span> ir saņēmuši manu palīdzību savas veselības un fitnesa formas uzlabošanā.</p>',
      '<p class="lead">With <span class="hl">14 years of experience</span> in high-performance sport and a <span class="hl">master\'s degree in sport science</span>, I feel like a book nerd with muscles. <span class="hl">30+ clients</span> have already had my help improving their health and fitness.</p>'),
     ('Iepazīsti mani tuvāk<svg', 'Get to know me<svg'),
@@ -69,8 +67,8 @@ TABLE = [
 
     # ---- performance map ----
     ('aria-label="Pilna veiktspēja"', 'aria-label="Full performance"'),
-    ("<b>Augstākā līmeņa fitness nav tikai izskats.</b> Tas ir daudzu īpašību un rīcību kopums, kurā <em>ķermenis un prāts</em> strādā tev par labu.",
-     "<b>Top-level fitness is not just about looks.</b> It is a whole set of qualities and habits, where <em>body and mind</em> work in your favour."),
+    ("<b>Augstākā līmeņa fitness nav tikai izskats.</b> Tas ir daudzu īpašību un rīcību kopums, kurā <b class=\"hl\">ķermenis un prāts</b> strādā tev par labu.",
+     "<b>Top-level fitness is not just about looks.</b> It is a whole set of qualities and habits, where <b class=\"hl\">body and mind</b> work in your favour."),
     ("<strong>Pilna<br>veiktspēja</strong>", "<strong>Full<br>performance</strong>"),
     ("Ķermenis, kas spēj", "A capable body"),
     ("Tu vari skriet, lēkt, nest un celt bez bailēm savainoties. Kāpnes, kalni un sacensības ir prieks, nevis pārbaudījums.",
@@ -192,7 +190,6 @@ TABLE = [
 
     # ---- how my method came about ----
     ("Kā tapusi mana metode", "How my method was built"),
-    ('alt="Kristers ar klientu sporta zālē"', 'alt="Kristers with a client in the gym"'),
     ('alt="Kristers ar klientu āra treniņā"', 'alt="Kristers with a client at an outdoor session"'),
     ("1 reize", "1 session"),
     ('"12 ned."', '"12 weeks"'),
@@ -335,9 +332,18 @@ TABLE = [
     ("Spēks un daile, neuzvarams prāts.", "Strength and beauty, an unbeatable mind."),
     ("Apdomā, ko vēlies sasniegt, un piesakies uz konsultāciju. Par nākamajiem soļiem izrunāsim tālāk.",
      "Think about what you want to achieve and book a consultation. We will talk through the next steps from there."),
+    # ---- round 3 (5 Dec 2026) ----
+    ('<p class="lead"><span class="hl">Elites fiziskās un psiholoģiskās sagatavotības entuziasts, hibrīdatlēts un sporta zinātnieks.</span> Cauri eksperimentiem un teorijām uz pasaules līmeņa fitnesa koučingu.</p>',
+     '<p class="lead"><span class="hl">Enthusiast of elite physical and psychological preparation, hybrid athlete and sport scientist.</span> Through experiments and theory to world-class fitness coaching.</p>'),
+    ('Mans koučings sākas nevis ar gatavu plānu, bet ar <span class="hl">individuālu interviju</span> par tavu pagātni, traumām un mērķiem. Tāpēc katra sadarbība ietver šos <span class="hl">4 soļus</span>, kas atkārtojas, līdz sasniedz savu ideālo formu un jūties pilnībā patstāvīgs turpināt bez manas palīdzības.',
+     'My coaching does not start with a ready-made plan but with an <span class="hl">individual interview</span> about your past, injuries and goals. That is why every collaboration includes these <span class="hl">4 steps</span>, repeated until you reach your ideal shape and feel fully able to carry on without my help.'),
+    ('Ar katru klientu vienojamies par precīzu pieeju - cik bieži tiekamies, kā sazināmies un ko mērām. Pieeja ir individuāla, bet sistēma, kas to vada, ir viena.',
+     'With every client we agree on the exact approach - how often we meet, how we keep in touch and what we measure. The approach is individual, the system behind it is one.'),
+    ('alt="Kristers RSU pētījumu laboratorijā"','alt="Kristers in the RSU research lab"'),
+    ('alt="Kristers ar klientiem sporta zālē"','alt="Kristers with clients in the gym"'),
+    ('alt="Konsultāciju stūris Kristera studijā"','alt="The consultation corner in Kristers\'s studio"'),
+    ('Neesi gatavs tik daudz investēt?','Not ready to invest that much?'),
     # ---- how we work: the four steps from Par mani (5 Dec 2026) ----
-    ('<b class="mv-k">Individuāla pieeja.</b> Mans koučings sākas nevis ar gatavu plānu, bet ar <span class="hl">individuālu interviju</span> par tavu pagātni, traumām un vēlmēm. Tāpēc katra sadarbība iet cauri <span class="hl">četriem soļiem</span>, kas atkārtojas, līdz sasniedz savu formu.',
-     '<b class="mv-k">An individual approach.</b> My coaching does not start with a ready-made plan but with an <span class="hl">individual interview</span> about your past, injuries and wishes. That is why every collaboration goes through <span class="hl">four steps</span>, repeated until you reach your shape.'),
     ("Pirmā saruna, pilnais profils un testi. Noskaidroju tavus mērķus, ierobežojumus un to, kā izskatās tava īstā nedēļa - darbs, ģimene, miegs un stress.",
      "The first conversation, the full profile and tests. I find out your goals, your limits and what your real week looks like - work, family, sleep and stress."),
     ('alt="Kristers sarunā ar klientu pie galda"', 'alt="Kristers talking with a client at a table"'),
@@ -373,7 +379,6 @@ TABLE = [
     ('alt="Kristers uz Latvijas čempionāta pjedestāla 2024"', 'alt="Kristers on the Latvian championship podium, 2024"'),
     ('alt="Kristers pēc riteņbraukšanas karjeras"', 'alt="Kristers after his cycling career"'),
     ('alt="Kristers IRONMAN Tallinn finišā"', 'alt="Kristers at the IRONMAN Tallinn finish"'),
-    ('alt="Kristers lasa lekciju"', 'alt="Kristers giving a lecture"'),
     ("Uzzini par mani vairāk <svg", "Learn more about me <svg"),
 
     # ---- footer ----
