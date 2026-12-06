@@ -374,7 +374,7 @@ TABLE = [
     ('<span class="va__t">Riteņbraukšana</span>', '<span class="va__t">Cycling</span>'),
     ('<span class="va__t">MSc un RSU</span>', '<span class="va__t">MSc and RSU</span>'),
     ('<span class="va__t">30+ klienti</span>', '<span class="va__t">30+ clients</span>'),
-    ("6 profesionālās sezonas Itālijā, Igaunijā un Francijā. LČ kritērijā 1. vieta, 2024.", "6 professional seasons in Italy, Estonia and France. Latvian criterium champion, 2024."),
+    ("6 profesionālās sezonas Itālijā, Igaunijā un Francijā. Vairāki pjedestāli Latvijas čempionātos elites grupā.", "6 professional seasons in Italy, Estonia and France. Several elite podiums at the Latvian championships."),
     ("No izturības uz spēku, muskuļiem un funkcionalitāti - ar tiem pašiem principiem.", "From endurance to strength, muscle and function - on the same principles."),
     ("HYROX Pro 1:12 Rīgā. IRONMAN 10:50 Tallinā - 2 stundas ātrāk par plānoto.", "HYROX Pro 1:12 in Riga. IRONMAN 10:50 in Tallinn - 2 hours faster than planned."),
     ("Sporta zinātnes maģistrs, RSU jaunais pētnieks, ceļā uz doktorantūru.", "Master of sport science, junior researcher at RSU, on the way to a doctorate."),
