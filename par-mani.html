@@ -1194,7 +1194,12 @@ b.hl,.lite b.hl,.lite .lead b.hl,.dark .lead b.hl{background:var(--sig-d)!import
 #izglitiba .beat{align-items:start} #izglitiba .beat + .blend{margin-top:clamp(40px,5vw,80px)}
 
 /* 6 Dec 2026 (Kristers): lecture photo zoomed out and lower, so the head stays in the frame */
-@media (min-width:1000px){.beat__m .ph img[src*="rsu-lecture2"]{transform:none!important;object-position:42% 14%!important}}
+@media (min-width:1000px){
+ .beat--fill .beat__stick:has(img[src*="rsu-lecture2"]){position:static!important;height:auto!important}
+ .beat--fill .beat__stick>.ph:has(img[src*="rsu-lecture2"]){height:auto!important}
+ .beat--fill .beat__stick>.ph img[src*="rsu-lecture2"],.beat__m .ph img[src*="rsu-lecture2"]{transform:none!important;aspect-ratio:1/1!important;height:auto!important;object-position:50% 31%!important}
+}
+@media (max-width:999px){.beat__m .ph img[src*="rsu-lecture2"]{object-position:50% 0%!important;transform:scale(1.25)!important;transform-origin:54.5% 47.2%!important}}
 </style></head><body>
 <header class="hero5 hero9 hero12" id="hero" data-v="v" data-c="a">
   <div class="h9__stage hv" aria-hidden="true">
