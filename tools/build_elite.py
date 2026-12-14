@@ -134,10 +134,10 @@ page = f'''<body>
 <div class="beat beat--card beat--fill"><div class="beat__t"><h3 class="h3 rv">Satiekamies <span class="hl">katru nedēļu</span></h3>
 <p class="lead rv">Katrai sarunai ir savs uzdevums, lai mēnesis veido pilnu ciklu: <b class="hl">saprotam, mācāmies, noturam, izmērām.</b></p>
 <p class="lead rv">Tieši šajās sarunās plāns pārvēršas no lapas par tavu ikdienu. Tu jautā, es paskaidroju mehānismu, un kopā izlemjam nākamo soli.</p>{ME}</div>
-<div class="beat__m"><div class="beat__stick">{fig(A+"offer-mentor2.webp", "Kristers sarunā ar klientu", "55% 45%")}</div></div></div>
+<div class="beat__m"><div class="beat__stick">{fig(E+"bw-offer-mentor2.webp", "Kristers sarunā ar klientu", "55% 45%")}</div></div></div>
 {steps([("Sākuma saruna", "Mērķi, vēsture un ierobežojumi. Aizpildām tavu profilu un izdarām kustību pārbaudi, lai plāns sākas no tavas realitātes."), ("Treniņš kopā", "Tehnika galvenajos vingrinājumos un slodzes izjūta. Tu zini, kā izskatās labs atkārtojums un kad pievienot svaru."), ("Galva un ieradumi", "Motivācija, stress, miegs un tavs grafiks. Mentālās prasmes, kas notur ritmu brīžos, kad motivācija pazūd."), ("Pārskats un testi", "Izmērām progresu, salīdzinām ar sākumu un kopā izlemjam, kur nākamajā mēnesī liekam fokusu.")])}
 <div class="cl-intro rv"><h3 class="h3">Klātienē Rīgā vai <span class="gk">tiešsaistē</span></h3><p class="lead">Treniņš kopā zālē, saruna kafejnīcā vai video zvans. <b class="hl">Formātu pielāgojam tavai nedēļai,</b> nevis otrādi.</p></div>
-<div class="clients">{"".join(f'<figure class="ph cl rv"><img src="{A}client-{i}.webp" alt="Kristers ar klientu" loading="lazy"></figure>' for i in range(1, 7))}</div>
+<div class="clients">{"".join(f'<figure class="ph cl rv"><img src="{E}bw-client-{i}.webp" alt="Kristers ar klientu" loading="lazy"></figure>' for i in range(1, 7))}</div>
 </div></section>
 
 <section class="ch lite" id="plans"><div class="wrap">{chh("03", '<span class="grad-dark">Treniņu plāns,</span><br>kas veidots tev')}
@@ -203,7 +203,7 @@ page = f'''<body>
 <div class="msg me"><div class="voice"><i></i>{wave}</div><small>0:41 · 18:58</small></div>
 <div class="msg me">Ieliku Hevy 25 minūšu viesnīcas treniņu ar savu svaru. Svētdien atskaitē atzīmē, kā gāja.<small>18:59</small></div>
 <div class="msg you">Super, paldies<small>19:02</small></div></div></div></div></div>
-<div class="blend rv"><img src="{A}recovery-sauna.webp" alt="Kristers ar draugiem pēc pirts" loading="lazy" style="object-position:50% 40%"><div class="blend__card"><h3 class="blend__h">Atbalsts<br><span class="gk">ķermenim un galvai</span></h3>
+<div class="blend rv"><img src="{E}bw-recovery-sauna.webp" alt="Kristers ar draugiem pēc pirts" loading="lazy" style="object-position:50% 40%"><div class="blend__card"><h3 class="blend__h">Atbalsts<br><span class="gk">ķermenim un galvai</span></h3>
 <div class="sci4"><div><span class="sci4__n">01</span><b>Fiziski</b><p>Aizvietojam vingrinājumu, pielāgojam slodzi sāpošam plecam vai saīsinām treniņu.</p></div><div><span class="sci4__n">02</span><b>Mentāli</b><p>Kad motivācija pazūd vai dzīvē ir smaga nedēļa, runājam par to, kas tiešām notiek.</p></div><div><span class="sci4__n">03</span><b>Kad dzīve mainās</b><p>Ceļojums, slimība vai jauns darbs. Plāns mainās tajā pašā nedēļā.</p></div><div><span class="sci4__n">04</span><b>Atjaunošanās</b><p>Miegs, pirts un vieglās nedēļas ir ieplānotas tāpat kā treniņi.</p></div></div></div></div>
 </div></section>
 
@@ -217,7 +217,7 @@ page = f'''<body>
 <figure class="prog__f rv"><div class="ph prog__i"><img src="{A}prog-2-after-cycling.webp" alt="Kristers 2024. gadā" loading="lazy"></div><figcaption><b>2024</b><span>Ļoti zems tauku procents no profesionālās riteņbraukšanas, bet bez muskuļu apjoma.</span></figcaption></figure>
 <figure class="prog__f rv"><div class="ph prog__i"><img src="{A}prog-3-now.webp" alt="Kristers 2026. gadā" loading="lazy" class="prog__zoom"></div><figcaption><b>2026</b><span>Vispusīga attīstība, īpaši ķermeņa augšdaļā. To pašu salīdzināšanu darām ar tavām bildēm.</span></figcaption></figure>
 </div></div>
-<div class="blend rv"><img src="{A}rsu-blazer.webp" alt="Kristers diskusijā RSU" loading="lazy"><div class="blend__card"><h3 class="blend__h">Zinātne<br><span class="gk">aiz katra testa</span></h3>
+<div class="blend rv"><img src="{E}bw-rsu-blazer.webp" alt="Kristers diskusijā RSU" loading="lazy"><div class="blend__card"><h3 class="blend__h">Zinātne<br><span class="gk">aiz katra testa</span></h3>
 <div class="sci4"><div><span class="sci4__n">01</span><b>Sporta zinātne</b><p>Periodizācija un progresīvā slodze. Forma aug posmos, nevis tiek iztērēta.</p></div><div><span class="sci4__n">02</span><b>Pētniecība</b><p>RSU jaunais pētnieks, ceļā uz doktorantūru. Testēšana ir mans ikdienas darbs.</p></div><div><span class="sci4__n">03</span><b>Psiholoģija</b><p>Ko tu jūti, ir tikpat svarīgi kā tas, ko rāda svari.</p></div><div><span class="sci4__n">04</span><b>Godīgi skaitļi</b><p>Vienādi apstākļi katru reizi, lai salīdzinājums kaut ko nozīmē.</p></div></div></div></div>
 </div></section>
 
