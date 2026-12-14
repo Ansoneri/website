@@ -1,585 +1,1533 @@
 <!DOCTYPE html>
-<html lang="lv">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<meta name="description" content="Ansoneri Elite no iekšpuses: 4 konsultācijas mēnesī, iknedēļas atskaite, personalizēts treniņu plāns, uztura vadlīnijas, atbalsts un uzziņas materiāli.">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<html lang="lv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ansoneri Elite - kas ir iekšā</title>
-<style>
-/* Ansoneri stila komplekts v1 (frozen 10 Dec 2026) - values copied inline so every url() resolves from this page */
-@font-face{font-family:Oswald;font-weight:200 700;font-display:swap;src:url(../assets/par-mani/fonts/oswald-var.woff2) format('woff2')}
-@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(../assets/par-mani/fonts/manrope-var.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:300;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-300.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:400;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-400.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-500.woff2) format('woff2')}
-@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(../assets/par-mani/fonts/fraunces-italic.woff2) format('woff2')}
-@font-face{font-family:'Anton LV';font-display:swap;src:url(../assets/par-mani/fonts/anton-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
-@font-face{font-family:'Anton LV';font-display:swap;src:url(../assets/par-mani/fonts/anton-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF}
-:root{
-  --ink:#030303;--ink-2:#0c0b0a;--ink-3:#141210;--card:#110f0d;
-  --bone:#f5f3ee;--bone-2:#cfccc6;--bone-3:#8a857e;--line:rgba(245,243,238,.1);
-  --orange:#ff6b1a;--red:#c8281c;--oxblood:#5a120c;--peach:#f6ceb4;
-  --signature:linear-gradient(90deg,var(--oxblood) 0%,var(--red) 30%,var(--orange) 68%,var(--bone) 100%);
-  --f-surname:"Anton LV",Anton,Impact,sans-serif;--f-display:Oswald,"Arial Narrow",sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,monospace;--f-body:Manrope,system-ui,sans-serif;
-  --g:url("../assets/par-mani/img/grain.png");--gs:128px;
-  --gutter:max(20px,5vw);--space:clamp(96px,15vh,180px);
-  color-scheme:dark;
+<meta name="description" content="Ansoneri Elite no iekšpuses: 4 konsultācijas mēnesī, iknedēļas atskaite, personalizēts treniņu plāns, uztura vadlīnijas, atbalsts un uzziņas materiāli.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/par-mani/ansoneri-kit.css"><style>b{font-weight:700;color:var(--bone)}
+.kick{display:inline-flex;align-items:center;gap:12px}
+.kick::before{content:"";width:9px;height:10px;background:var(--orange)}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:end;overflow:hidden;background:url(../assets/par-mani/img/paper-rough.webp) center/900px,#070707;background-blend-mode:screen}
+.hero__media{position:absolute;right:0;top:0;bottom:0;width:min(62vw,100svh)}
+.hero__media img{width:100%;height:100%;object-fit:cover;object-position:70% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 30%),linear-gradient(180deg,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.hero__in{position:relative;z-index:2;padding:0 var(--gutter) 9vh;max-width:1240px;width:100%;margin:0 auto}
+.hero .first{font-family:var(--f-mono);font-weight:300;letter-spacing:.5em;text-transform:uppercase;font-size:clamp(12px,1.3vw,18px);color:var(--bone-2);margin:26px 0 10px}
+.hero h1{font-family:var(--f-surname);font-weight:400;text-transform:uppercase;font-size:clamp(84px,17vw,270px);line-height:.82;letter-spacing:.01em}
+.hero .role{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:14px;margin-top:20px;color:var(--orange)}
+.hero .lead{margin-top:18px;max-width:520px}
+@media (max-width:900px){.hero__media{width:100%;height:68svh;bottom:auto}}
+/* timeline nav */
+.tnav{position:sticky;top:0;z-index:60;background:rgba(7,7,7,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(245,243,238,.08)}
+.tnav__in{position:relative;max-width:1240px;margin:0 auto;padding:0 var(--gutter);display:flex;overflow-x:auto;scrollbar-width:none}
+.tnav a{flex:1 0 auto;display:grid;grid-template-columns:auto 1fr;column-gap:10px;align-items:baseline;padding:16px 18px 14px 0;color:var(--bone-3);transition:color .3s;min-width:150px}
+.tnav a span{font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;color:var(--bone-3);grid-row:span 2}
+.tnav a b{font-family:var(--f-display);font-weight:600;text-transform:uppercase;font-size:14px;letter-spacing:.04em;color:inherit}
+.tnav a i{font-style:normal;font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--bone-3);opacity:.8}
+.tnav a.on,.tnav a:hover{color:var(--bone)}
+.tnav a.on span{color:var(--orange)}
+.tnav__bar{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--signature);transition:transform .5s cubic-bezier(.2,.7,.2,1),width .5s}
+/* chapters */
+.ch{padding:calc(var(--space)*.85) 0}
+.chh{display:flex;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,90px)}
+.chh__no{font-family:var(--f-surname);font-size:clamp(110px,16vw,240px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(245,243,238,.3)}
+.band .chh__no{-webkit-text-stroke-color:rgba(3,3,3,.22)}
+.chh h2{font-size:clamp(40px,6vw,92px);padding-bottom:10px;margin-top:12px}
+.h3{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(28px,3.2vw,46px);line-height:1.08;margin:14px 0 22px}
+.lead{margin-bottom:18px}
+.lead i{font-style:italic}
+/* zigzag beats with sticky media */
+.beat{display:grid;gap:34px;margin-bottom:clamp(70px,10vw,140px)}
+.beat__m figure{margin:0}
+@media (min-width:1000px){
+ .beat{grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+ .beat--flip .beat__t{order:2}
+ .beat__t{padding-top:20px;min-height:70vh}
+ .beat__stick{position:sticky;top:96px}
 }
-*{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{overflow-x:clip;scroll-behavior:smooth}
-body{background:var(--ink);color:var(--bone);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;background:var(--g) repeat;background-size:var(--gs);opacity:.11;mix-blend-mode:overlay}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-:focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gutter)}
-.mono{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.24em;font-size:11px;font-weight:500}
-.disp{font-family:var(--f-display);font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:.005em}
-.lead{font-size:clamp(17px,1.45vw,19px);line-height:1.62;color:var(--bone-2);max-width:600px}
-.sq{display:inline-block;width:.105em;height:.122em;margin-left:.065em;background:var(--orange)}
-.sig{height:3px;width:140px;border-radius:2px;background:var(--signature);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .15s}
-.in .sig,.sig.in{transform:scaleX(1)}
-.ph{position:relative;overflow:hidden;border-radius:14px;background:var(--ink-3)}
-.ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.86) contrast(1.04)}
-.ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:var(--g) repeat;background-size:var(--gs);opacity:.35;mix-blend-mode:overlay}
-.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-b.hl,.hl{background:linear-gradient(90deg,#b81f10,#ff6b1a 55%,#ffb684);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+.ph{position:relative;overflow:hidden;border-radius:16px}
+.ph img{width:100%;height:auto;display:block}
+.beat__m .ph img{max-height:78vh;object-fit:cover}
+.ph figcaption{position:absolute;left:14px;bottom:12px;z-index:2;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone);padding:6px 10px;border-radius:999px;background:rgba(7,7,7,.6);backdrop-filter:blur(6px)}
+.stack{display:grid;gap:12px}
+/* timeline list */
+.tl{list-style:none;display:grid;gap:0;margin-top:8px}
+.tl li{display:grid;grid-template-columns:72px 1fr;gap:18px;padding:20px 0;border-top:1px solid rgba(245,243,238,.12)}
+.tl__y{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;color:var(--orange);padding-top:6px}
+.tl b{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:21px;line-height:1.2}
+.tl span{display:block;color:var(--bone-2);font-size:15.5px;margin-top:5px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0;margin-top:28px}
+.stats div{padding:20px 18px 20px 0;border-top:1px solid rgba(245,243,238,.14)}
+.stats b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(46px,5vw,76px);line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats span{display:block;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-2);margin-top:10px}
+/* progress */
+.prog{margin:0 0 clamp(70px,10vw,140px)}
+.prog__row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.prog__i img{aspect-ratio:3/4;object-fit:cover}
+.prog__note{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-3);margin-top:14px}
+@media (max-width:700px){.prog__row{grid-template-columns:repeat(3,1fr);gap:6px}.prog__i figcaption{font-size:8px;left:6px;bottom:6px;padding:4px 6px}}
+/* band (education) */
+.band{--bh:clamp(260px,30vw,440px);position:relative;isolation:isolate;color:var(--ink);background:url(../assets/par-mani/img/band-d2p.webp) top center/100% var(--bh) no-repeat,url(../assets/par-mani/img/band-p2d.webp) bottom center/100% var(--bh) no-repeat,#f9f8f4;padding:calc(var(--bh) + 10px) 0 !important}
+.band::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g) repeat;background-size:var(--gs);opacity:.5;pointer-events:none}
+.band .mono{color:var(--oxblood)}
+.band .lead{color:var(--text-on-bone)}
+.band b{color:var(--ink)}
+.band .h3,.band h2{color:var(--ink)}
+.cred{list-style:none;display:grid;gap:0;margin-top:18px}
+.cred li{display:grid;grid-template-columns:70px 1fr;gap:18px;padding:18px 0;border-top:1px solid rgba(3,3,3,.13)}
+.cred__k{font-family:var(--f-surname);font-size:28px;line-height:1;color:var(--red)}
+.cred b{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:19px;line-height:1.2}
+.cred span{display:block;color:var(--mute-on-bone);font-size:15px;margin-top:4px}
+.sci{display:grid;gap:14px;margin-top:22px}
+.sci__c{background:#0b0a09;color:var(--bone);border-radius:16px;padding:26px 26px 28px;position:relative;overflow:hidden}
+.sci__c::after{content:"";position:absolute;inset:0;background:var(--g) repeat;background-size:var(--gs);opacity:.45;mix-blend-mode:overlay;pointer-events:none}
+.sci__c:nth-child(2){background:linear-gradient(130deg,#1c0806,#5a120c 60%,#8f2c1f)}
+.sci__n{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;color:var(--orange)}
+.sci__c b{display:block;color:var(--bone) !important;font-family:var(--f-display);text-transform:uppercase;font-size:22px;margin:10px 0 8px}
+.sci__c p{color:var(--bone-2);font-size:15px;line-height:1.55}
+@media (min-width:800px){.sci{grid-template-columns:repeat(4,1fr)}}
+/* coaching */
+.steps{list-style:none;display:grid;gap:10px;margin-top:22px}
+.steps li{padding:20px 22px;border-radius:14px;background:rgba(245,243,238,.04);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1);display:grid;grid-template-columns:56px 1fr;column-gap:12px}
+.steps__n{font-family:var(--f-surname);font-size:38px;line-height:1;grid-row:span 2;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps b{font-family:var(--f-display);text-transform:uppercase;font-size:20px}
+.steps p{color:var(--bone-2);font-size:15px}
+.clients{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.clients img{aspect-ratio:3/4;object-fit:cover}
+@media (min-width:1000px){.clients{grid-template-columns:repeat(6,1fr)}}
+/* philosophy */
+.princ{display:grid;gap:0;margin-top:18px}
+.princ div{padding:22px 0;border-top:1px solid rgba(245,243,238,.14);display:grid;grid-template-columns:52px 1fr;column-gap:16px}
+.princ__n{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;color:var(--orange);padding-top:8px;grid-row:span 2}
+.princ b{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(22px,2.2vw,30px);line-height:1.1}
+.princ p{color:var(--bone-2);margin-top:6px}
+.life{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.life img{aspect-ratio:4/5;object-fit:cover}
+@media (max-width:700px){.life{grid-template-columns:1fr 1fr}.life figure:last-child{grid-column:span 2}.life figure:last-child img{aspect-ratio:16/10}}
+.offer-h{font-size:clamp(36px,5vw,72px);margin-top:14px}
+.plans{display:grid;gap:14px;margin-top:40px}
+.plan{position:relative;padding:28px;border-radius:18px;background:rgba(245,243,238,.04);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1);display:flex;flex-direction:column;gap:10px}
+.plan h3{font-family:var(--f-display);text-transform:uppercase;font-size:26px}
+.plan .amt{font-family:var(--f-surname);font-size:44px;line-height:1}
+.plan .amt small{font-family:var(--f-body);font-size:14px;color:var(--bone-2);margin-left:6px}
+.plan p{color:var(--bone-2);font-size:15px;flex:1}
+.plan .mono{color:var(--bone-3)}
+.plan__l{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--orange)}
+.plan--rec{background:linear-gradient(180deg,#140807,#0b0908);box-shadow:inset 0 0 0 1px rgba(255,107,26,.35),0 40px 90px -40px rgba(200,40,28,.5)}
+.badge{position:absolute;top:22px;right:22px;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--orange);color:#0b0a09}
+@media (min-width:900px){.plans{grid-template-columns:repeat(4,1fr)}}
+.foot{padding:var(--space) 0 64px;text-align:center}
+.foot .tag{margin-top:26px;color:var(--bone-2);font-family:var(--f-display);text-transform:uppercase;letter-spacing:.06em;font-size:15px}
 
-/* ---------- top bar ---------- */
-.top{position:absolute;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:26px var(--gutter)}
-.top__brand{font-family:var(--f-surname);font-size:22px;line-height:1;display:inline-block;transform:scaleX(1.17);transform-origin:left;letter-spacing:.01em}
-.top .mono{color:var(--bone-3);font-size:10px}
+/* ===== v4 ===== */
+/* hero with office photo */
+.hero4{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero4__bg{position:absolute;inset:0}
+.hero4__bg picture,.hero4__bg img{display:block;width:100%;height:100%}
+.hero4__bg img{object-fit:cover;object-position:100% 0%}
+.hero4__bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,3,3,.85) 0%,rgba(3,3,3,.45) 32%,rgba(3,3,3,0) 55%),linear-gradient(180deg,rgba(3,3,3,.35) 0%,transparent 20%,transparent 62%,var(--ink) 100%)}
+.hero4__in{position:relative;z-index:2;padding:0 var(--gutter) 10vh;max-width:1240px;width:100%;margin:0 auto}
+.hero4 .first{font-family:var(--f-mono);font-weight:300;letter-spacing:.5em;text-transform:uppercase;font-size:clamp(12px,1.3vw,18px);color:var(--bone-2);margin-bottom:10px}
+.hero4 h1{font-family:var(--f-surname);font-weight:400;text-transform:uppercase;font-size:clamp(84px,15vw,230px);line-height:.82}
+.hero4 .role{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:14px;margin-top:20px;color:var(--orange)}
+.hero4 .lead{margin-top:16px;max-width:500px}
+@media (max-width:999px){.hero4__bg{bottom:auto;height:72svh}.hero4__bg img{object-position:82% 25%}.hero4__bg::after{background:linear-gradient(180deg,rgba(3,3,3,.3) 0%,transparent 25%,transparent 55%,var(--ink) 100%)}}
+/* chapter header */
+.chh__y{font-family:var(--f-mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--bone-3)}
+.chh__sub{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(18px,1.8vw,24px);letter-spacing:.02em;line-height:1.35;max-width:760px;margin:-40px 0 clamp(50px,6vw,90px);color:var(--bone-2)}
+.ch{padding:calc(var(--space)*.8) 0}
+/* light chapters with plan streak transitions */
+.lite{--bh:clamp(240px,26vw,400px);position:relative;isolation:isolate;color:var(--ink);background:url(../assets/par-mani/img/band-d2p.webp) top center/100% var(--bh) no-repeat,url(../assets/par-mani/img/band-p2d.webp) bottom center/100% var(--bh) no-repeat,#f9f8f4;padding:calc(var(--bh) + 20px) 0 calc(var(--bh) + 20px)}
+.lite::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g) repeat;background-size:var(--gs);opacity:.5;pointer-events:none}
+.lite .lead{color:var(--text-on-bone)}
+.lite b{color:var(--ink)}
+.lite .h3,.lite h2,.lite .bw{color:var(--ink)}
+.lite .chh__no{-webkit-text-stroke-color:rgba(3,3,3,.22)}
+.lite .chh__y{color:var(--oxblood)}
+.lite .chh__sub{color:var(--mute-on-bone)}
+.lite .tl li{border-top-color:rgba(3,3,3,.13)}
+.lite .tl span{color:var(--mute-on-bone)}
+.lite .tl__y{color:var(--red)}
+.lite .stats div{border-top-color:rgba(3,3,3,.14)}
+.lite .stats b{background:linear-gradient(180deg,#ff6b1a,#c8281c 55%,#5a120c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lite .stats span{color:var(--oxblood)}
+.lite .princ div{border-top-color:rgba(3,3,3,.14)}
+.lite .princ p{color:var(--mute-on-bone)}
+.lite .princ__n{color:var(--red)}
+.lite .prog__note{color:var(--mute-on-bone)}
+.beat__t .h3:not(:first-child){margin-top:56px}
+/* image pair */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:clamp(70px,9vw,120px)}
+.pair img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.pair figure:first-child img{object-position:50% 40%}
+@media (min-width:1000px){.pair img{aspect-ratio:4/3}}
+/* RSU: never cut the head */
+.ph--top img,.beat__m .ph img{object-position:50% 12%}
+/* big words */
+.bw{font-family:var(--f-surname);font-weight:400;text-transform:uppercase;font-size:clamp(84px,11vw,176px);line-height:.86;letter-spacing:.01em;margin-bottom:22px}
+/* gallery */
+.gal{columns:2;column-gap:12px}
+.gal__i{break-inside:avoid;margin:0 0 12px}
+@media (min-width:900px){.gal{columns:3}}
+/* clients intro */
+.cl-intro{margin-top:20px;max-width:720px}
+/* philosophy header */
+.phh{margin-bottom:clamp(50px,7vw,100px)}
+.phh .chh__no{display:block;font-size:clamp(110px,16vw,240px)}
+.phh__t{font-size:clamp(48px,8vw,128px);line-height:.98;margin-top:10px}
+.grad-dark{background:linear-gradient(90deg,#5a120c,#c8281c 40%,#ff6b1a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.phh__s{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(20px,2.2vw,30px);line-height:1.3;margin-top:22px;color:var(--mute-on-bone)}
+.life{grid-template-columns:repeat(2,1fr)}
+@media (min-width:900px){.life{grid-template-columns:repeat(4,1fr)}}
+/* offer */
+.offer{padding:calc(var(--space)*.7) 0 calc(var(--space)*.4)}
+.offer .lead{margin-top:16px}
+
+/* ===== v5 ===== */
+/* plain digits everywhere: labels in Oswald (IBM Plex Mono has a dotted zero); KRISTERS keeps Plex Mono */
+:root{--f-mono:Oswald,"Arial Narrow",sans-serif;--seam:#170705}
+.lock__first{font-family:"IBM Plex Mono",ui-monospace,monospace!important}
+body::after{opacity:.15}
+.ph figcaption{font-size:11px;letter-spacing:.16em;font-weight:500}
+.tnav a span{font-size:12px;letter-spacing:.06em;font-weight:500}
+.tnav a i{font-size:11px;letter-spacing:.12em}
+.stats span,.tl__y,.prog__note,.plan__l{font-size:12px;letter-spacing:.14em;font-weight:500}
+.tl__y{font-size:14px;letter-spacing:.06em;padding-top:2px}
+
+/* ---------- hero: bench photo, washed out, grain ---------- */
+.hero5{position:relative;min-height:min(100svh,980px);display:flex;align-items:center;overflow:hidden;background:var(--ink)}
+.hero5__img{position:absolute;right:0;top:0;bottom:0;width:min(60vw,1000px)}
+.hero5__img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%),linear-gradient(180deg,#000 74%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%),linear-gradient(180deg,#000 74%,transparent 100%);mask-composite:intersect}
+.hero5__img img{width:100%;height:100%;object-fit:cover;object-position:62% 38%;filter:contrast(.86) saturate(.8) brightness(1.07) sepia(.06)}
+.hero5__img::after{content:"";position:absolute;inset:0;background:var(--g) repeat;background-size:110px;opacity:.45;mix-blend-mode:overlay;pointer-events:none}
+.hero5__in{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:clamp(110px,14vh,160px) var(--gutter) clamp(80px,10vh,120px)}
+.hero5__lock{--s:clamp(84px,12.5vw,196px)}
+.hero5__lock .lock__first{color:var(--bone-2)}
+.hero5__role{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:clamp(14px,1.2vw,17px);color:var(--orange);margin:clamp(22px,3vh,34px) 0 18px}
+.hero5 .lead{max-width:470px;margin-bottom:12px;color:var(--bone-2)}
+.hero5__facts{list-style:none;display:flex;gap:clamp(22px,3vw,44px);margin-top:28px;padding-top:22px;border-top:1px solid rgba(245,243,238,.14);max-width:470px}
+.hero5__facts b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(34px,3.2vw,46px);line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero5__facts span{display:block;font-family:var(--f-display);text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--bone-3);margin-top:8px}
+@media (max-width:999px){
+ .hero5{display:block;min-height:0}
+ .hero5__img{position:relative;width:100%;height:76svh;max-height:640px}
+ .hero5__img{-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+ .hero5__img img{object-position:58% 30%}
+ .hero5__in{margin-top:-22svh;padding-top:0;padding-bottom:70px}
+ .hero5__lock{--s:clamp(70px,22vw,140px)}
+}
+
+/* ---------- chapter header: number and text side by side, text centred on the number ---------- */
+.chh{display:flex;align-items:center;flex-wrap:nowrap;gap:clamp(16px,2.6vw,40px);margin-bottom:clamp(44px,6vw,90px)}
+.chh__no{flex:none;font-size:clamp(84px,14vw,220px);line-height:.78;padding-top:.04em}
+.chh__txt{min-width:0}
+.chh__y{font-family:var(--f-display);font-weight:500;font-size:clamp(12px,1vw,14px);letter-spacing:.22em;text-transform:uppercase;color:var(--bone-3);margin-bottom:12px}
+.chh h2{font-size:clamp(30px,5.2vw,84px);line-height:1.02;padding:0;margin:0}
+.chh__sub{margin:calc(clamp(44px,6vw,90px)*-.45) 0 clamp(50px,6vw,90px)}
+.chh--big h2{font-size:clamp(36px,7vw,118px);line-height:.98}
+.chh--big + .chh__sub{font-size:clamp(20px,2.2vw,30px)}
+@media (max-width:600px){.chh__y{margin-bottom:6px;font-size:11px}}
+
+/* ---------- transitions: one continuous gradient, one global grain, no hard line ---------- */
+.lite::before{display:none!important}
+.ch.dark{position:relative;background:linear-gradient(180deg,var(--seam) 0,#0e0504 16vh,#070303 32vh,var(--ink) 50vh,var(--ink) 100%)}
+.lite{--bh:clamp(300px,36vw,560px);padding:calc(var(--bh)*.92) 0 calc(var(--bh)*.92)!important;
+ background:linear-gradient(180deg,
+  var(--ink) 0,#0d0403 calc(var(--bh)*.08),#200806 calc(var(--bh)*.18),#3f0f09 calc(var(--bh)*.28),#6a1a0e calc(var(--bh)*.37),#9a2715 calc(var(--bh)*.45),#c93a1d calc(var(--bh)*.52),#e8602a calc(var(--bh)*.59),#f4874a calc(var(--bh)*.65),#f6aa7c calc(var(--bh)*.72),#f6c8aa calc(var(--bh)*.80),#f4ddcd calc(var(--bh)*.88),#f5ebe2 calc(var(--bh)*.94),#f5f3ee var(--bh),
+  #f5f3ee calc(100% - var(--bh)),
+  #f5ebe2 calc(100% - var(--bh)*.94),#f4ddcd calc(100% - var(--bh)*.88),#f6c8aa calc(100% - var(--bh)*.80),#f6aa7c calc(100% - var(--bh)*.72),#f4874a calc(100% - var(--bh)*.65),#e8602a calc(100% - var(--bh)*.59),#c93a1d calc(100% - var(--bh)*.52),#9a2715 calc(100% - var(--bh)*.45),#6a1a0e calc(100% - var(--bh)*.37),#3f0f09 calc(100% - var(--bh)*.28),#250a07 calc(100% - var(--bh)*.16),var(--seam) 100%)!important}
+.lite .chh__y{color:var(--oxblood)}
+.lite .chh__no{-webkit-text-stroke-color:rgba(3,3,3,.24)}
+
+/* ---------- beats ---------- */
+@media (min-width:1000px){
+ .beat--short .beat__t{min-height:0}
+ .beat--wide{grid-template-columns:.8fr 1.2fr}
+ .beat--wide.beat--flip{grid-template-columns:1.2fr .8fr}
+}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duo .ph img{aspect-ratio:3/4;object-fit:cover;max-height:none}
+.beat__stick > .ph + .ph{margin-top:12px}
+
+/* feature card: pro seasons over a dark photo with grain */
+.feat{position:relative;overflow:hidden;border-radius:22px;min-height:clamp(440px,48vw,620px);display:flex;align-items:flex-end;isolation:isolate;margin-bottom:clamp(20px,4vw,40px)}
+.feat__bg{position:absolute;inset:0;z-index:-2;background:var(--img) 60% 30%/cover no-repeat;filter:saturate(.75) contrast(1.05)}
+.feat::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,3,3,.94) 0%,rgba(6,3,3,.78) 42%,rgba(6,3,3,.35) 75%,rgba(6,3,3,.55) 100%),linear-gradient(0deg,rgba(6,3,3,.85),transparent 60%)}
+.feat::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--g) repeat;background-size:110px;opacity:.5;mix-blend-mode:overlay}
+.feat__in{padding:clamp(28px,5vw,64px);max-width:720px;color:var(--bone)}
+.lite .feat .h3{color:var(--bone)}
+.lite .feat .lead{color:var(--bone-2)}
+.lite .feat .stats div{border-top-color:rgba(245,243,238,.16)}
+.lite .feat .stats b{background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lite .feat .stats span{color:var(--bone-2)}
+
+/* functional image: body centred */
+.beat__m .ph img[src*="form-func"]{object-position:50% 30%}
+/* RSU: whole head, never zoomed */
+.ph--full img{max-height:none!important;object-fit:contain!important;aspect-ratio:auto}
+
+/* ---------- HYROX / IRONMAN collages ---------- */
+.bw{font-size:clamp(72px,8.6vw,138px)}
+.hx{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hx__main{grid-column:1/-1}
+.hx__main img{aspect-ratio:4/3!important;object-fit:cover;object-position:50% 22%;max-height:none!important}
+.hx__s img{aspect-ratio:1/1;object-fit:cover;max-height:none!important}
+.imx{display:grid;gap:10px}
+.imx__top{position:relative}
+.imx__fin img{aspect-ratio:16/10;object-fit:cover;object-position:62% 40%;max-height:none!important}
+.imx__medal{position:absolute!important;right:-14px;bottom:-60px;width:34%;border-radius:14px;box-shadow:0 0 0 5px var(--bone),0 24px 50px -18px rgba(0,0,0,.6);z-index:2}
+.imx__medal img{aspect-ratio:3/4;object-fit:cover;object-position:50% 100%;max-height:none!important}
+.imx__row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px;width:calc(66% - 10px)}
+.imx__row img{aspect-ratio:4/5;object-fit:cover;max-height:none!important}
+@media (max-width:700px){.imx__row{width:100%;margin-top:52px}.imx__medal{width:36%;right:6px}}
+.stats--4{grid-template-columns:repeat(2,1fr)}
+@media (min-width:1300px){.stats--4{grid-template-columns:repeat(4,1fr)}}
+.stats--4 b{font-size:clamp(38px,3.6vw,58px)}
+
+/* ---------- gallery: fixed 3 x 2 ---------- */
+.gal{columns:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.gal__i{margin:0}
+.gal__i img{aspect-ratio:4/5;object-fit:cover}
+@media (min-width:900px){.gal{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- science: big blended photo + 4 principles in the corner ---------- */
+.blend{position:relative;border-radius:24px;overflow:hidden;isolation:isolate;min-height:clamp(560px,56vw,760px);display:flex;align-items:flex-end;margin-top:clamp(20px,4vw,50px)}
+.blend{background:#0b0706}
+.blend img{position:absolute;right:0;top:0;width:66%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-2;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 38%);mask-image:linear-gradient(90deg,transparent 0%,#000 38%)}
+.blend::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(60% 70% at 18% 90%,rgba(200,40,28,.22),transparent 70%),linear-gradient(0deg,rgba(8,4,3,.55),transparent 40%)}
+.blend::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--g) repeat;background-size:110px;opacity:.45;mix-blend-mode:overlay}
+.blend__card{padding:clamp(26px,4vw,54px);max-width:640px;color:var(--bone)}
+.lite .blend .h3{color:var(--bone);margin-top:0}
+.sci4{display:grid;grid-template-columns:1fr 1fr;gap:20px 26px}
+.sci4 div{border-top:1px solid rgba(245,243,238,.18);padding-top:14px}
+.sci4__n{font-family:var(--f-surname);font-size:24px;line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lite .sci4 b{display:block;color:var(--bone);font-family:var(--f-display);text-transform:uppercase;font-size:clamp(16px,1.4vw,20px);margin:8px 0 6px;line-height:1.15}
+.sci4 p{color:var(--bone-2);font-size:14.5px;line-height:1.5}
+.blend__cap{position:absolute;right:16px;top:16px;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.16em;font-size:11px;color:var(--bone);padding:6px 10px;border-radius:999px;background:rgba(7,7,7,.55);backdrop-filter:blur(6px)}
+@media (max-width:760px){.blend{min-height:0;display:block}.blend img{position:relative;width:100%;height:auto;aspect-ratio:4/3;z-index:0;-webkit-mask-image:none;mask-image:none}.blend::before{background:linear-gradient(180deg,transparent 30%,rgba(8,4,3,.95) 55%)}.blend__card{position:relative;margin-top:-80px;z-index:1}.sci4{grid-template-columns:1fr}}
+
+/* ---------- coaching ---------- */
+.steps li{grid-template-columns:60px 1fr}
+.steps p{line-height:1.55}
+.cl-intro{max-width:760px;margin:clamp(30px,5vw,60px) 0 0}
+
+/* ---------- philosophy ---------- */
+.lifeh{max-width:720px;margin-bottom:22px}
+.lifeh .h3{margin-bottom:12px}
+
+/* ---------- offer ---------- */
+.offer{position:relative;padding:clamp(120px,16vh,180px) 0 calc(clamp(260px,30vw,440px) + 40px)!important;
+ background:linear-gradient(180deg,var(--seam) 0,#0e0504 16vh,var(--ink) 40vh,var(--ink) calc(100% - clamp(260px,30vw,440px)),#200806 calc(100% - clamp(260px,30vw,440px)*.78),#6a1a0e calc(100% - clamp(260px,30vw,440px)*.6),#c93a1d calc(100% - clamp(260px,30vw,440px)*.46),#f4874a calc(100% - clamp(260px,30vw,440px)*.33),#f6c8aa calc(100% - clamp(260px,30vw,440px)*.18),#f5f3ee 100%)}
+.offer-h{font-size:clamp(48px,8vw,128px);line-height:.95}
+.offer-q{font-family:var(--f-display);text-transform:uppercase;font-size:clamp(20px,2.4vw,32px);letter-spacing:.02em;margin-top:18px;color:var(--bone)}
+.offer .lead{color:var(--bone-2)}
+.plans{gap:16px;margin-top:44px}
+.plan{padding:0;overflow:hidden;gap:0;background:linear-gradient(180deg,#151110,#0b0908);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1)}
+.plan__img{position:relative;aspect-ratio:4/3;overflow:hidden}
+.plan__img img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.plan:hover .plan__img img{transform:scale(1.04)}
+.plan__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(11,9,8,.9)),var(--g) repeat;background-size:auto,110px;mix-blend-mode:normal}
+.plan__k{position:absolute;left:16px;top:16px;z-index:2;font-family:var(--f-display);font-weight:600;text-transform:uppercase;letter-spacing:.16em;font-size:11px;padding:6px 10px;border-radius:999px;background:var(--bone);color:var(--ink)}
+.plan__b{padding:22px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.plan h3{font-size:28px;line-height:1.05}
+.plan .amt{font-size:52px;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.plan .amt small{-webkit-text-fill-color:var(--bone-2)}
+.plan p{color:var(--bone-2);font-size:15px;line-height:1.55}
+.plan__l{display:inline-flex;align-items:center;gap:8px;color:var(--orange)}
+.plan__l svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.plan--rec{background:linear-gradient(160deg,#3a0d08 0%,#5a120c 40%,#8f2414 100%);box-shadow:inset 0 0 0 1px rgba(255,107,26,.45),0 50px 100px -40px rgba(200,40,28,.65)}
+.plan--rec .plan__img::after{background:linear-gradient(180deg,transparent 40%,rgba(58,13,8,.95)),var(--g) repeat;background-size:auto,110px}
+.plan--rec p{color:#f1d9cc}
+.plan--rec .amt{background:linear-gradient(180deg,#fff,#f6ceb4 50%,#ff9a52);-webkit-background-clip:text;background-clip:text;color:transparent}
+.badge{top:16px;right:16px;z-index:2}
+.offer .principle-it{margin-top:clamp(60px,8vw,110px);text-align:center;font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(20px,2.4vw,32px);color:var(--bone-2)}
+
+/* ---------- footer like ansoneri.com, with the KRISTERS / ANSONS lockup ---------- */
+.foot5{background:#f5f3ee;color:#5f5951;padding:clamp(30px,5vh,60px) 0 max(36px,env(safe-area-inset-bottom,0px));text-align:center}
+.foot5__lock{--s:clamp(44px,6vw,72px);align-items:flex-start}
+.foot5__lock .lock__first{color:#5f5951}
+.foot5__lock .lock__name{color:#1b1917}
+.foot5__line{height:2px;max-width:420px;margin:24px auto 22px;border-radius:2px;background:var(--signature)}
+.foot5__row{display:flex;flex-direction:column;align-items:center;gap:18px;font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:12px}
+.foot5__social{display:inline-flex;align-items:center;gap:16px}
+.foot5__social a{color:inherit}
+.foot5__social a:first-child{margin-right:6px}
+.foot5__ico{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(46,42,38,.28)}
+.foot5__ico svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.foot5__copy{margin-top:28px;font-family:var(--f-display);font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+
+/* ===== v6 ===== */
+@property --oa{syntax:"<angle>";inherits:false;initial-value:0deg}
+:root{--seam:#0c0a08;--gf:url(../assets/par-mani/img/grain-film.png)}
+
+/* ---------- lockup exactly as on ansoneri.com (KRISTERS = 0.205 x surname) ---------- */
+.kl{--ka-size:36px;display:inline-flex;flex-direction:column;align-items:flex-start;line-height:1;color:var(--bone)}
+.kl__first{font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:300;font-size:max(calc(var(--ka-size)*.205),8px);line-height:.75;letter-spacing:.37em;margin-right:-.37em;margin-left:calc(var(--ka-size)*.133);text-transform:uppercase;color:var(--bone-2);margin-bottom:calc(var(--ka-size)*.15)}
+.kl__last{font-family:var(--f-surname);font-weight:400;font-size:var(--ka-size);line-height:.86;text-transform:uppercase;white-space:nowrap;display:inline-block;transform:scaleX(1.17);transform-origin:0 0;margin-right:.52em}
+.kl__sq{display:inline-block;width:.1045em;height:.122em;margin-left:.045em;background:var(--orange);vertical-align:baseline}
+.hero6__lock{--ka-size:clamp(84px,11.5vw,184px);margin-bottom:clamp(26px,3.4vh,40px)}
+
+/* ---------- headings: Latvian diacritics need air between lines ---------- */
+.chh h2{line-height:1.14!important;padding-bottom:.04em}
+.chh--big h2{line-height:1.08!important}
+.h3{line-height:1.16}
+.offer-h{line-height:1.05!important}
+.chh{margin-bottom:clamp(50px,6.5vw,100px)}
+.chh__no{line-height:.8}
+
+/* ---------- grain like ansoneri.com on every ground ---------- */
+.ch.dark{background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,var(--seam) 0,#080706 18vh,#050404 32vh,var(--ink) 46vh,var(--ink) 100%)!important}
+/* previous streak transitions, ends locked to the section colours so nothing shows a line */
+.lite{--bh:clamp(320px,38vw,600px);padding:calc(var(--bh)*.96) 0 calc(var(--bh)*.9)!important;
+ background:var(--gf) 0 0/128px repeat,url(../assets/par-mani/img/band6-d2p.webp) top center/100% var(--bh) no-repeat,url(../assets/par-mani/img/band6-p2d.webp) bottom center/100% var(--bh) no-repeat,#f5f3ee!important}
+.ch .wrap>:last-child{margin-bottom:0!important}
+.ch.dark{padding-bottom:clamp(90px,11vw,150px)!important}
 
 /* ---------- hero ---------- */
-.hero{position:relative;min-height:min(100svh,1000px);display:grid;align-items:end;overflow:hidden;isolation:isolate;padding:120px 0 clamp(56px,9vh,96px)}
-.hero__fig{position:absolute;z-index:-1;right:0;top:0;bottom:0;width:min(52vw,760px)}
-.hero__fig::before{content:"";position:absolute;inset:8% -10% 0 0;background:radial-gradient(46% 42% at 62% 48%,rgba(255,107,26,.34),rgba(200,40,28,.16) 45%,transparent 72%)}
-.hero__fig .stripes{position:absolute;inset:18% 0 22% -12%;background:repeating-linear-gradient(180deg,rgba(255,107,26,.0) 0 9px,rgba(255,107,26,.16) 9px 11px,rgba(255,107,26,0) 11px 23px);-webkit-mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
-.hero__fig .vword{position:absolute;right:2%;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:var(--f-display);font-weight:700;font-size:clamp(90px,15vw,210px);line-height:.9;letter-spacing:.02em;color:transparent;-webkit-text-stroke:1.5px rgba(200,40,28,.55)}
-.hero__fig img{position:absolute;right:0;bottom:0;height:96%;width:auto;max-width:none;object-fit:cover;filter:saturate(.82) contrast(1.06);-webkit-mask:linear-gradient(90deg,transparent 0,#000 22%,#000 82%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent 0,#000 22%,#000 82%,transparent 100%) intersect,linear-gradient(180deg,transparent 0,#000 12%,#000 70%,transparent 100%)}
-.hero__txt{position:relative;max-width:600px}
-.hero__eyebrow{color:var(--bone-3);margin-bottom:26px;display:flex;gap:12px;align-items:center}
-.hero__eyebrow i{width:8px;height:8px;background:var(--orange);display:inline-block}
-.hero h1{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(64px,9.6vw,148px);line-height:.92;letter-spacing:.005em}
-.hero h1 .o{display:block;color:transparent;-webkit-text-stroke:1.6px var(--orange)}
-.hero h1 .f{display:block;color:var(--bone)}
-.hero .sig{width:min(420px,70%);margin:26px 0 24px}
-.hero .lead{max-width:470px}
-.facts{display:grid;grid-template-columns:repeat(4,auto);gap:0 34px;margin-top:40px;justify-content:start}
-.facts div{border-left:1px solid var(--line);padding-left:14px}
-.facts b{display:block;font-family:var(--f-display);font-size:clamp(34px,3.4vw,46px);line-height:1;color:var(--orange);font-weight:700}
-.facts span{display:block;font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-3);margin-top:8px;max-width:130px;line-height:1.5}
+.hero5 .lead{max-width:500px}
+.hero5__facts{max-width:500px}
 
-/* ---------- sections ---------- */
-.sec{position:relative;padding-block:var(--space)}
-.sec + .sec{padding-top:calc(var(--space)*.55)}
-.sh{display:grid;gap:18px;margin-bottom:clamp(40px,6vh,64px);max-width:760px}
-.sh .num{color:var(--orange)}
-.sh h2{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(40px,6vw,86px);line-height:1.12}
-.sh .sig{margin:2px 0 4px}
-.cut{position:relative;height:clamp(70px,11vh,120px)}
-.cut::after{content:"";position:absolute;left:50%;top:50%;width:min(760px,80vw);height:2px;transform:translate(-50%,-50%) scaleX(0);background:var(--signature);border-radius:2px;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
-.cut.in::after{transform:translate(-50%,-50%) scaleX(1)}
-.me{display:inline-flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border-radius:40px;background:rgba(245,243,238,.05);border:1px solid var(--line);width:max-content}
-.me img{width:30px;height:30px;border-radius:50%;object-fit:cover}
-.me span{font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-2)}
-.cap{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-3);margin-top:12px;line-height:1.6}
-.card{position:relative;background:linear-gradient(180deg,#15120f,#0a0908);border:1px solid var(--line);border-radius:14px;padding:26px 24px}
-.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,80px);align-items:start}
-.split--rev{grid-template-columns:.95fr 1.05fr}
-@media (max-width:900px){.split,.split--rev{grid-template-columns:1fr}}
+/* ---------- cycling ---------- */
+.teams{list-style:none;margin:22px 0 6px;display:grid;gap:0}
+.teams li{display:grid;grid-template-columns:minmax(0,1fr);padding:12px 0;border-top:1px solid rgba(245,243,238,.16)}
+.teams b{font-family:var(--f-display);text-transform:uppercase;font-size:18px;letter-spacing:.02em;color:var(--bone)}
+.teams span{color:var(--bone-2);font-size:14.5px;margin-top:2px}
+@media (min-width:800px){.teams li{grid-template-columns:260px 1fr;align-items:baseline;gap:16px}}
 
-/* month */
-.month{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,4vw,56px);align-items:start}
-@media (max-width:1000px){.month{grid-template-columns:1fr}}
-.cal{display:grid;grid-template-columns:auto repeat(7,1fr);gap:6px}
-.cal .dh{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;color:var(--bone-3);text-align:center;padding-bottom:4px}
-.cal .wk{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;color:var(--bone-3);display:flex;align-items:center;padding-right:6px;writing-mode:vertical-rl;transform:rotate(180deg);justify-content:center}
-.cal .d{min-height:74px;border-radius:10px;background:rgba(245,243,238,.035);border:1px solid rgba(245,243,238,.06);padding:7px;display:flex;flex-direction:column;gap:4px}
-.cal .d i{display:block;height:auto;border-radius:5px;font-style:normal;font-family:var(--f-mono);font-size:9px;letter-spacing:.06em;line-height:1.25;padding:3px 5px;text-transform:uppercase}
-.t-k{background:var(--orange);color:#140803}
+/* ---------- fitness ---------- */
+.prog{margin-top:calc(clamp(70px,10vw,140px)*-.45)}
+.prog__f{margin:0}
+.prog__f figcaption{margin-top:14px;padding-right:6px}
+.prog__f figcaption b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(28px,2.6vw,38px);line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.prog__f figcaption span{display:block;margin-top:8px;font-size:14.5px;line-height:1.5;color:var(--bone-2)}
+@media (max-width:700px){.prog__f figcaption span{font-size:12.5px}}
+.ticks{list-style:none;margin-top:22px;display:grid;gap:10px}
+.ticks li{position:relative;padding-left:22px;font-size:16px;line-height:1.55;color:var(--bone-2)}
+.ticks li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--orange)}
+.beat__m .ph img[style*="aspect-ratio:auto"]{aspect-ratio:auto!important}
+
+/* ---------- HYROX: main + four stations ---------- */
+.hx{grid-template-columns:repeat(4,1fr)!important}
+.hx__s img{aspect-ratio:2/3!important;object-fit:cover}
+@media (max-width:700px){.hx{grid-template-columns:repeat(2,1fr)!important}}
+
+/* ---------- outside sport: plain body text ---------- */
+.intro{max-width:780px;margin:calc(clamp(50px,6.5vw,100px)*-.4) 0 clamp(40px,5vw,70px)}
+
+/* ---------- science ---------- */
+@media (min-width:1000px){.beat--tight{gap:48px;margin-bottom:clamp(56px,7vw,100px)}}
+.blend__card .h3{line-height:1.12}
+
+/* ---------- coaching ---------- */
+.stats b small{font-size:.55em;letter-spacing:.01em}
+
+/* ---------- philosophy: photo on the right that dissolves into the page ---------- */
+.pblend{position:relative;min-height:clamp(620px,62vw,820px);display:flex;align-items:center;margin-bottom:clamp(60px,8vw,110px)}
+.pblend img{position:absolute;right:0;top:0;width:60%;height:100%;object-fit:cover;object-position:52% 40%;border-radius:0;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 22%,#000 46%),linear-gradient(180deg,transparent 0,#000 12%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 22%,#000 46%),linear-gradient(180deg,transparent 0,#000 12%,#000 86%,transparent 100%);mask-composite:intersect}
+.pblend__t{position:relative;z-index:1;max-width:560px}
+.pblend__t .lead{margin-bottom:14px}
+.princ6{display:grid;gap:0;margin-top:26px}
+.princ6>div{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:start;padding:20px 0;border-top:1px solid rgba(3,3,3,.13)}
+.princ6__n{font-family:var(--f-surname);font-size:56px;line-height:.9;background:linear-gradient(180deg,#ff6b1a,#c8281c 60%,#5a120c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.princ6 b{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:21px;line-height:1.2;color:var(--ink)}
+.princ6 p{margin-top:6px;font-size:15.5px;line-height:1.55;color:var(--mute-on-bone)}
+@media (max-width:899px){.pblend{display:block;min-height:0}.pblend img{position:relative;width:100%;height:auto;aspect-ratio:4/5;-webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%);mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}.pblend__t{margin-top:-60px}}
+
+/* ---------- offer ---------- */
+.offer{--bh:clamp(320px,38vw,600px);padding:clamp(120px,16vh,180px) 0 calc(var(--bh) + 30px)!important;
+ background:var(--gf) 0 0/128px repeat,url(../assets/par-mani/img/band6-d2p.webp) bottom center/100% var(--bh) no-repeat,linear-gradient(180deg,var(--seam) 0,#070605 16vh,var(--ink) 36vh,var(--ink) 100%)!important}
+.offer-sub{max-width:620px}
+.plan__img img{filter:brightness(.58) saturate(.8) contrast(1.06)}
+.plan__img::after{background:linear-gradient(180deg,rgba(11,9,8,.15) 0%,transparent 35%,rgba(11,9,8,.92)),var(--gf) repeat!important;background-size:auto,128px!important}
+.plan--rec{position:relative;background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,#17120f,#050505 55%)!important;box-shadow:0 0 0 1px rgba(255,107,26,.18),0 40px 120px -30px rgba(255,107,26,.42),0 0 90px -20px rgba(200,40,28,.35)!important}
+.plan--rec .plan__img::after{background:linear-gradient(180deg,transparent 35%,rgba(10,8,7,.96)),var(--gf) repeat!important;background-size:auto,128px!important}
+.plan--rec p{color:var(--bone-2)}
+.plan--rec .amt{font-size:64px;background:linear-gradient(180deg,#f5f3ee 30%,#ff6b1a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.o-orbit{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:4}
+.o-band{position:absolute;inset:0;border-radius:inherit;padding:2.5px;background:conic-gradient(from var(--oa),transparent 0 50%,rgba(255,107,26,0) 52%,rgba(255,107,26,.85) 72%,#ff6b1a 84%,#fff1e2 92%,transparent 97%);
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:o-orbit 8s linear infinite}
+@keyframes o-orbit{to{--oa:360deg}}
+@media (prefers-reduced-motion:reduce){.o-band{animation:none;--oa:200deg}}
+.close6{margin-top:clamp(90px,11vw,150px);display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center}
+.close6__q{font-family:var(--f-surname);text-transform:uppercase;font-size:clamp(36px,5vw,88px);line-height:1.2;letter-spacing:.045em;word-spacing:.08em;color:var(--bone)}
+
+/* ---------- footer: one lockup, ANSONS centred, line follows it ---------- */
+.foot5{text-align:center}
+.foot6__lock{display:inline-flex;flex-direction:column;align-items:stretch}
+.foot6__kl{--ka-size:clamp(56px,7vw,88px);color:#1b1917}
+.foot6__kl .kl__first{color:#6a645c}
+.foot6__lock .foot5__line{max-width:none;width:100%;margin:22px 0 26px}
+
+.gk{background:linear-gradient(90deg,#e4432a 0%,#ff6b1a 45%,#f6ceb4 85%,#f5f3ee 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.04em}
+@media (min-width:900px){.pblend img{width:55%!important}}
+.pblend__t{max-width:500px}
+
+/* ===== v7 ===== */
+/* hero: more air, softer and longer fade, a touch more contrast, finer grain */
+.hero6__lock{margin-bottom:clamp(40px,5.5vh,64px)!important}
+.hero5__img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.06) 8%,rgba(0,0,0,.2) 17%,rgba(0,0,0,.42) 27%,rgba(0,0,0,.68) 38%,rgba(0,0,0,.88) 50%,#000 62%),linear-gradient(180deg,#000 70%,rgba(0,0,0,.6) 86%,transparent 100%)!important;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.06) 8%,rgba(0,0,0,.2) 17%,rgba(0,0,0,.42) 27%,rgba(0,0,0,.68) 38%,rgba(0,0,0,.88) 50%,#000 62%),linear-gradient(180deg,#000 70%,rgba(0,0,0,.6) 86%,transparent 100%)!important}
+.hero5__img{width:min(68vw,1120px)!important}
+.hero5__img img{filter:contrast(1.1) brightness(.84) saturate(.84)!important}
+.hero5__img::after{background-size:64px!important;opacity:.28!important}
+@media (max-width:999px){.hero5__img{width:100%!important;-webkit-mask-image:linear-gradient(180deg,#000 50%,rgba(0,0,0,.5) 75%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 50%,rgba(0,0,0,.5) 75%,transparent 100%)!important}}
+.ul{background:linear-gradient(90deg,#c8281c,#ff6b1a) 0 100%/100% 2px no-repeat;padding-bottom:1px;color:var(--bone)}
+.hl{background:linear-gradient(90deg,#e4432a,#ff6b1a 60%,#f6ceb4);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700;position:relative}
+.hl::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:linear-gradient(90deg,#c8281c,#ff6b1a)}
+.hero7__words{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px}
+.hero7__words li{font-family:var(--f-surname);text-transform:uppercase;font-size:clamp(26px,2.4vw,36px);line-height:1;letter-spacing:.02em;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* nav: off screen at the start, slides in after the hero; line fills as you scroll */
+.tnav{position:fixed!important;top:0;left:0;right:0;transform:translateY(-110%);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.tnav.show{transform:none}
+.tnav__bar{transition:width .12s linear!important}
+
+/* beats whose pictures match the text block: heading at the picture top, text end at the picture bottom */
+.beat__t>:first-child,.beat__t>.h3:first-child{margin-top:0!important}
+@media (min-width:1000px){
+ .beat--fit{align-items:stretch!important;margin-bottom:clamp(50px,6vw,90px)}
+ .beat--fit .beat__m,.beat--fit .beat__stick{height:100%;position:static}
+ .beat--fit .duo{height:100%}
+ .beat--fit .duo .ph,.beat--fit .stack .ph{height:100%;margin:0}
+ .beat--fit .duo img,.beat--fit .stack img{height:100%;max-height:none!important;aspect-ratio:auto!important;object-fit:cover}
+ .beat--fit .stack{height:100%;display:grid;grid-template-rows:1.25fr 1fr;gap:12px}
+}
+.stack{display:grid;gap:12px}
+.lite .tl li{border-top-color:rgba(3,3,3,.12);padding:12px 0;grid-template-columns:96px 1fr}
+.lite .tl b{font-size:18px}
+.lite .tl span{font-size:14.5px;margin-top:2px}
+.tl span:empty{display:none}
+.lite .tl__y{font-size:13px;letter-spacing:.04em;color:var(--red);padding-top:3px}
+
+/* pro seasons card: the shadow reaches past the middle, the right side stays bright */
+.feat::before{background:linear-gradient(90deg,rgba(6,3,3,.96) 0%,rgba(6,3,3,.9) 38%,rgba(6,3,3,.6) 56%,rgba(6,3,3,.12) 76%,rgba(6,3,3,0) 100%),linear-gradient(0deg,rgba(6,3,3,.6),transparent 50%)!important}
+.feat__bg{background-position:75% 30%!important}
+.feat__in{max-width:640px}
+.feat .lead{margin-bottom:10px}
+.lite{padding-bottom:calc(var(--bh)*.76)!important}
+
+/* HYROX main: whole body, Lemon Gym at the top */
+.hx__main img{aspect-ratio:3/4!important;object-position:50% 0!important}
+@media (min-width:1000px){.hx{grid-template-columns:repeat(4,1fr)!important}.hx__main{grid-column:1/-1}}
+
+/* IRONMAN: legs with their times under the pictures, total under the medal */
+.imx__row{width:100%!important;grid-template-columns:1fr 1fr 1fr .95fr!important;align-items:start;gap:12px!important;margin-top:12px!important}
+.imx__leg{margin:0}
+.imx__leg img{aspect-ratio:4/5;object-fit:cover;max-height:none!important}
+.imx__leg figcaption,.imx__tot{margin-top:10px}
+.imx__leg figcaption b,.imx__tot b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(28px,2.6vw,40px);line-height:1;background:linear-gradient(180deg,#ff6b1a,#c8281c 55%,#5a120c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.imx__leg figcaption span,.imx__tot span{display:block;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.12em;font-size:11.5px;color:var(--mute-on-bone);margin-top:6px}
+.imx__tot{align-self:end;text-align:right;padding-top:80px}
+.imx__tot b{font-size:clamp(40px,3.8vw,60px)}
+.imx__medal{width:30%!important;right:0!important;bottom:-70px!important}
+
+/* outside sport: number where the dark begins */
+.ch.dark{padding-top:clamp(54px,6vw,90px)!important}
+
+/* science */
+.ph--rsu{max-width:330px;margin:0 auto!important}
+.ph--rsu img{width:100%;height:auto}
+.blend{background:url(../assets/par-mani/img/streak-dark.webp) center/cover no-repeat,#0b0706!important;align-items:flex-start!important}
+.blend img{width:62%!important;object-position:70% 30%!important;-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 16%,rgba(0,0,0,.7) 34%,#000 52%)!important;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.25) 16%,rgba(0,0,0,.7) 34%,#000 52%)!important}
+.blend::before{background:linear-gradient(0deg,rgba(8,4,3,.5),transparent 35%)!important}
+.blend__card{padding-top:clamp(40px,5vw,70px)!important}
+.sci4 div{border-top:0!important;padding-top:4px!important}
+
+/* coaching: four steps in one row under the intro */
+.steps--row{grid-template-columns:repeat(4,1fr);gap:12px;margin:-30px 0 clamp(60px,8vw,110px)}
+.steps--row li{grid-template-columns:1fr;row-gap:8px}
+.steps--row .steps__n{font-family:var(--f-surname);font-size:44px;line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:999px){.steps--row{grid-template-columns:1fr 1fr;margin-top:0}}
+@media (max-width:560px){.steps--row{grid-template-columns:1fr}}
+.stats b small{font-size:.72em!important;font-weight:700}
+
+/* philosophy: picture fades on both sides, grain, he stands at two thirds */
+.pblend img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 22%,#000 44%,#000 82%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 86%,transparent 100%)!important;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.6) 22%,#000 44%,#000 82%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 86%,transparent 100%)!important;object-position:50% 40%!important}
+.pblend::after{content:"";position:absolute;right:0;top:0;width:55%;height:100%;background:var(--gf) 0 0/96px repeat;opacity:.5;mix-blend-mode:multiply;pointer-events:none}
+@media (max-width:899px){.pblend::after{display:none}}
+
+/* offer: cards like ansoneri.com, with pictures */
+.offer7{display:grid;grid-template-columns:1fr 1fr 1.25fr 1fr;gap:20px;align-items:center;margin-top:50px}
+.oc{--c:255,107,26;position:relative;border-radius:16px;overflow:hidden;background:var(--gf) 0 0/128px repeat,rgba(3,3,3,.9);box-shadow:inset 0 0 0 1px rgba(var(--c),.22),0 30px 60px -30px rgba(0,0,0,.9);display:flex;flex-direction:column}
+.oc--plan{--c:245,243,238}.oc--call{--c:214,52,34}
+.oc__img{position:relative;aspect-ratio:16/10;overflow:hidden}
+.oc__img img{width:100%;height:100%;object-fit:cover;filter:brightness(.55) saturate(.8) contrast(1.06)}
+.oc__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(5,5,5,.96)),var(--gf) repeat;background-size:auto,128px}
+.oc__b{position:relative;padding:22px 26px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
+.oc__b::before{content:"";position:absolute;left:26px;right:26px;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--c),.9),transparent)}
+.oc h3{font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.06em;font-size:20px;color:#ff6b1a}
+.oc--call h3{color:#d63422}
+.oc__price{font-family:var(--f-display);font-weight:700;font-size:52px;line-height:1;color:var(--bone)}
+.oc__price .cur{font-size:.5em;vertical-align:.7em;margin-left:3px;color:#ff6b1a}
+.oc--call .oc__price .cur{color:#d63422}
+.oc__price small{font-family:var(--f-display);font-weight:400;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-3);margin-left:10px}
+.oc p{color:var(--bone);font-size:15px;line-height:1.55}
+.oc__feats{list-style:none;display:flex;flex-direction:column;gap:9px;padding-top:14px;border-top:1px solid rgba(245,243,238,.1)}
+.oc__feats li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.5;color:#e9e6e0}
+.oc__feats li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:#ff6b1a}
+.oc--call .oc__feats li::before{background:#a8231a}
+.oc__btn{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:12px;padding:16px;border-radius:8px;background:#050505;box-shadow:inset 0 0 0 1px rgba(245,243,238,.18);font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.24em;font-size:12px;color:var(--bone);transition:box-shadow .3s}
+.oc__btn:hover{box-shadow:inset 0 0 0 1px rgba(255,107,26,.7)}
+.oc__btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.oc--mentor{background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,#17120f,#050505 55%);box-shadow:inset 0 0 0 1px rgba(255,107,26,.25),0 0 120px -20px rgba(255,107,26,.38),0 60px 120px -40px rgba(200,40,28,.5);text-align:center}
+.oc--mentor .oc__b{align-items:center;padding:24px 30px 30px}
+.oc--mentor .oc__img{aspect-ratio:16/9}
+.oc__badge{margin-top:-40px;position:relative;z-index:2;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:11px;color:#fff;padding:7px 14px;border-radius:999px;background:linear-gradient(90deg,#c8281c,#ff6b1a)}
+.oc__tag{font-family:var(--f-display);font-size:13px;letter-spacing:.42em;margin-right:-.42em;text-transform:uppercase;color:rgba(245,243,238,.6)}
+.oc--mentor h3{font-size:26px;letter-spacing:.1em;color:var(--bone);margin-top:-6px}
+.oc__mprice{font-family:var(--f-display);font-weight:700;font-size:112px;line-height:.95;background:linear-gradient(180deg,#f5f3ee 30%,#ff6b1a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.oc__mprice .cur{font-size:.42em;vertical-align:.95em;margin-left:4px}
+.oc__per{margin-top:-6px;font-family:var(--f-display);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-2)}
+.oc__hook{font-size:17px!important;font-weight:500}
+.oc__mfeats{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;text-align:left;width:100%;padding-top:18px;border-top:1px solid rgba(245,243,238,.1)}
+.oc__mfeats li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45;color:var(--bone-2)}
+.oc__mfeats svg{width:16px;height:16px;flex:none;margin-top:2px;color:#ff6b1a;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.oc__btn--main{align-self:stretch;margin-top:6px;box-shadow:inset 0 0 0 1px rgba(255,107,26,.6)}
+@media (max-width:1100px){.offer7{grid-template-columns:1fr 1fr}.oc--mentor{grid-column:1/-1;order:-1}}
+@media (max-width:640px){.offer7{grid-template-columns:1fr}.oc__mfeats{grid-template-columns:1fr}.oc__mprice{font-size:88px}}
+
+/* closing line exactly in the ansoneri.com style */
+.close7{margin-top:clamp(100px,12vw,160px);display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center}
+.close7__q{font-family:var(--f-display);font-weight:600;text-transform:uppercase;font-size:clamp(40px,5.6vw,84px);line-height:1.1;letter-spacing:.01em;color:var(--bone)}
+.close7__sub{font-family:var(--f-body);font-size:18px;line-height:1.5;color:var(--bone-2)}
+
+/* footer: same bone and grain as the end of the transition */
+.foot5{background:var(--gf) 0 0/128px repeat,#f5f3ee!important}
+.offer{padding-bottom:var(--bh)!important}
+.stats{display:flex!important;flex-wrap:wrap;gap:0 44px}
+.stats>div{min-width:120px}
+.lite .feat b{color:var(--bone)}
+.lite{padding-bottom:calc(var(--bh)*.86)!important}
+@media (min-width:1000px){.beat--steps{margin-bottom:40px!important}.steps--row{margin-top:0}}
+.offer7{grid-template-columns:.9fr .9fr 1.4fr .9fr}
+.oc__mfeats{grid-template-columns:1fr}
+.oc__b{padding:20px 22px 24px}
+.oc__price{font-size:46px}
+@media (max-width:1100px){.offer7{grid-template-columns:1fr 1fr}.oc__mfeats{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.offer7{grid-template-columns:1fr}.oc__mfeats{grid-template-columns:1fr}}
+
+/* ===== v8 ===== */
+/* one signature gradient rule: deep red -> orange (no pale end) */
+:root{--sig-l:linear-gradient(90deg,#7a1a0e 0%,#c8281c 45%,#ff6b1a 100%);--sig-d:linear-gradient(90deg,#c8281c 0%,#e4432a 40%,#ff6b1a 100%);--sig-v:linear-gradient(180deg,#ff6b1a 0%,#e4432a 50%,#b3281a 100%)}
+.grad-dark,.grad-text{background:var(--sig-l)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.gk{background:var(--sig-d)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.stats b,.lite .stats b,.prog__f figcaption b,.steps--row .steps__n,.sci4__n,.princ6__n,.imx__leg figcaption b,.imx__tot b{background:var(--sig-v)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+.lite .stats b,.princ6__n,.imx__leg figcaption b,.imx__tot b{background:linear-gradient(180deg,#ff6b1a,#c8281c 55%,#7a1a0e)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.stats b{text-transform:uppercase}
+
+/* hero */
+.hero5{background:var(--gf) 0 0/128px repeat,var(--ink)!important}
+.hero5__img img{object-position:62% 72%!important}
+.hero5__img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.06) 8%,rgba(0,0,0,.2) 17%,rgba(0,0,0,.42) 27%,rgba(0,0,0,.68) 38%,rgba(0,0,0,.88) 50%,#000 62%),linear-gradient(180deg,#000 56%,rgba(0,0,0,.55) 78%,rgba(0,0,0,.15) 92%,transparent 100%)!important;
+ mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.06) 8%,rgba(0,0,0,.2) 17%,rgba(0,0,0,.42) 27%,rgba(0,0,0,.68) 38%,rgba(0,0,0,.88) 50%,#000 62%),linear-gradient(180deg,#000 56%,rgba(0,0,0,.55) 78%,rgba(0,0,0,.15) 92%,transparent 100%)!important}
+.hero6__lock{margin-bottom:0!important}
+.hero8__line{display:block;height:2px;width:min(420px,70%);border-radius:2px;background:var(--signature);margin:22px 0 clamp(34px,4.5vh,52px)}
+.hl{background:var(--sig-d);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+.hl::after{display:none!important}
+.hero8__more{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--bone-2)}
+.hero8__more svg{width:16px;height:16px;fill:none;stroke:#ff6b1a;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero8__more:hover{color:var(--bone)}
+
+/* HYROX: four framed shots on the left, full-body flex in the corner */
+.hx8{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;align-items:end}
+.hx8__grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hx8__s{margin:0;border-radius:12px;box-shadow:0 0 0 5px var(--bone),0 20px 40px -18px rgba(0,0,0,.5)}
+.hx8__s img{aspect-ratio:4/5;object-fit:cover;max-height:none!important}
+.hx8__main{margin:0}
+.hx8__main img{aspect-ratio:auto!important;max-height:none!important;object-fit:contain}
+@media (max-width:700px){.hx8{grid-template-columns:1fr}}
+
+/* IRONMAN: times centred under each picture, total in the free cell */
+.imx__leg figcaption,.imx__tot{text-align:center}
+.imx__tot{align-self:end;padding-top:0;margin-bottom:6px}
+
+/* education: the full photo, text on the darkened left */
+.edu{position:relative;border-radius:24px;overflow:hidden;isolation:isolate;min-height:clamp(620px,62vw,820px);display:flex;align-items:center;margin-bottom:clamp(60px,8vw,110px);background:#100506}
+.edu img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 20%;z-index:-2}
+.edu::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,4,4,.95) 0%,rgba(8,4,4,.9) 34%,rgba(8,4,4,.55) 50%,rgba(8,4,4,.08) 66%,transparent 80%),linear-gradient(0deg,rgba(8,4,4,.4),transparent 30%)}
+.edu::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--gf) 0 0/110px repeat;opacity:.55;pointer-events:none}
+.edu__t{padding:clamp(28px,4.5vw,60px);max-width:600px}
+.lite .edu .lead{color:var(--bone-2)}
+.lite .edu .lead b{color:var(--bone)}
+.lite .edu .cred li{border-top-color:rgba(245,243,238,.16)}
+.lite .edu .cred b{color:var(--bone)}
+.lite .edu .cred span{color:var(--bone-2)}
+.edu .cred__k{color:#ff6b1a}
+@media (max-width:760px){.edu{display:block;min-height:0}.edu img{position:relative;height:auto;aspect-ratio:4/3;z-index:0;object-position:70% 20%}.edu::before{background:linear-gradient(180deg,transparent 30%,rgba(8,4,4,.97) 58%)}.edu__t{margin-top:-90px;position:relative}}
+
+/* science card: neutral dark streaks, no orange cast */
+.blend{background:url(../assets/par-mani/img/streak-grey.webp) center/cover no-repeat,#0a0a0a!important}
+.blend::before{background:linear-gradient(0deg,rgba(6,6,6,.55),transparent 40%)!important}
+
+/* offer: four equal cards; mentoring marked by the moving line and the badge */
+.offer7{grid-template-columns:repeat(4,1fr)!important;align-items:stretch!important}
+.oc__b::before{display:none!important}
+.oc--mentor{text-align:left!important}
+.oc--mentor .oc__b{align-items:stretch!important;padding:20px 22px 24px!important}
+.oc--mentor .oc__img{aspect-ratio:16/10!important}
+.oc--mentor h3{font-size:20px!important;letter-spacing:.06em!important;color:#ff6b1a!important;margin-top:0!important}
+.oc__badge{position:absolute;left:16px;top:16px;margin:0!important}
+.oc--mentor .oc__price{background:linear-gradient(180deg,#f5f3ee 35%,#ff6b1a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.oc--mentor .oc__price small{-webkit-text-fill-color:var(--bone-3)}
+.oc--mentor .oc__price .cur{-webkit-text-fill-color:#ff6b1a}
+@media (max-width:1100px){.offer7{grid-template-columns:1fr 1fr!important}.oc--mentor{grid-column:auto;order:0}}
+@media (max-width:640px){.offer7{grid-template-columns:1fr!important}}
+.lite{padding-bottom:calc(var(--bh)*1.02)!important}
+/* ===== v9 ===== */
+/* ---------- HERO: the cover figure, layered, with parallax ---------- */
+.hero9{position:relative;min-height:min(100svh,1040px);display:flex!important;align-items:center;overflow:hidden;background:#060606!important;isolation:isolate}
+.hero9 .hero5__img{display:none}
+.h9__stage{position:absolute;inset:0;z-index:0;will-change:transform}
+.h9__bg,.h9__fig{position:absolute;inset:0;will-change:transform}
+.h9__bg img,.h9__fig img{display:block;width:100%;height:100%;object-fit:cover;object-position:100% 0%}
+.h9__fig{transform-origin:76% 20%}
+.h9__fig img{filter:brightness(1.07) contrast(1.06)}
+.h9__glow{position:absolute;inset:0;mix-blend-mode:screen;pointer-events:none;
+ background:radial-gradient(28% 46% at 74% 34%,rgba(255,107,26,.24),transparent 70%),radial-gradient(20% 30% at 70% 20%,rgba(255,154,82,.14),transparent 70%)}
+.h9__beam{position:absolute;inset:0;pointer-events:none;opacity:0;mix-blend-mode:screen}
+.h9__grain{position:absolute;inset:0;background:var(--gf) 0 0/128px repeat;opacity:.55;mix-blend-mode:screen;pointer-events:none}
+.h9__ghost{display:none}
+/* fade into the page + darkness behind the text */
+.hero9::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:linear-gradient(90deg,rgba(4,4,4,.9) 0%,rgba(4,4,4,.62) 26%,rgba(4,4,4,.18) 44%,transparent 56%),linear-gradient(0deg,#030303 0%,rgba(3,3,3,.85) 9%,rgba(3,3,3,0) 30%)}
+.hero9 .hero5__in{z-index:2;will-change:transform,opacity}
+/* intro */
+.hero9 .h9__fig{opacity:0;transition:opacity 1.4s ease .15s}
+.hero9 .h9__bg{clip-path:inset(0 0 0 100%);transition:clip-path 1.6s cubic-bezier(.2,.7,.1,1) .35s}
+.hero9.is-in .h9__fig{opacity:1}
+.hero9.is-in .h9__bg{clip-path:inset(0 0 0 0)}
+/* v2: vertical ghost wordmark behind the body */
+.hero9[data-v="2"] .h9__ghost{display:block;position:absolute;right:-2vw;top:50%;height:auto;width:min(100vh,1000px);transform-origin:center;translate:50% -50%;rotate:90deg;opacity:.55;will-change:transform}
+.hero9[data-v="2"] .h9__ghost{right:calc(2vw + 100px)}
+.hero9[data-v="2"] .h9__glow{background:radial-gradient(34% 50% at 75% 36%,rgba(200,40,28,.2),transparent 70%)}
+/* v3: spotlight - closer, brighter, light from above */
+.hero9[data-v="3"] .h9__fig{transform:scale(1.16)}
+.hero9[data-v="3"] .h9__bg{opacity:.75}
+.hero9[data-v="3"] .h9__fig img{filter:brightness(1.14) contrast(1.1)}
+.hero9[data-v="3"] .h9__glow{background:radial-gradient(28% 50% at 75% 38%,rgba(255,107,26,.34),transparent 70%),radial-gradient(60% 40% at 70% 100%,rgba(200,40,28,.2),transparent 70%)}
+.hero9[data-v="3"] .h9__beam{opacity:1;background:conic-gradient(from 180deg at 76% -12%,transparent 0deg,transparent 160deg,rgba(255,214,180,.11) 172deg,rgba(255,236,214,.17) 180deg,rgba(255,214,180,.11) 188deg,transparent 200deg,transparent 360deg)}
+/* switcher (temporary, for choosing a version) */
+.h9__switch{position:fixed;left:16px;bottom:16px;z-index:90;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 14px;border-radius:999px;background:rgba(10,10,10,.82);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(245,243,238,.14);font-family:var(--f-display);text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--bone-2)}
+.h9__switch span{margin-right:4px}
+.h9__switch button{all:unset;cursor:pointer;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-family:var(--f-surname);font-size:15px;color:var(--bone)}
+.h9__switch button.on{background:linear-gradient(135deg,#c8281c,#ff6b1a);color:#fff}
+@media (max-width:760px){
+ .hero9{display:block!important;min-height:0}
+ .h9__stage{position:relative;inset:auto;height:auto;aspect-ratio:1200/1500;max-height:88svh;width:100%}
+ .h9__bg img,.h9__fig img{object-position:60% 0%}
+ .hero9::before{background:linear-gradient(0deg,#030303 0%,rgba(3,3,3,.96) 34%,rgba(3,3,3,.4) 52%,rgba(3,3,3,0) 68%)}
+ .hero9 .hero5__in{margin-top:-42vw!important;padding-top:0!important;padding-bottom:64px!important}
+ .hero9[data-v="2"] .h9__ghost{width:96vw;right:auto;left:50%;top:44%;translate:-50% -50%;margin-left:36vw;opacity:.5}
+ .hero9[data-v="3"] .h9__fig{transform:scale(1.1)}
+ .h9__fig{transform-origin:60% 6%}
+}
+
+/* ---------- beats: media matches the text, subtle frame ---------- */
+.beat__t{min-height:0!important}
+@media (min-width:1000px){
+ .beat--fill{align-items:stretch!important}
+ .beat--fill .beat__m{height:100%}
+ .beat--fill .beat__stick>.ph{height:100%;min-height:420px;margin:0}
+ .beat--fill .beat__stick>.ph img{height:100%!important;max-height:none!important;aspect-ratio:auto!important;object-fit:cover}
+ .beat--card{gap:clamp(28px,3vw,48px)!important}
+ .beat--card .beat__t{padding:clamp(18px,2.4vw,38px) clamp(8px,1.4vw,22px) clamp(18px,2.4vw,38px) clamp(14px,1.8vw,28px)}
+ .beat--card.beat--flip .beat__t{padding:clamp(18px,2.4vw,38px) clamp(14px,1.8vw,28px) clamp(18px,2.4vw,38px) clamp(8px,1.4vw,22px)}
+}
+.beat--card{border-radius:26px;padding:clamp(12px,1.3vw,18px);background:linear-gradient(160deg,rgba(245,243,238,.055),rgba(245,243,238,.015) 60%);box-shadow:inset 0 0 0 1px rgba(245,243,238,.09),0 30px 60px -40px rgba(0,0,0,.8)}
+.beat--card .ph{border-radius:16px}
+
+/* mobile: heading, then picture, then the story */
+@media (max-width:999px){
+ .beat{display:flex!important;flex-direction:column;gap:0!important}
+ .beat__t{display:contents}
+ .beat__t>*{order:2}
+ .beat__t>:first-child{order:0}
+ .beat__m{order:1;margin:16px 0 22px;width:100%}
+ .beat__m .ph img{max-height:none}
+ .beat--card{padding:14px 14px 20px}
+ .beat--card .beat__t>*{margin-left:6px;margin-right:6px}
+ .beat--card .beat__t>:first-child{margin-top:10px}
+ .beat--fill .beat__stick>.ph img{aspect-ratio:4/5;object-fit:cover}
+ .beat--fill.beat--steps .beat__stick>.ph img{aspect-ratio:4/3}
+ .beat--phil .beat__stick>.ph img{aspect-ratio:4/5}
+}
+
+/* ---------- fitness ---------- */
+.prog__zoom{transform:scale(1.6);transform-origin:50% 42%}
+
+/* ---------- HYROX: pictures exactly as tall as the text ---------- */
+@media (min-width:1000px){
+ .beat--hx{align-items:stretch!important}
+ .beat--hx .hx8{height:100%}
+ .beat--hx .hx8{align-items:stretch}
+ .beat--hx .hx8__grid{grid-template-rows:1fr 1fr;height:100%}
+ .beat--hx .hx8__s,.beat--hx .hx8__main{height:100%}
+ .beat--hx .hx8__s img,.beat--hx .hx8__main img{height:100%!important;aspect-ratio:auto!important;object-fit:cover}
+ .beat--hx .hx8__main img{object-position:50% 20%}
+ .beat--hx .bw{line-height:.86}
+}
+/* IRONMAN: total right under the medal */
+@media (min-width:701px){.imx__tot{align-self:start!important;text-align:center!important;padding-top:66px!important;margin:0!important}}
+
+/* ---------- outside sport ---------- */
+@media (min-width:1000px){
+ .chh--one h2 br{display:none}
+ .chh--one h2{white-space:nowrap;font-size:clamp(30px,4.6vw,76px)!important}
+ .arp{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,3vw,44px);align-items:stretch}
+ .arp__l{display:flex;flex-direction:column}
+ .arp .intro{margin:0 0 26px!important;max-width:none}
+ .arp__duo{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:12px;min-height:260px}
+ .arp__duo .ph,.arp__g .ph{margin:0;height:100%}
+ .arp__duo img,.arp__g img{height:100%;width:100%;aspect-ratio:auto!important;object-fit:cover}
+ .arp__g{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+}
+@media (max-width:999px){
+ .arp .intro{margin-bottom:24px}
+ .arp__l{display:flex;flex-direction:column}
+ .arp__duo{order:3;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+ .arp__g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .arp{display:flex;flex-direction:column}
+ .arp__l{display:contents}
+ .arp .intro{order:1}.arp__g{order:2}
+ .arp__duo img,.arp__g img{aspect-ratio:4/5;object-fit:cover}
+}
+
+/* ---------- education: whole cap visible, him to the right, deeper left shadow ---------- */
+.edu9{background:#0b0606}
+.edu9 img{left:auto!important;right:-4%;width:auto!important;height:108%!important;top:0!important;object-fit:contain!important;object-position:right top!important;max-width:none}
+.edu9::before{background:linear-gradient(90deg,#0b0606 0%,#0b0606 30%,rgba(11,6,6,.93) 40%,rgba(11,6,6,.6) 50%,rgba(11,6,6,.15) 60%,transparent 70%),linear-gradient(0deg,rgba(8,4,4,.5),transparent 28%)!important}
+.edu9 .edu__t{max-width:560px}
+@media (max-width:760px){.edu9 img{position:relative;right:auto;width:100%!important;height:auto!important;aspect-ratio:4/3;object-fit:cover!important;object-position:62% 10%!important}}
+
+/* science card: bigger title, items spread to fill */
+.blend{align-items:stretch!important}
+.blend__card{display:flex;flex-direction:column;justify-content:space-between;gap:40px;max-width:720px!important;padding-bottom:clamp(36px,4.5vw,64px)!important}
+.blend__h{font-family:var(--f-display);font-weight:600;text-transform:uppercase;font-size:clamp(34px,3.8vw,58px);line-height:1.06;color:var(--bone);letter-spacing:.005em}
+.blend .sci4{grid-template-columns:1fr 1fr!important;gap:30px 40px!important}
+.blend .sci4__n{font-size:34px!important}
+.lite .blend .sci4 b{font-size:clamp(19px,1.7vw,24px)!important;margin:10px 0 8px!important}
+.blend .sci4 p{font-size:16px!important;line-height:1.55}
+@media (max-width:760px){.blend .sci4{grid-template-columns:1fr!important;gap:22px!important}.blend__card{gap:26px}}
+
+/* ---------- coaching ---------- */
+.beat--steps{margin-bottom:14px!important}
+.steps--row{margin-top:0!important}
+/* image in the corner, fading into the section */
+.cblend{position:relative;display:flex;justify-content:flex-end;align-items:center;min-height:clamp(580px,50vw,760px);margin:clamp(70px,9vw,130px) 0 clamp(40px,5vw,70px)}
+.cblend>img{position:absolute;top:0;left:calc(50% - 50vw);width:min(62vw,1000px);height:100%;object-fit:cover;object-position:60% 45%;z-index:0;filter:brightness(.92);
+ -webkit-mask-image:linear-gradient(90deg,#000 0%,#000 38%,rgba(0,0,0,.55) 62%,transparent 92%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%);-webkit-mask-composite:source-in;
+ mask-image:linear-gradient(90deg,#000 0%,#000 38%,rgba(0,0,0,.55) 62%,transparent 92%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%);mask-composite:intersect}
+.cblend__t{position:relative;z-index:1;max-width:540px}
+.cblend__t .h3{margin-top:0}
+.stats--duo{flex-wrap:nowrap!important;gap:0 38px!important;margin-top:26px}
+.stats--duo>div{min-width:0!important;padding-right:0!important}
+.stats--duo b{font-size:clamp(40px,3.6vw,56px)!important;height:1em;display:flex!important;align-items:flex-end}
+.stats--duo>div:nth-child(2) b{font-family:var(--f-display)!important;font-weight:500!important;font-size:clamp(24px,2.1vw,32px)!important;letter-spacing:.06em;height:clamp(40px,3.6vw,56px);padding-bottom:.08em}
+@media (max-width:899px){
+ .cblend{display:block;min-height:0}
+ .cblend>img{position:relative;left:calc(-1*var(--gutter));width:100vw;height:auto;aspect-ratio:4/3;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+ .cblend__t{margin-top:-40px}
+ .stats--duo{gap:0 26px!important}
+}
+
+/* ---------- philosophy ---------- */
+.beat--phil{margin-bottom:clamp(60px,8vw,110px)!important}
+.beat--phil .princ6{margin-top:18px}
+.lifex{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,3vw,48px);padding:clamp(20px,2.6vw,36px);border-radius:28px;background:var(--gf) 0 0/110px repeat,linear-gradient(160deg,#16100d,#070606 70%);color:var(--bone);box-shadow:0 40px 80px -50px rgba(0,0,0,.7)}
+.lifex__t{padding:clamp(6px,1.4vw,22px) 0 clamp(6px,1.4vw,22px) clamp(4px,1vw,14px);display:flex;flex-direction:column}
+.lite .lifex .h3{color:var(--bone);margin-top:0;font-size:clamp(34px,3.6vw,54px)}
+.lite .lifex .lead{color:var(--bone-2);margin:10px 0 18px}
+.lifex__k{list-style:none;display:grid;gap:0;margin-top:auto}
+.lifex__k li{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:14px 0;border-top:1px solid rgba(245,243,238,.12)}
+.lifex__k span{font-family:var(--f-surname);font-size:30px;line-height:1;background:var(--sig-v);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lifex__k b{font-family:var(--f-display);text-transform:uppercase;font-size:18px;letter-spacing:.03em;color:var(--bone)}
+.lifex__k p{font-size:14.5px;color:var(--bone-2);margin-top:3px}
+.lifex__g{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;min-height:520px}
+.lifex__g .ph{margin:0;height:100%}
+.lifex__g img{width:100%;height:100%;aspect-ratio:auto!important;object-fit:cover}
+.lifex__a{grid-row:span 2}
+.lifex__d{grid-column:span 2}
+.lifex__d img{object-position:50% 62%}
+@media (max-width:899px){
+ .lifex{grid-template-columns:1fr;padding:18px}
+ .lifex__g{grid-template-columns:1fr 1fr;grid-template-rows:auto;min-height:0}
+ .lifex__a{grid-row:auto;grid-column:span 2}.lifex__a img{aspect-ratio:16/11!important}
+ .lifex__b img,.lifex__c img{aspect-ratio:4/5!important}
+ .lifex__d img{aspect-ratio:16/10!important}
+}
+@media (max-width:760px){.h9__stage{-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}.h9__switch{left:auto;right:12px;bottom:12px;transform:scale(.86);transform-origin:right bottom}}
+/* fill fixes: the picture never sets the height, the text does */
+@media (min-width:1000px){
+ .beat--fill .beat__m{position:relative!important;min-height:440px}
+ .beat--fill .beat__stick{position:absolute!important;inset:0;height:auto!important}
+ .beat--fill .beat__stick>.ph{min-height:0}
+ .beat--hx .beat__m{position:relative!important;min-height:420px}
+ .beat--hx .beat__stick{position:absolute!important;inset:0;height:auto!important}
+ .chh--one h2{font-size:clamp(28px,3.9vw,62px)!important}
+}
+.prog__i img.prog__zoom{transform:scale(1.6)!important;transform-origin:50% 40%!important}
+.lifex__k{margin-top:8px}
+.lifex__t{justify-content:center}
+.lifex__g{min-height:0}
+.lifex__a img{object-position:50% 40%}
+.beat__stick img[src*="rsu-lecture"]{transform:scale(1.32);transform-origin:26% 60%}
+@media (max-width:899px){.stats--duo{flex-wrap:wrap!important;gap:6px 28px!important}.stats--duo>div{flex:1 1 130px}.stats--duo>div:nth-child(2) b{font-size:22px!important}}
+/* ===== v10 ===== */
+/* ---------- hero: version 2 only, calm scroll ---------- */
+.hero9 .h9__bg{clip-path:none!important;transition:none!important}
+.h9__switch{left:16px}
+.h9__ghost{overflow:visible}
+.hero9 .h9__glow{background:radial-gradient(28% 46% at 70% 34%,rgba(255,107,26,.2),transparent 70%),radial-gradient(34% 50% at 72% 40%,rgba(200,40,28,.14),transparent 70%)!important}
+@media (min-width:761px){
+ /* sits with its last letters behind the arm; the body is in front */
+ .hero9[data-v="2"] .h9__ghost{right:calc(min(100svh,1040px)*.36)!important;width:calc(min(100svh,1040px)*.9)!important;opacity:.62}
+}
+/* soft hand-over into the first chapter: no line */
+.hero9::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34%;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(3,3,3,0) 0%,rgba(3,3,3,.75) 55%,#030303 100%)}
+.hero9 .h9__grain{-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 92%);mask-image:linear-gradient(180deg,#000 60%,transparent 92%)}
+@media (max-width:760px){.hero9 .hero5__in{padding-bottom:28px!important}}
+
+/* colour variants (A = current) */
+.hero9[data-c="b"] .hl{background:none!important;-webkit-text-fill-color:var(--bone);color:var(--bone)!important;font-weight:700}
+.hero9[data-c="b"] .hero8__line{background:#ff6b1a;height:2px;width:min(150px,40%)}
+.hero9[data-c="b"] .h9__ghost text{stroke:rgba(245,243,238,.34)}
+.hero9[data-c="b"] .hero8__more svg{stroke:var(--bone)}
+.hero9[data-c="c"] .kl__first{color:#ff8a45}
+.hero9[data-c="c"] .hero8__line{height:3px;width:min(600px,86%);background:linear-gradient(90deg,#c8281c,#ff6b1a 40%,#f6ceb4 75%,rgba(246,206,180,0));box-shadow:0 0 22px rgba(255,107,26,.45)}
+.hero9[data-c="c"] .hl{background:linear-gradient(90deg,#ff9a52,#f6ceb4)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.hero9[data-c="c"] .h9__ghost text{fill:rgba(200,40,28,.2);stroke:none}
+
+/* ---------- chapter 03 heading ---------- */
+.chh__sub2{font-family:var(--f-display);font-weight:500;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(20px,2.2vw,32px);line-height:1.2;margin-top:10px;color:var(--mute-on-bone)}
+.dark .chh__sub2{color:var(--bone-2)}
+.beat--hx .bw,.beat .bw{margin-bottom:18px}
+
+/* ---------- panels: the picture owns the corner, the panel runs on under the text ---------- */
+.beat--card{padding:0!important;overflow:hidden}
+.beat--card .ph{border-radius:0!important}
+@media (min-width:1000px){
+ .beat--card{grid-template-columns:.9fr 1.1fr!important;gap:0!important}
+ .beat--card.beat--flip{grid-template-columns:1.1fr .9fr!important}
+ .beat--card .beat__t,.beat--card.beat--flip .beat__t{padding:clamp(30px,3.4vw,56px) clamp(28px,3.4vw,56px)!important}
+ .beat--card .beat__m{min-height:480px!important}
+}
+@media (max-width:999px){
+ .beat--card{padding:0 0 22px!important}
+ .beat--card .beat__m{order:0!important;margin:0 0 18px!important}
+ .beat--card .beat__t>:first-child{order:1!important;margin-top:0!important}
+ .beat--card .beat__t>*{margin-left:18px!important;margin-right:18px!important}
+ .beat--card .beat__stick>.ph img{aspect-ratio:4/5!important;object-fit:cover}
+ .beat--card .beat__stick>.ph img[src*="gym-curl"]{object-position:50% 8%!important}
+ .beat--card .beat__stick>.ph img[src*="form-func"]{aspect-ratio:3/4!important;object-position:50% 28%!important}
+ .beat--card.beat--steps .beat__stick>.ph img{aspect-ratio:4/3!important;object-position:50% 80%!important}
+}
+
+/* ---------- outside sport: dance photo shows more of him ---------- */
+.arp img[src*="hob-dance"]{object-position:28% 40%!important}
+
+/* ---------- education: background layer instead of img on desktop (Safari) ---------- */
+.edu__bg{display:none}
+@media (min-width:761px){
+ .edu9>img{display:none}
+ .edu__bg{display:block;position:absolute;inset:0;z-index:-2;background:url(../assets/par-mani/img/rsu-wide.webp) right -3% top 0/auto 108% no-repeat}
+}
+.edu .lead b.gk{font-weight:700}
+@media (max-width:760px){
+ .edu9{padding:0}
+ .edu9>img{position:relative!important;display:block;width:100%!important;height:auto!important;aspect-ratio:1/1!important;object-fit:cover!important;object-position:64% 0%!important;
+  -webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+ .edu9::before{background:none!important}
+ .edu9 .edu__t{margin-top:-24px!important;position:relative}
+}
+
+/* ---------- science card: dark grain, no blur ---------- */
+.blend{background:var(--gf) 0 0/110px repeat,linear-gradient(160deg,#16100d,#070606 70%)!important}
+.blend::after{opacity:.35!important}
+@media (max-width:760px){
+ .blend img{width:100%!important;position:relative!important;height:auto!important;aspect-ratio:4/3;object-position:62% 30%!important;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%)!important;mask-image:linear-gradient(180deg,#000 55%,transparent 100%)!important}
+ .blend::before{background:none!important}
+ .blend__card{margin-top:-50px!important;padding-top:0!important}
+}
+
+/* ---------- cycling feature card on phones: picture on top, text on dark ---------- */
+@media (max-width:760px){
+ .feat{display:block!important;min-height:0!important;background:#060403}
+ .feat__bg{position:relative!important;inset:auto!important;height:82vw;background-position:72% 30%!important;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+ .feat::before{background:none!important}
+ .feat__in{margin-top:-60px;position:relative;padding-top:0!important}
+}
+
+/* ---------- coaching: corner picture on phones spans the screen ---------- */
+.cblend>img{max-width:none!important}
+.stats--duo>div:nth-child(2) b{font-family:var(--f-surname)!important;font-weight:400!important;font-size:clamp(40px,3.6vw,56px)!important;letter-spacing:0!important;padding:0!important}
+@media (max-width:899px){.stats--duo>div:nth-child(2) b{font-size:clamp(40px,11vw,52px)!important}.stats--duo{flex-wrap:nowrap!important}}
+
+/* ---------- lifestyle: fewer words, bigger pictures, community biggest ---------- */
+@media (min-width:900px){
+ .lifex{grid-template-columns:.62fr 1.38fr!important}
+ .lifex__g{grid-template-columns:1fr 1fr .78fr!important;grid-template-rows:1.25fr 1fr!important;min-height:620px!important}
+ .lifex__a{grid-column:1 / 3!important;grid-row:1!important}
+ .lifex__b{grid-column:3!important;grid-row:1 / 3!important}
+ .lifex__c{grid-column:1!important;grid-row:2!important}
+ .lifex__d{grid-column:2!important;grid-row:2!important}
+}
+.lifex__a img{object-position:50% 55%!important}
+.lifex__b img{object-position:50% 30%!important}
+.lifex__k li{grid-template-columns:46px 1fr!important;align-items:center;padding:12px 0!important}
+.lifex__k b{font-size:17px}
+@media (max-width:899px){
+ .lifex__a{grid-column:span 2!important}.lifex__a img{aspect-ratio:16/11!important}
+ .lifex__b{grid-column:auto!important;grid-row:auto!important}.lifex__b img,.lifex__c img{aspect-ratio:4/5!important}
+ .lifex__d{grid-column:span 2!important}.lifex__d img{aspect-ratio:16/10!important}
+}
+
+/* ---------- tighter, still clean, colour changes between chapters ---------- */
+.ch.dark{padding-bottom:clamp(44px,5vw,80px)!important}
+@media (max-width:760px){
+ .lite{--bh:210px!important}
+ .ch.dark{padding-top:30px!important;padding-bottom:36px!important}
+ .chh{margin-bottom:30px!important}
+}
+.hero9::after{background:var(--gf) 0 0/128px repeat,linear-gradient(180deg,rgba(3,3,3,0) 0%,rgba(3,3,3,.75) 55%,#030303 100%)!important;
+ -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 40%);mask-image:linear-gradient(180deg,transparent 0%,#000 40%)}
+.beat__stick img[src*="rsu-lecture2"]{transform:none!important}
+@media (min-width:900px){.lifex__g{min-height:540px!important;grid-template-rows:1.3fr 1fr!important}}
+/* ===== v11 ===== */
+@media (min-width:761px){
+ .hero9[data-v="2"] .h9__ghost{right:calc(2vw + 92px)!important;width:min(100vh,1000px)!important;opacity:.6}
+}
+/* signature line: thicker, runs exactly to the dot */
+.hero9 .hero8__line{height:3px!important;min-width:0;background:linear-gradient(90deg,#7a1a0e 0%,#c8281c 35%,#ff6b1a 100%)!important;box-shadow:0 0 22px rgba(255,107,26,.4);border-radius:3px}
+
+/* lifestyle: four pillars side by side, each with a short meaning */
+.lifex2{padding:clamp(22px,3vw,44px);border-radius:28px;background:var(--gf) 0 0/110px repeat,linear-gradient(160deg,#16100d,#070606 70%);color:var(--bone);box-shadow:0 40px 80px -50px rgba(0,0,0,.7)}
+.lifex2__h{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,70px);align-items:end;margin-bottom:clamp(22px,2.6vw,36px)}
+.lite .lifex2 .h3{color:var(--bone);margin:0;font-size:clamp(34px,3.6vw,54px)}
+.lite .lifex2 .lead{color:var(--bone-2);margin:0;max-width:620px}
+.lifex2__row{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.2vw,18px)}
+.lifex2__c{margin:0}
+.lifex2__c .ph{margin:0;border-radius:16px}
+.lifex2__c img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.lifex2__c figcaption{position:static!important;background:none!important;padding:16px 2px 4px!important;backdrop-filter:none!important;text-transform:none!important;letter-spacing:0!important;font-family:var(--f-body)!important;color:var(--bone)!important}
+.lifex2__c figcaption span{display:block;font-family:var(--f-surname);font-size:28px;line-height:1;background:var(--sig-v);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lifex2__c figcaption b{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:19px;letter-spacing:.03em;margin:8px 0 6px;color:var(--bone)}
+.lifex2__c figcaption p{font-size:14.5px;line-height:1.5;color:var(--bone-2)}
+@media (max-width:899px){.lifex2__h{grid-template-columns:1fr;gap:10px}.lifex2__row{grid-template-columns:1fr 1fr;gap:14px 10px}.lifex2{padding:18px}}
+
+/* outside sport: the race photo is framed on him */
+.arp img[src*="race-drift-r"]{object-position:47% 62%!important}
+.arp img[src*="hob-dance"]{object-position:35% 35%!important}
+@media (min-width:761px){.hero9[data-v="2"] .h9__ghost{width:min(86vh,880px)!important}}
+.hero9 .hero8__line{height:4px!important}
+/* "Dažādi mērķi": the picture is already dark where the text begins */
+@media (min-width:900px){
+ .cblend>img{-webkit-mask-image:linear-gradient(90deg,#000 0%,#000 26%,rgba(0,0,0,.6) 44%,rgba(0,0,0,.18) 60%,transparent 74%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%)!important;
+  mask-image:linear-gradient(90deg,#000 0%,#000 26%,rgba(0,0,0,.6) 44%,rgba(0,0,0,.18) 60%,transparent 74%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%)!important}
+}
+/* ===== v12: About hero with the reel ===== */
+.hero12 .hv__frame{position:absolute;top:0;bottom:0;right:0;width:min(56vw,calc(min(100svh,1040px)*.8));overflow:hidden;
+ -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%,#000 100%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%,#000 100%)}
+.hero12 .hv__frame video{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:brightness(.78) contrast(1.08) saturate(.95)}
+.hero12 .h9__grain{z-index:1}
+@media (max-width:760px){
+ .hero12 .h9__stage{aspect-ratio:4/5!important}
+ .hero12 .hv__frame{inset:0;width:100%;-webkit-mask-image:none;mask-image:none}
+ .hero12 .hv__frame video{object-position:50% 22%}
+}
+
+:root{--g:url("/assets/par-mani/img/grain.png")}
+/* site version (4 Dec 2026): reel content sits higher next to the name; a way back to the home page */
+.hero12 .hv__frame video{object-position:50% 52%}
+@media (max-width:760px){.hero12 .hv__frame video{object-position:50% 42%}}
+.pm-home{position:absolute;z-index:6;top:max(22px,env(safe-area-inset-top,0px));left:max(var(--gutter),env(safe-area-inset-left,0px));display:inline-flex;align-items:center;gap:10px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--bone-2);text-decoration:none}
+.pm-home b{font-family:var(--f-surname);font-weight:400;font-size:22px;letter-spacing:.02em;color:var(--bone);display:inline-block;transform:scaleX(1.17);transform-origin:0 50%;margin-right:8px}
+.pm-home b i{display:inline-block;width:.1045em;height:.122em;margin-left:.045em;background:var(--orange)}
+.pm-home:hover{color:var(--bone)}
+
+/* 5 Dec 2026 (Kristers): the 29 € PDF plan sits quietly under the offer - one picture, one line, straight to its Payhip page */
+.fp-strip{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:26px;max-width:760px;margin:56px auto 0;padding:14px 26px 14px 14px;border-radius:14px;background:rgba(245,243,238,.035);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1);color:var(--bone);text-decoration:none;transition:box-shadow .3s linear,background .3s linear}
+.fp-strip:hover{background:rgba(245,243,238,.06);box-shadow:inset 0 0 0 1px rgba(255,107,26,.45)}
+.fp-strip__img{display:block;aspect-ratio:1;border-radius:9px;overflow:hidden}
+.fp-strip__img img{display:block;width:100%;height:100%;object-fit:cover}
+.fp-strip__b{display:grid;gap:6px;min-width:0}
+.fp-strip__eye{font:500 11px/1.3 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#ff9a5c}
+.fp-strip__t{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(24px,2.2vw,30px);line-height:1.1;text-transform:uppercase;letter-spacing:.01em}
+.fp-strip__d{font-size:15px;line-height:1.5;color:rgba(245,243,238,.72)}
+.fp-strip__go{display:inline-flex;align-items:center;gap:10px;margin-top:4px;font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--bone)}
+.fp-strip__go b{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:20px;letter-spacing:0;margin-right:10px;color:var(--bone)}
+.fp-strip__go svg{width:18px;height:18px;transition:transform .3s linear}
+.fp-strip:hover .fp-strip__go svg{transform:translateX(4px)}
+@media (max-width:640px){.fp-strip{grid-template-columns:104px 1fr;gap:16px;padding:10px 16px 10px 10px;margin-top:40px}.fp-strip__d{font-size:14px}.fp-strip__go{letter-spacing:.14em;font-size:11px}.fp-strip__go b{font-size:18px;margin-right:6px}}
+
+/* three cards now: plan, mentorship, consultation */
+.offer .offer7{grid-template-columns:1fr 1.18fr 1fr!important;max-width:1240px;margin-left:auto;margin-right:auto}
+@media (max-width:1100px){.offer .offer7{grid-template-columns:1fr 1fr!important}.offer .offer7 .oc--mentor{grid-column:1/-1;order:-1}}
+@media (max-width:640px){.offer .offer7{grid-template-columns:1fr!important}}
+.offer .close7{margin-top:72px}
+
+/* 5 Dec 2026 (Kristers): the PDF plan strip reads like the old Par mani card (PDF plāns, 29 € vienreiz, three points, Saņemt plānu) and sits above "Ko izvēlēties?" on the home page */
+.fp-strip{display:grid;grid-template-columns:150px minmax(0,1fr) auto;align-items:center;gap:26px;max-width:900px;margin:64px auto 0;padding:14px 26px 14px 14px;border-radius:14px;background:rgba(245,243,238,.035);box-shadow:inset 0 0 0 1px rgba(245,243,238,.1);color:var(--bone)}
+.fp-strip__img{display:block;aspect-ratio:1;border-radius:9px;overflow:hidden}
+.fp-strip__img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s linear}
+.fp-strip__img:hover img{transform:scale(1.04)}
+.fp-strip__b{display:grid;gap:8px;min-width:0}
+.fp-strip__top{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 18px}
+.fp-strip__t{margin:0;font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(20px,1.7vw,24px);line-height:1.1;text-transform:uppercase;letter-spacing:.02em;color:#ff6b1a}
+.fp-strip__p{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:28px;line-height:1;color:var(--bone)}
+.fp-strip__p .cur{font-size:.6em;color:#ff6b1a;margin-left:2px;vertical-align:.5em}
+.fp-strip__p small{font:500 10px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,243,238,.55);margin-left:10px;vertical-align:.3em}
+.fp-strip__d{margin:0;font-size:15px;line-height:1.5;color:rgba(245,243,238,.8)}
+.fp-strip__f{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;line-height:1.45;color:rgba(245,243,238,.62)}
+.fp-strip__f li{display:flex;align-items:center;gap:8px}
+.fp-strip__f li::before{content:"";width:5px;height:5px;background:#ff6b1a;flex:none}
+.fp-strip__btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:8px;background:#050505;box-shadow:inset 0 0 0 1px rgba(245,243,238,.28);color:var(--bone);text-decoration:none;font:500 11.5px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:box-shadow .3s linear}
+.fp-strip__btn:hover{box-shadow:inset 0 0 0 1px rgba(255,107,26,.7)}
+@media (max-width:760px){
+ .fp-strip{grid-template-columns:96px minmax(0,1fr);gap:14px 16px;padding:12px;margin-top:44px}
+ .fp-strip__img{align-self:start}
+ .fp-strip__f{display:grid;gap:3px;font-size:13px}
+ .fp-strip__btn{grid-column:1/-1;width:100%}
+}
+.fp-strip,.fp-strip *{box-sizing:border-box}
+
+/* 5 Dec 2026 (Kristers): name, text and reel are one group centred on the screen (no reel in the far corner on wide screens);
+   the hero line runs to the dot in the full signature: oxblood - red - orange - peach - bone */
+.hero9 .hero8__line{background:linear-gradient(90deg,#7a1a0e 0%,#c8281c 26%,#ff6b1a 56%,#f4b49c 80%,#f5f3ee 100%)!important}
+@media (min-width:761px){
+ #hero{--H:min(100svh,1040px);--ka:clamp(84px,min(11.5vw,calc(var(--H)*.2)),184px);--T:calc(var(--ka)*3.56);--F:min(56vw,calc(var(--H)*.8));--G:calc(var(--T) + var(--F)*.75);--X:max(var(--gutter),calc((100vw - var(--G))/2))}
+ #hero .hero6__lock{--ka-size:var(--ka)}
+ #hero .hero5__in{max-width:none!important;margin:0!important;padding-left:var(--X)!important;padding-right:var(--gutter)!important;box-sizing:border-box}
+ .hero12 .hv__frame{right:auto!important;left:min(calc(var(--X) + var(--G) - var(--F)),calc(100vw - var(--F)))!important;width:var(--F)!important;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%,#000 90%,transparent 100%)!important;mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.5) 16%,#000 40%,#000 90%,transparent 100%)!important}
+}
+
+/* 5 Dec 2026 (Kristers): every chapter heading the same size; in beats the heading starts level with the top of the pictures;
+   the pro-seasons card is wider on desktop (photo kept to the right, text on the dark left); signature words; bigger form captions */
+.chh h2{font-size:clamp(30px,5.2vw,84px)!important;white-space:normal!important}
+@media (min-width:1000px){
+ .beat__t{padding-top:0!important}
+ .beat__t>.h3:first-child,.beat__t>:first-child{margin-top:-.16em!important}
+ .feat{width:min(1420px,calc(100vw - 2*var(--gutter)));margin-left:calc((100% - min(1420px,calc(100vw - 2*var(--gutter))))/2);min-height:clamp(480px,40vw,660px)}
+ .feat__bg{background-size:auto 100%!important;background-position:100% 30%!important;background-color:#0b0706}
+ .feat__in{max-width:600px}
+ .prog__f figcaption span{font-size:clamp(16px,1.15vw,19px)!important;line-height:1.5!important}
+}
+.gal__i figcaption{text-align:center;text-wrap:balance;max-width:calc(100% - 28px);line-height:1.45}
+
+@media (min-width:1000px){
+ .feat__bg{background-image:var(--imgw)!important}
+ .feat__in{max-width:560px;padding:clamp(34px,3.4vw,52px)!important}
+ .feat .h3{font-size:clamp(30px,2.5vw,40px)}
+ .feat .lead{font-size:16px}
+ .feat .stats{flex-wrap:nowrap!important;gap:0 34px!important;margin-top:18px}
+ .feat .stats div{padding:16px 0 4px!important}
+ .feat .stats b{font-size:clamp(40px,3.4vw,58px)!important}
+}
+
+/* 5 Dec 2026 (Kristers), chapters 05-07: photo nudges, the coaching picture stays near the text on wide screens, centred stats,
+   heading lines as written (one size for every chapter, each <br> line on one line on desktop) */
+@media (min-width:1000px){
+ .chh h2{font-size:clamp(30px,4.3vw,72px)!important;white-space:nowrap!important}
+ .edu9 img{right:calc(-4% - 12px)!important}
+ .beat__m .ph img[src*="rsu-lecture2"]{transform:scale(1.14);transform-origin:80% 38%}
+ .blend img{object-position:56% 30%!important}
+ .cblend>img{left:max(calc(50% - 50vw),-340px)!important;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 14%,#000 30%,rgba(0,0,0,.6) 46%,rgba(0,0,0,.18) 60%,transparent 74%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%)!important;-webkit-mask-composite:source-in!important;
+  mask-image:linear-gradient(90deg,transparent 0%,#000 14%,#000 30%,rgba(0,0,0,.6) 46%,rgba(0,0,0,.18) 60%,transparent 74%),linear-gradient(180deg,transparent 0%,#000 14%,#000 72%,transparent 100%)!important;mask-composite:intersect!important}
+}
+.ph img[src*="rsu-lecture2"]{transition:none}
+.stats--duo>div{text-align:center}
+.stats--duo b{justify-content:center}
+.lite b:not(.hl){color:inherit}
+
+b.hl,.lite b.hl,.lite .lead b.hl,.dark .lead b.hl{background:var(--sig-d)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font-weight:700}
+@media (min-width:1000px){.beat__m .ph img[src*="rsu-lecture2"]{transform:scale(1.14)!important;transform-origin:80% 38%!important}}
+
+/* 5 Dec 2026 (Kristers): the offer sits higher, the closing question a little lower and clear of the colour band;
+   three equal cards, each with its own line: mentorship orange, plan grey, consultation red */
+.offer{padding-top:clamp(56px,8vh,96px)!important;padding-bottom:calc(var(--bh) + 70px)!important}
+.offer .close7{margin-top:clamp(100px,11vw,150px)!important}
+@media (min-width:1101px){.offer .offer7{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+.offer .oc{box-shadow:inset 0 0 0 1.5px rgba(var(--c),.55),0 30px 60px -30px rgba(0,0,0,.9)!important}
+.offer .oc--plan{box-shadow:inset 0 0 0 1.5px rgba(245,243,238,.32),0 30px 60px -30px rgba(0,0,0,.9)!important}
+.offer .oc--mentor{box-shadow:inset 0 0 0 1.5px rgba(255,107,26,.75),0 0 90px -24px rgba(255,107,26,.32),0 50px 100px -40px rgba(200,40,28,.45)!important}
+.offer .oc--mentor .oc__img{aspect-ratio:16/10!important}
+
+/* 5 Dec 2026 (Kristers): one signature text style. Bold, every line runs dark red -> orange -> light orange (box-decoration-break: clone),
+   so a long phrase keeps its contrast; on light sections a darker red -> orange. Punctuation that follows a coloured phrase sits inside it. */
+.hl,b.hl,.sig-t{background:linear-gradient(90deg,#b81f10 0%,#e4432a 34%,#ff7a2a 68%,#ffb684 100%)!important;-webkit-box-decoration-break:clone;box-decoration-break:clone;
+ -webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font-weight:700!important}
+.lite .hl,.band .hl,.white .hl,#elites-fitness .hl,.lite b.hl,.band b.hl{background:linear-gradient(90deg,#7e1309 0%,#b8200f 38%,#e4432a 70%,#ff6b1a 100%)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.hl::after{display:none!important}
+
+/* 5 Dec 2026 round 3 (Kristers) */
+#hero .hero8__more{font-family:var(--f-body)!important;font-weight:700!important;font-size:clamp(16px,1.25vw,19px)!important;letter-spacing:.01em!important;text-transform:none!important;color:var(--bone)!important;gap:10px}
+#hero .hero8__more svg{width:20px;height:20px;stroke:var(--bone)!important}
+.hl--soft{background:linear-gradient(90deg,#ff7a2a 0%,#ffa766 55%,#ffd2ae 100%)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.edu9 .hl,.band .edu9 .hl{background:linear-gradient(90deg,#b81f10 0%,#e4432a 34%,#ff7a2a 68%,#ffb684 100%)!important;-webkit-background-clip:text!important;background-clip:text!important}
+.bw span{color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;background:none!important}
+.feat .h3{margin-bottom:clamp(20px,2vw,30px)!important}
+.feat .stats>div{text-align:center}
+.feat .stats b{justify-content:center}
+.prog__f figcaption,.prog__f figcaption *{text-align:center!important;justify-content:center}
+.blend__h .gk{white-space:nowrap}
+
+/* 05/06 wide screens (5 Dec 2026 round 3) */
+@media (min-width:761px){ .edu__bg{background-position:right -70px top 0!important} }
+@media (min-width:1500px){
+ #izglitiba .edu9,#izglitiba .blend{width:min(1320px,calc(100vw - 2*var(--gutter)))!important;max-width:none!important;margin-left:calc((100% - min(1320px,calc(100vw - 2*var(--gutter))))/2)!important}
+ #izglitiba .beat{width:min(1320px,calc(100vw - 2*var(--gutter)));margin-left:calc((100% - min(1320px,calc(100vw - 2*var(--gutter))))/2);gap:clamp(56px,5vw,96px)}
+ #izglitiba .edu9 .edu__t{max-width:620px}
+}
+@media (min-width:1900px){ .cblend{margin-left:170px!important;margin-right:-170px!important} }
+#izglitiba .beat{align-items:start} #izglitiba .beat + .blend{margin-top:clamp(40px,5vw,80px)}
+
+/* 6 Dec 2026 (Kristers): lecture photo zoomed out and lower, so the head stays in the frame */
+@media (min-width:1000px){
+ .beat--fill .beat__stick:has(img[src*="rsu-lecture2"]){position:static!important;height:auto!important}
+ .beat--fill .beat__stick>.ph:has(img[src*="rsu-lecture2"]){height:auto!important}
+ .beat--fill .beat__stick>.ph img[src*="rsu-lecture2"],.beat__m .ph img[src*="rsu-lecture2"]{transform:none!important;aspect-ratio:1/1!important;height:auto!important;object-position:50% 31%!important}
+}
+@media (max-width:999px){.beat__m .ph img[src*="rsu-lecture2"]{object-position:50% 0%!important;transform:scale(1.25)!important;transform-origin:54.5% 47.2%!important}}
+</style><style>
+/* ===== Ansoneri Elite preview: page-only components (x-), on top of the Par mani styles ===== */
+.x-hero .hv__frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:brightness(.8) contrast(1.08) saturate(.95)}
+
+/* dark card that reads on both bone and ink chapters */
+.x-card{position:relative;background:linear-gradient(160deg,#17110e 0%,#0b0908 70%);border:1px solid rgba(245,243,238,.1);border-radius:16px;padding:clamp(18px,2.4vw,30px);color:var(--bone);box-shadow:0 30px 70px -30px rgba(0,0,0,.55);overflow:hidden}
+.x-card::before{content:"";position:absolute;inset:0;background:var(--gf) 0 0/128px repeat;opacity:.5;pointer-events:none;mix-blend-mode:screen}
+.x-card>*{position:relative}
+
+/* month calendar */
+.x-month .beat__m{min-height:0!important}
+.x-cal{display:grid;grid-template-columns:auto repeat(7,1fr);gap:5px}
+.x-cal .dh{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;color:var(--bone-3,#8a857e);text-align:center;padding-bottom:4px}
+.x-cal .wk{font-family:var(--f-mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--bone-3,#8a857e);writing-mode:vertical-rl;transform:rotate(180deg);text-align:center;padding:0 2px}
+.x-cal .d{min-height:74px;background:rgba(245,243,238,.035);border-radius:8px;padding:5px;display:flex;flex-direction:column;gap:4px}
+.x-cal i{display:block;font-style:normal;font-family:var(--f-body);font-size:10px;line-height:1.2;font-weight:600;padding:4px 5px;border-radius:4px}
+.t-k{background:linear-gradient(90deg,#c8281c,#ff6b1a);color:#fff}
 .t-t{background:rgba(245,243,238,.12);color:var(--bone)}
-.t-a{background:var(--red);color:var(--bone)}
-.t-p{background:var(--peach);color:#2b1408}
-.t-x{border:1px solid var(--orange);color:var(--orange)}
-.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px}
-.legend span{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--bone-2)}
-.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
-@media (max-width:640px){.cal{gap:3px}.cal .d{min-height:58px;padding:4px;border-radius:7px}.cal .d i{font-size:0;padding:0;height:8px;border-radius:3px}.cal .dh{font-size:9px;letter-spacing:.05em}}
-.week{display:grid;gap:0}
-.week li{list-style:none;display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
-.week li:last-child{border-bottom:1px solid var(--line)}
-.week b{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);font-weight:500;padding-top:3px}
-.week strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:20px;letter-spacing:.02em;line-height:1.2}
-.week p{color:var(--bone-3);font-size:14px;margin-top:4px}
+.t-a{background:#5a120c;color:#f6ceb4}
+.t-p{background:rgba(246,206,180,.16);color:#f6ceb4}
+.t-x{border:1px solid #ff6b1a;color:#ff9a52}
+.x-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-family:var(--f-mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--bone-2)}
+.x-legend span{display:flex;align-items:center;gap:7px}
+.x-legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
 
-/* consultations */
-.k4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:clamp(40px,6vh,64px)}
-@media (max-width:1000px){.k4{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.k4{grid-template-columns:1fr}}
-.k4 .card b{font-family:var(--f-display);font-size:54px;line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--orange);display:block;margin-bottom:18px}
-.k4 h3{font-family:var(--f-display);text-transform:uppercase;font-size:21px;line-height:1.15;letter-spacing:.02em;margin-bottom:10px}
-.k4 p{color:var(--bone-3);font-size:14.5px;line-height:1.6}
-.k4 .mono{color:var(--bone-3);font-size:9.5px;margin-top:16px;display:block}
-.photos2{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;align-items:end}
-.photos2 .ph:first-child{aspect-ratio:4/3}
-.photos2 .ph:last-child{aspect-ratio:3/4}
+/* "here I am personally" pill */
+.x-me{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:6px 18px 6px 6px;border-radius:999px;border:1px solid rgba(255,107,26,.45);background:rgba(255,107,26,.07);font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--bone)}
+.x-me img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.lite .x-me{color:var(--ink)}
 
-/* plan preview */
-.fan{position:relative;height:clamp(330px,34vw,460px);perspective:1400px}
-.fan button{all:unset;cursor:zoom-in;position:absolute;top:6%;left:50%;width:clamp(150px,17vw,240px);aspect-ratio:760/1076;border-radius:8px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.95),0 0 0 1px rgba(245,243,238,.08);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.fan button img{width:100%;height:100%;object-fit:cover}
-.fan button:nth-child(1){transform:translateX(-112%) rotate(-7deg) translateY(30px)}
-.fan button:nth-child(2){transform:translateX(-50%) translateY(0);z-index:2}
-.fan button:nth-child(3){transform:translateX(12%) rotate(7deg) translateY(30px)}
-.fan:hover button:nth-child(1){transform:translateX(-122%) rotate(-9deg) translateY(36px)}
-.fan:hover button:nth-child(3){transform:translateX(22%) rotate(9deg) translateY(36px)}
-.fan::after{content:"";position:absolute;inset:auto 10% -4% 10%;height:36%;background:radial-gradient(50% 50% at 50% 50%,rgba(255,107,26,.22),transparent 70%);z-index:-1}
-.ticks{list-style:none;display:grid;gap:12px;margin-top:28px}
-.ticks li{display:grid;grid-template-columns:22px 1fr;gap:12px;color:var(--bone-2);font-size:15.5px}
-.ticks svg{width:18px;height:18px;margin-top:3px;fill:none;stroke:var(--orange);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.log{margin-top:30px}
-.log .row{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--bone-2)}
-.log .row:first-of-type{border-top:0}
-.log .row em{font-style:normal;font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;padding:3px 7px;border-radius:4px;height:max-content;margin-top:2px}
-.log .up{background:rgba(255,107,26,.16);color:var(--orange)}
-.log .chg{background:rgba(246,206,180,.12);color:var(--peach)}
-.log .add{background:rgba(245,243,238,.08);color:var(--bone-2)}
-.log header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
-.log header strong{font-family:var(--f-display);text-transform:uppercase;font-size:20px;letter-spacing:.02em}
-.log header span{font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;color:var(--bone-3)}
-.planrow{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);align-items:center;margin-top:clamp(48px,7vh,80px)}
-@media (max-width:900px){.planrow{grid-template-columns:1fr}}
-.planrow .ph{aspect-ratio:4/5}
+.x-cap{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-3,#8a857e);margin-top:22px}
+.lite .x-cap{color:var(--mute-on-bone)}
 
-/* weekly report */
-.rep{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,72px);align-items:center}
-@media (max-width:900px){.rep{grid-template-columns:1fr;justify-items:center}}
-.phone{width:300px;border-radius:42px;padding:12px;background:linear-gradient(160deg,#2a2622,#0d0c0b);box-shadow:0 0 0 1px rgba(245,243,238,.1),0 0 120px -30px rgba(255,107,26,.35)}
-.phone__in{border-radius:32px;background:#0b0a09;overflow:hidden;padding:18px 18px 22px;position:relative}
-.phone__in::before{content:"";display:block;width:90px;height:22px;border-radius:20px;background:#000;margin:0 auto 16px}
-.phone .mono{font-size:9px;color:var(--bone-3)}
-.phone h4{font-family:var(--f-display);text-transform:uppercase;font-size:22px;line-height:1.1;margin:6px 0 16px}
-.fld{padding:11px 0;border-top:1px solid var(--line)}
-.fld__top{display:flex;justify-content:space-between;font-size:13px;color:var(--bone-2)}
-.fld__top b{font-family:var(--f-mono);font-weight:500;color:var(--bone);font-size:12px}
-.bar{height:5px;border-radius:5px;background:rgba(245,243,238,.1);margin-top:9px;position:relative}
-.bar i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:linear-gradient(90deg,var(--red),var(--orange))}
-.bar i::after{content:"";position:absolute;right:-6px;top:50%;width:12px;height:12px;border-radius:50%;background:var(--bone);transform:translateY(-50%)}
-.dots{display:flex;gap:6px;margin-top:9px}
-.dots i{flex:1;height:22px;border-radius:6px;background:rgba(245,243,238,.08);display:grid;place-items:center;font-style:normal;font-family:var(--f-mono);font-size:9px;color:var(--bone-3)}
-.dots i.on{background:rgba(255,107,26,.2);color:var(--orange)}
-.note{margin-top:12px;font-size:12.5px;color:var(--bone-2);background:rgba(245,243,238,.05);border-radius:10px;padding:10px 12px;line-height:1.5}
-.send{margin-top:14px;height:42px;border-radius:10px;display:grid;place-items:center;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;border:1.5px solid transparent;background:linear-gradient(#0b0a09,#0b0a09) padding-box,var(--signature) border-box}
-.reply{max-width:520px}
-.reply .card{margin-top:22px}
-.reply__head{display:flex;gap:14px;align-items:center;margin-bottom:14px}
-.reply__head img{width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,107,26,.6)}
-.reply__head strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:17px;letter-spacing:.03em;line-height:1.2}
-.reply__head span{font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;color:var(--bone-3);text-transform:uppercase}
-.reply .card p{color:var(--bone-2);font-size:15px;line-height:1.65}
-.reply .card p + p{margin-top:10px}
-.reply .ph{aspect-ratio:16/10;margin-top:22px}
+/* plan pages fan */
+.x-fan{position:relative;height:100%;min-height:clamp(380px,40vw,560px)}
+.x-fan button{position:absolute;top:50%;left:50%;width:clamp(160px,17vw,250px);padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(3,3,3,.55);transition:transform .45s linear}
+.x-fan button img{display:block;width:100%;height:auto}
+.x-fan button:nth-child(1){transform:translate(-112%,-46%) rotate(-7deg)}
+.x-fan button:nth-child(2){transform:translate(-50%,-54%);z-index:2}
+.x-fan button:nth-child(3){transform:translate(12%,-46%) rotate(7deg)}
+.x-fan:hover button:nth-child(1){transform:translate(-122%,-46%) rotate(-9deg)}
+.x-fan:hover button:nth-child(3){transform:translate(22%,-46%) rotate(9deg)}
 
-/* nutrition */
-.nut{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
-@media (max-width:760px){.nut{grid-template-columns:1fr 1fr}.nut > :last-child{display:none}}
-.pg{all:unset;cursor:zoom-in;display:block;border-radius:10px;overflow:hidden;box-shadow:0 26px 50px -24px rgba(0,0,0,.95),0 0 0 1px rgba(245,243,238,.08);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.pg:hover{transform:translateY(-6px)}
-.pg img{width:100%}
-.pg--tall{aspect-ratio:760/1076}
-.pg--tall img{height:100%;object-fit:cover;object-position:top}
+/* change log inside blend card */
+.x-log{display:grid;gap:0}
+.x-log header{font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#ff9a52;padding-bottom:12px}
+.x-log .row{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:14px 0;border-top:1px solid rgba(245,243,238,.12);font-size:15px;line-height:1.5;color:var(--bone-2)}
+.x-log em{font-style:normal;font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:5px 8px;border-radius:4px;align-self:start;text-align:center}
+.x-log .up{background:linear-gradient(90deg,#c8281c,#ff6b1a);color:#fff}
+.x-log .chg{background:rgba(245,243,238,.12);color:var(--bone)}
+.x-log .add{border:1px solid #ff6b1a;color:#ff9a52}
+.x-log .x-cap{margin-top:12px}
 
-/* chat */
-.chat{border-radius:22px;background:#0d0c0a;border:1px solid var(--line);overflow:hidden;max-width:460px}
-.chat__top{display:flex;align-items:center;gap:12px;padding:14px 16px;background:rgba(245,243,238,.04);border-bottom:1px solid var(--line)}
-.chat__top img{width:38px;height:38px;border-radius:50%;object-fit:cover}
-.chat__top strong{display:block;font-size:15px;line-height:1.2}
-.chat__top span{font-size:12px;color:var(--bone-3)}
-.chat__b{padding:18px 14px 22px;display:grid;gap:10px;background:radial-gradient(80% 60% at 80% 0%,rgba(200,40,28,.08),transparent 70%)}
-.msg{max-width:82%;padding:10px 13px 8px;border-radius:14px;font-size:14px;line-height:1.5}
-.msg small{display:block;text-align:right;font-family:var(--f-mono);font-size:9px;color:var(--bone-3);margin-top:4px;letter-spacing:.08em}
-.msg--you{justify-self:end;background:#262320;border-bottom-right-radius:4px}
-.msg--me{justify-self:start;background:linear-gradient(180deg,#3a170d,#2a110a);border-bottom-left-radius:4px;border:1px solid rgba(255,107,26,.18)}
-.voice{display:flex;align-items:center;gap:10px}
-.voice i{width:26px;height:26px;border-radius:50%;background:var(--orange);display:inline-block;flex:none;position:relative}
-.voice i::after{content:"";position:absolute;left:10px;top:8px;border-left:8px solid #1a0a04;border-top:5px solid transparent;border-bottom:5px solid transparent}
-.voice svg{width:140px;height:22px}
-.sup{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
-@media (max-width:560px){.sup{grid-template-columns:1fr}}
-.sup .card{padding:20px}
-.sup strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:18px;letter-spacing:.02em;margin-bottom:6px}
-.sup p{color:var(--bone-3);font-size:14px}
+/* phone with the weekly report */
+.x-phone{width:min(330px,100%);margin:0 auto;border-radius:44px;padding:12px;background:linear-gradient(160deg,#2a2420,#0c0a09);box-shadow:0 0 0 1px rgba(245,243,238,.1),0 50px 90px -30px rgba(0,0,0,.8),0 0 120px -20px rgba(200,40,28,.35)}
+.x-phone__in{border-radius:34px;background:#0b0908;padding:30px 22px 22px;color:var(--bone)}
+.x-phone .m{font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#ff9a52}
+.x-phone h4{font-family:var(--f-display);text-transform:uppercase;font-size:26px;line-height:1.1;margin:8px 0 18px}
+.x-phone .fld{padding:11px 0;border-top:1px solid rgba(245,243,238,.09)}
+.x-phone .top{display:flex;justify-content:space-between;font-size:13px;color:var(--bone-2);margin-bottom:8px}
+.x-phone .top b{color:var(--bone);font-weight:700}
+.x-phone .bar{height:6px;border-radius:3px;background:rgba(245,243,238,.1);overflow:hidden}
+.x-phone .bar i{display:block;height:100%;background:linear-gradient(90deg,#c8281c,#ff6b1a,#f6ceb4)}
+.x-phone .dots{display:flex;gap:6px}
+.x-phone .dots i{flex:1;height:24px;border-radius:5px;background:rgba(245,243,238,.08);font-style:normal;font-size:11px;font-weight:700;display:grid;place-items:center;color:rgba(245,243,238,.5)}
+.x-phone .dots i.on{background:linear-gradient(180deg,#ff6b1a,#c8281c);color:#fff}
+.x-phone .note{margin-top:12px;padding:12px;border-radius:10px;background:rgba(245,243,238,.05);font-size:13px;line-height:1.45;color:var(--bone-2)}
+.x-phone .send{margin-top:16px;text-align:center;padding:13px;border-radius:10px;background:#030303;box-shadow:inset 0 0 0 1.5px #ff6b1a;font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
 
-/* tests */
-.tests{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);align-items:start}
-@media (max-width:900px){.tests{grid-template-columns:1fr}}
-.tlist{list-style:none;counter-reset:t}
-.tlist li{counter-increment:t;display:grid;grid-template-columns:42px 1fr;gap:12px;padding:15px 0;border-top:1px solid var(--line)}
-.tlist li::before{content:counter(t,decimal-leading-zero);font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--orange);padding-top:3px}
-.tlist strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:19px;letter-spacing:.02em;line-height:1.2}
-.tlist p{color:var(--bone-3);font-size:14px;margin-top:3px}
-.chart .card{padding:22px 20px 18px}
-.chart header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
-.chart header strong{font-family:var(--f-display);text-transform:uppercase;font-size:19px;letter-spacing:.02em}
-.chart header span{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.16em;color:var(--bone-3);text-transform:uppercase;white-space:nowrap}
-.chart svg{width:100%;height:auto;display:block}
-.chart .big{display:flex;gap:24px;margin:8px 0 6px}
-.chart .big div b{font-family:var(--f-display);font-size:34px;line-height:1;color:var(--orange)}
-.chart .big div span{display:block;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.16em;color:var(--bone-3);text-transform:uppercase;margin-top:6px}
-.chart .ph{aspect-ratio:16/11;margin-top:16px}
+/* Kristers's reply */
+.x-reply{margin:26px 0;padding:22px 24px;border-radius:14px;background:rgba(3,3,3,.72);border:1px solid rgba(245,243,238,.12);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);max-width:560px}
+.x-reply__head{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.x-reply__head img{width:44px;height:44px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #ff6b1a}
+.x-reply__head strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:17px;color:var(--bone)}
+.x-reply__head span{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#ff9a52}
+.x-reply p{font-size:15px;line-height:1.6;color:var(--bone-2);margin-top:8px}
 
-/* library */
-.lib{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media (max-width:1000px){.lib{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){.lib{grid-template-columns:1fr}}
-.tile{position:relative;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#16130f,#090807);border:1px solid var(--line);display:flex;flex-direction:column;min-height:300px}
-.tile__img{height:190px;overflow:hidden;position:relative;background:#e9e3da}
-.tile__img img{width:100%;height:100%;object-fit:cover;object-position:top;filter:saturate(.9)}
-.tile__img::after{content:"";position:absolute;inset:auto 0 0;height:50%;background:linear-gradient(0deg,#110f0d,transparent)}
-.tile__art{height:190px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(70% 80% at 50% 110%,rgba(255,107,26,.26),rgba(200,40,28,.1) 45%,transparent 75%)}
-.tile__art span{font-family:var(--f-display);font-weight:700;font-size:96px;line-height:1;color:transparent;-webkit-text-stroke:1.2px rgba(255,107,26,.6)}
-.tile__art svg{width:84px;height:84px;fill:none;stroke:var(--orange);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-.tile__b{padding:18px 20px 22px}
-.tile__b .mono{color:var(--bone-3);font-size:9.5px}
-.tile__b strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:21px;letter-spacing:.02em;line-height:1.15;margin:8px 0 6px}
-.tile__b p{color:var(--bone-3);font-size:14px;line-height:1.55}
+.x-pages .prog__f{cursor:zoom-in}
+.x-pages .prog__i img{object-fit:cover;object-position:50% 0}
 
-/* close */
-.close{text-align:center;padding:var(--space) 0 calc(var(--space)*.7);position:relative;overflow:hidden}
-.close::before{content:"";position:absolute;left:50%;top:40%;width:900px;height:600px;transform:translate(-50%,-50%);background:radial-gradient(50% 50% at 50% 50%,rgba(200,40,28,.2),rgba(90,18,12,.08) 50%,transparent 75%);z-index:-1}
-.lock{display:inline-flex;flex-direction:column;align-items:flex-start;--s:clamp(60px,9vw,110px)}
-.lock__first{font-family:var(--f-mono);font-weight:300;font-size:calc(var(--s)*.18);letter-spacing:.35em;text-transform:uppercase;line-height:.75;color:var(--bone-2);margin:0 0 calc(var(--s)*.22) 2px}
-.lock__name{font-family:var(--f-surname);font-size:var(--s);line-height:1;text-transform:uppercase;display:inline-block;transform:scaleX(1.17);transform-origin:left}
-.lock__line{display:block;height:2px;width:117%;margin-top:calc(var(--s)*.3);border-radius:2px;background:var(--signature)}
-.quote{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.4vw,32px);color:var(--bone-2);margin:48px auto 0;max-width:920px;line-height:1.35}
-.close .mono{color:var(--bone-3);margin-top:34px;display:block}
-.back{display:inline-flex;align-items:center;gap:12px;margin-top:30px;height:52px;padding:0 26px;border-radius:8px;font-family:var(--f-mono);font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;border:1.5px solid transparent;background:linear-gradient(var(--ink),var(--ink)) padding-box,var(--signature) border-box}
+/* WhatsApp-like chat */
+.x-chat{width:min(400px,100%);margin:0 auto;border-radius:22px;overflow:hidden;background:#0b0908;border:1px solid rgba(245,243,238,.1);box-shadow:0 50px 90px -30px rgba(0,0,0,.8),0 0 120px -30px rgba(255,107,26,.3)}
+.x-chat__top{display:flex;gap:12px;align-items:center;padding:14px 18px;background:#14100e;border-bottom:1px solid rgba(245,243,238,.08)}
+.x-chat__top img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.x-chat__top strong{display:block;font-size:15px;color:var(--bone)}
+.x-chat__top span{font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#ff9a52}
+.x-chat__b{padding:18px;display:flex;flex-direction:column;gap:10px;background:var(--gf) 0 0/128px repeat,#090706}
+.x-chat .msg{max-width:84%;padding:10px 13px 6px;border-radius:14px;font-size:14px;line-height:1.45;color:var(--bone)}
+.x-chat .msg small{display:block;text-align:right;font-size:10px;color:rgba(245,243,238,.45);margin-top:4px}
+.x-chat .you{align-self:flex-start;background:#1e1916;border-bottom-left-radius:4px}
+.x-chat .me{align-self:flex-end;background:linear-gradient(135deg,#5a120c,#8d1f14);border-bottom-right-radius:4px}
+.x-chat .voice{display:flex;align-items:center;gap:10px}
+.x-chat .voice i{width:26px;height:26px;border-radius:50%;background:#ff6b1a;position:relative;flex:none}
+.x-chat .voice i::after{content:"";position:absolute;left:10px;top:8px;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.x-chat .voice svg{width:140px;height:22px}
+
+/* test chart */
+.x-chart header{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:16px}
+.x-chart header strong{font-family:var(--f-display);text-transform:uppercase;font-size:17px;line-height:1.2}
+.x-chart header span{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-3,#8a857e);white-space:nowrap}
+.x-big{display:flex;gap:34px;margin-bottom:12px}
+.x-big b{display:block;font-family:var(--f-surname);font-weight:400;font-size:clamp(40px,4.4vw,64px);line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.x-big b.w{background:none;color:var(--bone)}
+.x-big span{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-2)}
+.x-chart svg{width:100%;height:auto;display:block}
+.x-chart{align-self:center}
+
+/* tests list on bone */
+.lite .x-cred li{border-top-color:rgba(3,3,3,.13)}
+.lite .x-cred b{color:var(--ink)}
+.lite .x-cred span:not(.cred__k){color:var(--text-on-bone)}
+
+/* library tiles */
+.x-lib{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.6vw,22px);margin-top:clamp(30px,4vw,56px)}
+.x-tile{border-radius:16px;overflow:hidden;background:linear-gradient(170deg,#15110f,#0a0807);border:1px solid rgba(245,243,238,.09);display:flex;flex-direction:column}
+.x-tile__img,.x-tile__art{height:200px;position:relative;overflow:hidden}
+.x-tile__img img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.x-tile__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#0f0c0b)}
+.x-tile__art{display:grid;place-items:center;background:radial-gradient(120% 90% at 30% 20%,rgba(255,107,26,.35),transparent 60%),radial-gradient(90% 80% at 90% 100%,rgba(200,40,28,.35),transparent 60%),#0d0a09}
+.x-tile__art::before{content:"";position:absolute;inset:0;background:var(--gf) 0 0/128px repeat;opacity:.7;mix-blend-mode:screen}
+.x-tile__art span{position:relative;font-family:var(--f-surname);font-size:76px;line-height:1;color:var(--bone)}
+.x-tile__art svg{position:relative;width:70px;height:70px;fill:none;stroke:var(--bone);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.x-tile__b{padding:20px 22px 24px}
+.x-tile__b p{font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#ff9a52}
+.x-tile__b strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:20px;line-height:1.15;color:var(--bone);margin:8px 0}
+.x-tile__b span{font-size:14px;line-height:1.55;color:var(--bone-2)}
 
 /* lightbox */
-dialog{border:0;padding:0;background:transparent;max-width:min(92vw,820px);max-height:92vh;margin:auto}
-dialog::backdrop{background:rgba(3,3,3,.86)}
-dialog img{max-height:88vh;width:auto;max-width:100%;border-radius:8px}
-dialog form{position:absolute;top:8px;right:8px}
-dialog button{all:unset;cursor:pointer;width:40px;height:40px;border-radius:50%;background:rgba(3,3,3,.7);display:grid;place-items:center;color:var(--bone);font-size:22px;line-height:1}
+#lb{border:0;padding:0;background:transparent;max-width:min(92vw,820px);max-height:92vh;overflow:visible}
+#lb::backdrop{background:rgba(3,3,3,.86)}
+#lb img{display:block;max-width:100%;max-height:92vh;width:auto;border-radius:10px}
+#lb form{position:absolute;top:-16px;right:-16px}
+#lb button{width:40px;height:40px;border-radius:50%;border:0;background:var(--bone);color:var(--ink);font-size:22px;cursor:pointer}
 
-@media (max-width:900px){
-  .hero{min-height:auto;padding-top:96px;align-items:start}
-  .hero__fig{position:relative;width:100%;height:min(108vw,560px);margin:-10px 0 -60px}
-  .hero__fig img{right:50%;transform:translateX(50%);height:100%}
-  .hero__fig .vword{right:-2%}
-  .hero{display:block}
-  .facts{grid-template-columns:1fr 1fr;gap:22px 20px}
+@media (max-width:999px){
+  .x-lib{grid-template-columns:repeat(2,1fr)}
+  .x-fan{min-height:clamp(320px,90vw,460px)}
+  .x-fan button{width:clamp(130px,36vw,210px)}
 }
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.sig{transform:none!important;transition:none}.cut::after{transform:translate(-50%,-50%)!important;transition:none}.fan button{transition:none}}
-</style>
-</head>
-<body>
+@media (max-width:640px){
+  .x-lib{grid-template-columns:1fr}
+  .x-cal{gap:3px}
+  .x-cal .d{min-height:52px;padding:3px;gap:3px}
+  .x-cal i{font-size:0;padding:0;height:7px;border-radius:2px}
+  .x-cal .wk{font-size:8px}
+  .x-log .row{grid-template-columns:1fr;gap:8px}
+  .x-log em{justify-self:start}
+  .x-big{gap:22px}
+  .x-me{font-size:10px;letter-spacing:.12em}
+}
 
-<header class="top">
-  <a class="top__brand" href="../">ANSONS<span class="sq"></span></a>
-  <span class="mono">Produkta priekšskats</span>
+/* readable body text on the bone chapters */
+.lite .steps p,.lite .ticks li,.lite .prog__f figcaption span,.lite .x-cred div span{color:var(--text-on-bone)!important}
+.lite .steps b{color:var(--ink)}
+.x-pages figcaption b{font-size:clamp(20px,2.4vw,34px)!important;line-height:1.1}
+@media (max-width:640px){
+  .x-pages figcaption b{font-size:16px!important}
+  .x-pages figcaption span{font-size:12px}
+  .x-tile{flex-direction:row}
+  .x-tile__img,.x-tile__art{height:auto;width:34%;flex:none;min-height:150px}
+  .x-tile__art span{font-size:44px}
+  .x-tile__art svg{width:44px;height:44px}
+  .x-tile__img::after{background:linear-gradient(90deg,transparent 55%,#0f0c0b)}
+  .x-tile__b{padding:16px 16px 18px}
+  .x-tile__b strong{font-size:17px}
+}
+/* hide the 1px bone gap that sub-pixel section edges leave above dark chapters */
+.ch.dark{box-shadow:0 -2px 0 0 var(--seam)}
+
+</style>
+</head><body>
+<header class="hero5 hero9 hero12 x-hero" id="hero" data-v="v" data-c="a">
+  <div class="h9__stage hv" aria-hidden="true">
+    <div class="hv__frame"><img src="../assets/elite/portrets.webp" alt=""></div>
+    <div class="h9__grain"></div>
+  </div>
+  <a class="pm-home" href="../index.html" aria-label="Uz sākumlapu"><b>Ansons<i></i></b>Sākumlapa</a>
+  <div class="hero5__in">
+    <span class="kl hero6__lock"><span class="kl__first">Ansoneri</span><span class="kl__last">Elite<span class="kl__sq"></span></span></span><span class="hero8__line"></span>
+    <p class="lead">Personalizēts koučings pēc manas metodes: <span class="hl">četras konsultācijas</span> mēnesī, <span class="hl">iknedēļas atskaite,</span> plāns, kas mainās līdz ar tevi, un <span class="hl">atbalsts starp sarunām.</span></p>
+    <p class="lead">Paskaties produktu no iekšpuses - ko tu saņem pirmajā mēnesī un kuros brīžos es esmu klāt <span class="hl">personīgi.</span></p>
+    <a class="hero8__more" href="#menesis">Skaties, kas ir iekšā<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15.5M6 13.5l6 6 6-6"/></svg></a>
+  </div>
 </header>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero__fig" aria-hidden="true">
-    <span class="stripes"></span>
-    <span class="vword">ELITE</span>
-    <img src="../assets/elite/portrets.webp" alt="">
-  </div>
-  <div class="wrap">
-    <div class="hero__txt">
-      <p class="mono hero__eyebrow"><i></i>Personalizēts koučings pēc manas metodes</p>
-      <h1><span class="o">Ansoneri</span><span class="f">Elite<span class="sq"></span></span></h1>
-      <div class="sig in"></div>
-      <p class="lead">Šeit redzams, kas notiek iekšā. Ko tu saņem pirmajā mēnesī, kā izskatās tava nedēļa un kuros brīžos es esmu klāt <b class="hl">personīgi</b>.</p>
-      <div class="facts">
-        <div><b>4</b><span>konsultācijas mēnesī</span></div>
-        <div><b>1</b><span>atskaite katru svētdienu</span></div>
-        <div><b>24 h</b><span>atbilde darba dienās</span></div>
-        <div><b>1</b><span>plāns, kas mainās līdz ar tevi</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+<nav class="tnav" id="tnav"><div class="tnav__in"><a href="#menesis" data-k="menesis"><span>01</span><b>Mēnesis</b><i>Ritms</i></a><a href="#konsultacijas" data-k="konsultacijas"><span>02</span><b>Konsultācijas</b><i>4 mēnesī</i></a><a href="#plans" data-k="plans"><span>03</span><b>Plāns</b><i>Tev</i></a><a href="#atskaite" data-k="atskaite"><span>04</span><b>Atskaite</b><i>Svētdienās</i></a><a href="#uzturs" data-k="uzturs"><span>05</span><b>Uzturs</b><i>Vadlīnijas</i></a><a href="#atbalsts" data-k="atbalsts"><span>06</span><b>Atbalsts</b><i>24 h</i></a><a href="#progress" data-k="progress"><span>07</span><b>Progress</b><i>Testi</i></a><a href="#materiali" data-k="materiali"><span>08</span><b>Materiāli</b><i>Paliek tev</i></a><em class="tnav__bar"></em></div></nav>
+<main>
 
-<!-- MONTH -->
-<section class="sec wrap" id="menesis">
-  <header class="sh rv">
-    <p class="mono num">Tavs mēnesis</p>
-    <h2>Viss vienā skatā</h2>
-    <div class="sig"></div>
-    <p class="lead">Ritms ir vienkāršs. Tu trenējies pēc plāna, svētdien atsūti atskaiti, pirmdien plāns jau ir pielāgots. Reizi nedēļā mēs sēžamies kopā.</p>
-  </header>
-  <div class="month">
-    <div class="rv">
-      <div class="cal" role="img" aria-label="Mēneša kalendārs: konsultācija katru nedēļu, treniņi 3 reizes nedēļā, atskaite svētdienās, plāna korekcija pirmdienās, testi pirmajā un ceturtajā nedēļā">
-        <span></span><span class="dh">P</span><span class="dh">O</span><span class="dh">T</span><span class="dh">C</span><span class="dh">PK</span><span class="dh">S</span><span class="dh">SV</span>
-        <span class="wk">1. ned.</span>
-        <div class="d"><i class="t-k">Sākuma saruna</i><i class="t-x">Testi</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-a">Atskaite</i></div>
-        <span class="wk">2. ned.</span>
-        <div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-k">Treniņš kopā</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-a">Atskaite</i></div>
-        <span class="wk">3. ned.</span>
-        <div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i><i class="t-k">Galva un ieradumi</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-a">Atskaite</i></div>
-        <span class="wk">4. ned.</span>
-        <div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-k">Pārskats</i><i class="t-x">Testi</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-a">Atskaite</i></div>
-      </div>
-      <div class="legend">
-        <span><i class="t-k"></i>Konsultācija ar mani</span>
-        <span><i class="t-t"></i>Treniņš pēc plāna</span>
-        <span><i class="t-a"></i>Svētdienas atskaite</span>
-        <span><i class="t-p"></i>Plāna korekcija</span>
-        <span><i class="t-x"></i>Testēšana</span>
-      </div>
-    </div>
-    <ul class="week rv">
-      <li><b>Svētdiena</b><div><strong>Atskaite, 2 minūtes</strong><p>Enerģija, miegs, treniņi, uzturs un viens teikums par nedēļu.</p></div></li>
-      <li><b>Pirmdiena</b><div><strong>Plāns pielāgots</strong><p>Izlasu tavu atskaiti un nosūtu, kas šonedēļ mainās un kāpēc.</p></div></li>
-      <li><b>Nedēļā</b><div><strong>Treniņi un konsultācija</strong><p>Tu izpildi plānu. Reizi nedēļā satiekamies klātienē Rīgā vai tiešsaistē.</p></div></li>
-      <li><b>Jebkad</b><div><strong>Jautājumi WhatsApp</strong><p>Ja kaut kas nesanāk vai mainās, raksti. Pielāgojam uzreiz.</p></div></li>
-    </ul>
-  </div>
-</section>
+<section class="ch lite" id="menesis"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">01</span><div class="chh__txt"><h2 class="disp"><span class="grad-dark">Tavs mēnesis</span><br>vienā skatā</h2></div></header>
+<div class="beat beat--fit x-month"><div class="beat__t"><h3 class="h3 rv">Vienkāršs <span class="hl">ritms</span></h3>
+<p class="lead rv">Tu trenējies pēc plāna, svētdien atsūti atskaiti, pirmdien plāns jau ir pielāgots. Reizi nedēļā mēs sēžamies kopā.</p>
+<p class="lead rv">Viss ir sakārtots tā, lai tev <b class="hl">nav jādomā, ko darīt tālāk.</b> Tu dari, es pieskatu.</p></div>
+<div class="beat__m"><div class="x-card rv"><div class="x-cal" role="img" aria-label="Mēneša kalendārs: konsultācija katru nedēļu, treniņi 3 reizes nedēļā, atskaite svētdienās, plāna korekcija pirmdienās, testi pirmajā un ceturtajā nedēļā"><span></span><span class="dh">P</span><span class="dh">O</span><span class="dh">T</span><span class="dh">C</span><span class="dh">PK</span><span class="dh">S</span><span class="dh">SV</span><span class="wk">1. ned.</span><div class="d"><i class="t-k">Sākuma saruna</i><i class="t-x">Testi</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-a">Atskaite</i></div><span class="wk">2. ned.</span><div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-k">Treniņš kopā</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-a">Atskaite</i></div><span class="wk">3. ned.</span><div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i><i class="t-k">Galva un ieradumi</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-a">Atskaite</i></div><span class="wk">4. ned.</span><div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-k">Pārskats</i><i class="t-x">Testi</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-a">Atskaite</i></div></div><div class="x-legend"><span><i class="t-k"></i>Konsultācija ar mani</span><span><i class="t-t"></i>Treniņš pēc plāna</span><span><i class="t-a"></i>Svētdienas atskaite</span><span><i class="t-p"></i>Plāna korekcija</span><span><i class="t-x"></i>Testēšana</span></div></div></div></div>
+<ol class="steps steps--row"><li class="rv"><span class="steps__n">01</span><b>Svētdiena · atskaite</b><p>Divas minūtes: enerģija, miegs, treniņi, uzturs un viens teikums par nedēļu.</p></li><li class="rv"><span class="steps__n">02</span><b>Pirmdiena · korekcija</b><p>Izlasu tavu atskaiti un nosūtu, kas šonedēļ mainās un kāpēc.</p></li><li class="rv"><span class="steps__n">03</span><b>Nedēļā · treniņi</b><p>Tu izpildi plānu. Reizi nedēļā satiekamies klātienē Rīgā vai tiešsaistē.</p></li><li class="rv"><span class="steps__n">04</span><b>Jebkad · jautājumi</b><p>Ja kaut kas nesanāk vai mainās, raksti WhatsApp. Pielāgojam uzreiz.</p></li></ol>
+</div></section>
 
-<div class="cut" aria-hidden="true"></div>
+<section class="ch dark" id="konsultacijas"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">02</span><div class="chh__txt"><h2 class="disp">Četras konsultācijas<br><span class="gk">katru mēnesi</span></h2></div></header>
+<div class="beat beat--card beat--fill"><div class="beat__t"><h3 class="h3 rv">Satiekamies <span class="hl">katru nedēļu</span></h3>
+<p class="lead rv">Katrai sarunai ir savs uzdevums, lai mēnesis veido pilnu ciklu: <b class="hl">saprotam, mācāmies, noturam, izmērām.</b></p>
+<p class="lead rv">Tieši šajās sarunās plāns pārvēršas no lapas par tavu ikdienu. Tu jautā, es paskaidroju mehānismu, un kopā izlemjam nākamo soli.</p><span class="x-me rv"><img src="../assets/elite/avatar.webp" alt=""><span>Šeit esmu es personīgi</span></span></div>
+<div class="beat__m"><div class="beat__stick"><figure class="ph rv"><img src="../assets/par-mani/img/offer-mentor2.webp" alt="Kristers sarunā ar klientu" loading="lazy" style="object-position:55% 45%"></figure></div></div></div>
+<ol class="steps steps--row"><li class="rv"><span class="steps__n">01</span><b>Sākuma saruna</b><p>Mērķi, vēsture un ierobežojumi. Aizpildām tavu profilu un izdarām kustību pārbaudi, lai plāns sākas no tavas realitātes.</p></li><li class="rv"><span class="steps__n">02</span><b>Treniņš kopā</b><p>Tehnika galvenajos vingrinājumos un slodzes izjūta. Tu zini, kā izskatās labs atkārtojums un kad pievienot svaru.</p></li><li class="rv"><span class="steps__n">03</span><b>Galva un ieradumi</b><p>Motivācija, stress, miegs un tavs grafiks. Mentālās prasmes, kas notur ritmu brīžos, kad motivācija pazūd.</p></li><li class="rv"><span class="steps__n">04</span><b>Pārskats un testi</b><p>Izmērām progresu, salīdzinām ar sākumu un kopā izlemjam, kur nākamajā mēnesī liekam fokusu.</p></li></ol>
+<div class="cl-intro rv"><h3 class="h3">Klātienē Rīgā vai <span class="gk">tiešsaistē</span></h3><p class="lead">Treniņš kopā zālē, saruna kafejnīcā vai video zvans. <b class="hl">Formātu pielāgojam tavai nedēļai,</b> nevis otrādi.</p></div>
+<div class="clients"><figure class="ph cl rv"><img src="../assets/par-mani/img/client-1.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="../assets/par-mani/img/client-2.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="../assets/par-mani/img/client-3.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="../assets/par-mani/img/client-4.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="../assets/par-mani/img/client-5.webp" alt="Kristers ar klientu" loading="lazy"></figure><figure class="ph cl rv"><img src="../assets/par-mani/img/client-6.webp" alt="Kristers ar klientu" loading="lazy"></figure></div>
+</div></section>
 
-<!-- 01 CONSULTATIONS -->
-<section class="sec wrap" id="konsultacijas">
-  <div class="split">
-    <header class="sh rv" style="margin-bottom:0">
-      <p class="mono num">01 / 07</p>
-      <h2>Četras konsultācijas mēnesī</h2>
-      <div class="sig"></div>
-      <p class="lead">Katru nedēļu viena saruna. Katrai ir savs uzdevums, lai mēnesis veido pilnu ciklu: saprotam, mācāmies, noturam, izmērām.</p>
-      <span class="me"><img src="../assets/elite/avatar.webp" alt=""><span>Šeit esmu es personīgi</span></span>
-    </header>
-    <div class="photos2 rv">
-      <div><div class="ph"><img src="../assets/par-mani/img/offer-mentor2.webp" alt="Kristers sarunā ar klientu" loading="lazy" style="object-position:55% 45%"></div><p class="cap">Konsultācija ne vienmēr notiek kabinetā</p></div>
-      <div><div class="ph"><img src="../assets/par-mani/img/offer-consult.webp" alt="Konsultāciju telpa Rīgā" loading="lazy"></div><p class="cap">Mana konsultāciju telpa Rīgā</p></div>
-    </div>
-  </div>
-  <div class="k4">
-    <article class="card rv"><b>01</b><h3>Sākuma saruna</h3><p>Mērķi, vēsture un ierobežojumi. Aizpildām tavu profilu un izdarām kustību pārbaudi, lai plāns sākas no tavas realitātes, nevis no šablona.</p><span class="mono">1. nedēļa · 60-90 min</span></article>
-    <article class="card rv"><b>02</b><h3>Treniņš kopā</h3><p>Tehnika galvenajos vingrinājumos un slodzes izjūta. Tu zini, kā izskatās labs atkārtojums un kad pievienot svaru.</p><span class="mono">2. nedēļa · zālē</span></article>
-    <article class="card rv"><b>03</b><h3>Galva un ieradumi</h3><p>Motivācija, stress, miegs un tavs grafiks. Mentālās prasmes, kas notur ritmu brīžos, kad motivācija pazūd.</p><span class="mono">3. nedēļa · 45-60 min</span></article>
-    <article class="card rv"><b>04</b><h3>Pārskats un testi</h3><p>Izmērām progresu, salīdzinām ar sākumu un kopā izlemjam, kur nākamajā mēnesī liekam fokusu.</p><span class="mono">4. nedēļa · 60 min</span></article>
-  </div>
-</section>
+<section class="ch lite" id="plans"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">03</span><div class="chh__txt"><h2 class="disp"><span class="grad-dark">Treniņu plāns,</span><br>kas veidots tev</h2></div></header>
+<div class="beat beat--fit"><div class="beat__t"><h3 class="h3 rv">Tavs grafiks, tavs <span class="hl">mērķis</span></h3>
+<p class="lead rv">Plāns ir vizuāls un skaidrs, un katru nedēļu es to pielāgoju pēc tavas atskaites. Tavs aprīkojums, tavs laiks, tavs līmenis.</p>
+<ul class="ticks rv"><li>Treniņi ar sērijām, atkārtojumiem, atpūtu un slodzes skalu.</li><li>Video katram vingrinājumam, treniņi arī lietotnē Hevy.</li><li>Spēks, kardio un funkcionālie treniņi vienā nedēļā.</li><li>12 nedēļu karte: kur esi tagad un kas sekos.</li></ul>
+<p class="x-cap rv">Plāna paraugs · uzspied uz lapas, lai to apskatītu tuvāk</p></div>
+<div class="beat__m"><div class="x-fan rv">
+<button type="button" data-full="../assets/elite/plan-05.webp" aria-label="Atvērt lapu: Nedēļa"><img src="../assets/elite/plan-05.webp" alt="Plāna lapa: nedēļas sadalījums un 12 nedēļu karte" loading="lazy"></button>
+<button type="button" data-full="../assets/elite/plan-01.webp" aria-label="Atvērt lapu: Vāks"><img src="../assets/elite/plan-01.webp" alt="Plāna vāks: individuālā programma" loading="lazy"></button>
+<button type="button" data-full="../assets/elite/plan-06.webp" aria-label="Atvērt lapu: Gym A"><img src="../assets/elite/plan-06.webp" alt="Plāna lapa: treniņš Gym A ar vingrinājumiem" loading="lazy"></button>
+</div></div></div>
+<div class="blend rv"><img src="../assets/par-mani/img/desk-pdf.webp" alt="Kristers pie datora veido treniņu plānu" loading="lazy"><div class="blend__card"><h3 class="blend__h">Katrs plāns<br><span class="gk">iet caur manām</span><br>rokām</h3>
+<div class="x-log"><header><span>Šīs nedēļas izmaiņas · 6. nedēļa</span></header>
+<div class="row"><em class="up">Slodze</em><span>Pietupiens 3×8 → 4×6, jo pēdējās divas nedēļas RPE bija 6-7.</span></div>
+<div class="row"><em class="chg">Laiks</em><span>Treniņš C saīsināts līdz 40 minūtēm. Šonedēļ tev ir garas darba dienas.</span></div>
+<div class="row"><em class="add">Ieradums</em><span>10 minūšu pastaiga pēc vakariņām. Miegs atskaitē krities otro nedēļu.</span></div>
+<div class="row"><em class="up">Tehnika</em><span>Rumānijas vilkme: jauns video ar trim norādēm no mūsu treniņa.</span></div>
+<p class="x-cap">Parauga dati</p></div></div></div>
+</div></section>
 
-<div class="cut" aria-hidden="true"></div>
+<section class="ch dark" id="atskaite"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">04</span><div class="chh__txt"><h2 class="disp">Iknedēļas<br><span class="gk">atskaite</span></h2></div></header>
+<div class="beat beat--fit"><div class="beat__t"><h3 class="h3 rv">Svētdien, <span class="hl">divas minūtes</span></h3>
+<p class="lead rv">Tu atzīmē, kā gāja, es izlasu un pirmdienas rītā atsūtu korekciju. Tā es <b class="hl">laicīgi pamanu, kad tev nesanāk,</b> nevis uzzinu to pēc mēneša.</p>
+<div class="stats stats--duo"><div class="rv"><b>2 min</b><span>tavs laiks svētdienā</span></div><div class="rv"><b>52</b><span>atskaites gadā, katru lasu pats</span></div></div></div>
+<div class="beat__m"><div class="x-phone rv" aria-label="Atskaites forma telefonā"><div class="x-phone__in">
+<p class="m">Svētdiena · 6. nedēļa</p><h4>Kā gāja šonedēļ?</h4>
+<div class="fld"><div class="top"><span>Enerģija</span><b>7 / 10</b></div><div class="bar"><i style="width:70%"></i></div></div>
+<div class="fld"><div class="top"><span>Miegs vidēji</span><b>6,4 h</b></div><div class="bar"><i style="width:52%"></i></div></div>
+<div class="fld"><div class="top"><span>Stress</span><b>6 / 10</b></div><div class="bar"><i style="width:60%"></i></div></div>
+<div class="fld"><div class="top"><span>Treniņi</span><b>3 / 3</b></div><div class="dots"><i class="on">A</i><i class="on">B</i><i class="on">C</i></div></div>
+<div class="fld"><div class="top"><span>Uzturs pēc plāna</span><b>5 / 7 dienas</b></div><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
+<div class="note">Darbā traka nedēļa. Treniņi notika, bet vakaros ēdu vēlu un aizmiegu pēc pusnakts.</div>
+<div class="send">Nosūtīt Kristeram</div></div></div></div></div>
+<div class="cblend rv"><img src="../assets/par-mani/img/desk-curved.webp" alt="Kristers pie monitora pārskata klienta atskaiti" loading="lazy"><div class="cblend__t">
+<h3 class="h3 rv">Pirmdienas <span class="hl">rīts</span></h3>
+<div class="x-reply rv"><div class="x-reply__head"><img src="../assets/elite/avatar.webp" alt="Kristers Ansons"><div><strong>Kristers</strong><span>Korekcija · 6. nedēļa</span></div></div>
+<p>Treniņi visi trīs, pat šādā nedēļā. Tas ir galvenais, un tas ir tavs nopelns.</p>
+<p>Miegs ir tas, kas tagad bremzē atjaunošanos, tāpēc treniņš C šonedēļ ir īsāks un vakarā pievienojam vienu ieradumu: pēdējā ēdienreize līdz 20:00. Uzraksti trešdien, kā sanāk.</p></div>
+<p class="lead rv">Atskaite ir <b class="hl">saruna, kas notiek katru nedēļu,</b> arī tajās nedēļās, kad mēs netiekamies.</p></div></div>
+</div></section>
 
-<!-- 02 PLAN -->
-<section class="sec wrap" id="plans">
-  <div class="split split--rev">
-    <div class="fan rv" id="fan">
-      <button type="button" data-full="../assets/elite/plan-05.webp" aria-label="Atvērt lapu: Nedēļa"><img src="../assets/elite/plan-05.webp" alt="Plāna lapa: nedēļas sadalījums un 12 nedēļu karte" loading="lazy"></button>
-      <button type="button" data-full="../assets/elite/plan-01.webp" aria-label="Atvērt lapu: Vāks"><img src="../assets/elite/plan-01.webp" alt="Plāna vāks: individuālā programma" loading="lazy"></button>
-      <button type="button" data-full="../assets/elite/plan-06.webp" aria-label="Atvērt lapu: Gym A"><img src="../assets/elite/plan-06.webp" alt="Plāna lapa: treniņš Gym A ar vingrinājumiem" loading="lazy"></button>
-    </div>
-    <header class="sh rv" style="margin-bottom:0">
-      <p class="mono num">02 / 07</p>
-      <h2>Treniņu plāns, kas veidots tev</h2>
-      <div class="sig"></div>
-      <p class="lead">Tavs grafiks, tavs aprīkojums, tavs mērķis. Plāns ir vizuāls un skaidrs, un katru nedēļu es to pielāgoju pēc tavas atskaites.</p>
-      <ul class="ticks">
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Treniņi ar sērijām, atkārtojumiem, atpūtu un slodzes skalu</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Video katram vingrinājumam, treniņi arī lietotnē Hevy</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Spēks, kardio un funkcionālie treniņi vienā nedēļā</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>12 nedēļu karte: kur esi tagad un kas sekos</li>
-      </ul>
-      <p class="cap">Plāna paraugs · uzspied uz lapas, lai to apskatītu tuvāk</p>
-    </header>
-  </div>
-  <div class="planrow">
-    <div class="rv"><div class="ph"><img src="../assets/par-mani/img/desk-pdf.webp" alt="Kristers pie datora veido treniņu plānu" loading="lazy" style="object-position:50% 40%"></div><p class="cap">Katrs plāns iet caur manām rokām</p></div>
-    <div class="card log rv">
-      <header><strong>Šīs nedēļas izmaiņas</strong><span>6. nedēļa · v3</span></header>
-      <div class="row"><em class="up">Slodze</em><span>Pietupiens 3×8 → 4×6, jo pēdējās divas nedēļas RPE bija 6-7.</span></div>
-      <div class="row"><em class="chg">Laiks</em><span>Treniņš C saīsināts līdz 40 minūtēm. Šonedēļ tev ir garas darba dienas.</span></div>
-      <div class="row"><em class="add">Ieradums</em><span>10 minūšu pastaiga pēc vakariņām. Miegs atskaitē krities otro nedēļu.</span></div>
-      <div class="row"><em class="up">Tehnika</em><span>Rumānijas vilkme: jauns video ar trim norādēm no mūsu treniņa.</span></div>
-      <p class="cap" style="margin-top:14px">Parauga dati</p>
-    </div>
-  </div>
-</section>
+<section class="ch lite" id="uzturs"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">05</span><div class="chh__txt"><h2 class="disp"><span class="grad-dark">Uztura</span><br>vadlīnijas</h2></div></header>
+<div class="beat beat--flip beat--fit"><div class="beat__t"><h3 class="h3 rv">Bez diētas, kas beidzas <span class="hl">pēc trim nedēļām</span></h3>
+<p class="lead rv">Tavi pieci skaitļi, šķīvja modelis, parauga diena un ēdienreizes no parasta Latvijas veikala.</p>
+<ul class="ticks rv"><li>Kalorijas un olbaltumvielas, aprēķinātas tieši tev.</li><li>Treniņa dienas ēšanas ritms.</li><li>Receptes ar gramiem un makroelementiem.</li><li>Kā ēst ārpus mājām un neizjaukt nedēļu.</li></ul></div>
+<div class="beat__m"><div class="beat__stick"><figure class="ph rv"><img src="../assets/par-mani/img/food.webp" alt="Kristers virtuvē gatavo ēdienu" loading="lazy" style="object-position:50% 35%"><figcaption>Receptes, ko gatavoju pats</figcaption></figure></div></div></div>
+<div class="prog rv"><h3 class="h3">Lapas no <span class="hl">plāna</span></h3><div class="prog__row x-pages">
+<figure class="prog__f rv" data-full="../assets/elite/plan-10.webp"><div class="ph prog__i"><img src="../assets/elite/plan-10.webp" alt="Plāna lapa: uzturs, pieci skaitļi" loading="lazy"></div><figcaption><b>Pieci skaitļi</b><span>Kalorijas, olbaltumvielas, ogļhidrāti, tauki un ūdens tavam mērķim.</span></figcaption></figure>
+<figure class="prog__f rv" data-full="../assets/elite/plan-11.webp"><div class="ph prog__i"><img src="../assets/elite/plan-11.webp" alt="Plāna lapa: parauga diena" loading="lazy"></div><figcaption><b>Parauga diena</b><span>No brokastīm līdz vakariņām, ar gramiem un laikiem.</span></figcaption></figure>
+<figure class="prog__f rv" data-full="../assets/elite/uzturs-edienreizes.webp"><div class="ph prog__i"><img src="../assets/elite/uzturs-edienreizes.webp" alt="Uztura gids: ēdienreizes un labākais no veikala" loading="lazy"></div><figcaption><b>Ēdienreizes</b><span>Vienkārši, garšīgi un no parasta veikala.</span></figcaption></figure>
+</div></div>
+</div></section>
 
-<div class="cut" aria-hidden="true"></div>
+<section class="ch dark" id="atbalsts"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">06</span><div class="chh__txt"><h2 class="disp">Atbalsts<br><span class="gk">starp sarunām</span></h2></div></header>
+<div class="beat beat--fit"><div class="beat__t"><h3 class="h3 rv">Jautājums <span class="hl">nepaliek bez atbildes</span></h3>
+<p class="lead rv">Raksti vai iesūti balss ziņu, un darba dienās es atbildu <b class="hl">24 stundu laikā.</b> Aizņemts aprīkojums, komandējums vai smaga nedēļa - atrodam risinājumu tajā pašā dienā.</p>
+<div class="stats stats--duo"><div class="rv"><b>24 h</b><span>atbilde darba dienās</span></div><div class="rv"><b>1</b><span>čats ar mani, ne ar asistentu</span></div></div></div>
+<div class="beat__m"><div class="x-chat rv" aria-label="Sarakstes piemērs"><div class="x-chat__top"><img src="../assets/elite/avatar.webp" alt=""><div><strong>Kristers Ansons</strong><span>Ansoneri Elite</span></div></div><div class="x-chat__b">
+<div class="msg you">Zālē aizņemts pietupienu statīvs. Ko darīt?<small>18:42</small></div>
+<div class="msg me">Šodien bulgāru izklupieni, 3×10 katrai kājai, RPE 8. Stimuls tas pats. Video ir Hevy pie vingrinājuma.<small>18:49</small></div>
+<div class="msg you">Rīt lidoju uz Viļņu, zāles nebūs.<small>18:51</small></div>
+<div class="msg me"><div class="voice"><i></i><svg viewBox="0 0 140 22" aria-hidden="true"><rect x="0" y="8.0" width="3" height="6" rx="1.5" fill="#ff6b1a"/><rect x="6" y="5.0" width="3" height="12" rx="1.5" fill="#ff6b1a"/><rect x="12" y="2.0" width="3" height="18" rx="1.5" fill="#ff6b1a"/><rect x="18" y="6.0" width="3" height="10" rx="1.5" fill="#ff6b1a"/><rect x="24" y="3.0" width="3" height="16" rx="1.5" fill="#ff6b1a"/><rect x="30" y="7.0" width="3" height="8" rx="1.5" fill="#ff6b1a"/><rect x="36" y="4.0" width="3" height="14" rx="1.5" fill="#ff6b1a"/><rect x="42" y="1.0" width="3" height="20" rx="1.5" fill="#ff6b1a"/><rect x="48" y="6.0" width="3" height="10" rx="1.5" fill="#ff6b1a"/><rect x="54" y="8.0" width="3" height="6" rx="1.5" fill="#ff6b1a"/><rect x="60" y="4.0" width="3" height="14" rx="1.5" fill="#ff6b1a"/><rect x="66" y="2.0" width="3" height="18" rx="1.5" fill="#ff6b1a"/><rect x="72" y="7.0" width="3" height="8" rx="1.5" fill="#ff6b1a"/><rect x="78" y="5.0" width="3" height="12" rx="1.5" fill="#ff6b1a"/><rect x="84" y="8.0" width="3" height="6" rx="1.5" fill="#ff6b1a"/><rect x="90" y="4.0" width="3" height="14" rx="1.5" fill="rgba(245,243,238,.3)"/><rect x="96" y="7.0" width="3" height="8" rx="1.5" fill="rgba(245,243,238,.3)"/><rect x="102" y="3.0" width="3" height="16" rx="1.5" fill="rgba(245,243,238,.3)"/><rect x="108" y="8.0" width="3" height="6" rx="1.5" fill="rgba(245,243,238,.3)"/><rect x="114" y="5.0" width="3" height="12" rx="1.5" fill="rgba(245,243,238,.3)"/><rect x="120" y="8.0" width="3" height="6" rx="1.5" fill="rgba(245,243,238,.3)"/><rect x="126" y="6.0" width="3" height="10" rx="1.5" fill="rgba(245,243,238,.3)"/><rect x="132" y="8.0" width="3" height="6" rx="1.5" fill="rgba(245,243,238,.3)"/></svg></div><small>0:41 · 18:58</small></div>
+<div class="msg me">Ieliku Hevy 25 minūšu viesnīcas treniņu ar savu svaru. Svētdien atskaitē atzīmē, kā gāja.<small>18:59</small></div>
+<div class="msg you">Super, paldies<small>19:02</small></div></div></div></div></div>
+<div class="blend rv"><img src="../assets/par-mani/img/recovery-sauna.webp" alt="Kristers ar draugiem pēc pirts" loading="lazy" style="object-position:50% 40%"><div class="blend__card"><h3 class="blend__h">Atbalsts<br><span class="gk">ķermenim un galvai</span></h3>
+<div class="sci4"><div><span class="sci4__n">01</span><b>Fiziski</b><p>Aizvietojam vingrinājumu, pielāgojam slodzi sāpošam plecam vai saīsinām treniņu.</p></div><div><span class="sci4__n">02</span><b>Mentāli</b><p>Kad motivācija pazūd vai dzīvē ir smaga nedēļa, runājam par to, kas tiešām notiek.</p></div><div><span class="sci4__n">03</span><b>Kad dzīve mainās</b><p>Ceļojums, slimība vai jauns darbs. Plāns mainās tajā pašā nedēļā.</p></div><div><span class="sci4__n">04</span><b>Atjaunošanās</b><p>Miegs, pirts un vieglās nedēļas ir ieplānotas tāpat kā treniņi.</p></div></div></div></div>
+</div></section>
 
-<!-- 03 WEEKLY REPORT -->
-<section class="sec wrap" id="atskaite">
-  <header class="sh rv">
-    <p class="mono num">03 / 07</p>
-    <h2>Iknedēļas atskaite</h2>
-    <div class="sig"></div>
-    <p class="lead">Svētdien divas minūtes. Tu atzīmē, kā gāja, es izlasu un pirmdienas rītā atsūtu korekciju. Tā es <b class="hl">laicīgi pamanu, kad tev nesanāk</b>, nevis uzzinu to pēc mēneša.</p>
-  </header>
-  <div class="rep">
-    <div class="phone rv" aria-label="Atskaites forma telefonā">
-      <div class="phone__in">
-        <p class="mono">Svētdiena · 6. nedēļa</p>
-        <h4>Kā gāja šonedēļ?</h4>
-        <div class="fld"><div class="fld__top"><span>Enerģija</span><b>7 / 10</b></div><div class="bar"><i style="width:70%"></i></div></div>
-        <div class="fld"><div class="fld__top"><span>Miegs vidēji</span><b>6,4 h</b></div><div class="bar"><i style="width:52%"></i></div></div>
-        <div class="fld"><div class="fld__top"><span>Stress</span><b>6 / 10</b></div><div class="bar"><i style="width:60%"></i></div></div>
-        <div class="fld"><div class="fld__top"><span>Treniņi</span><b>3 / 3</b></div><div class="dots"><i class="on">A</i><i class="on">B</i><i class="on">C</i></div></div>
-        <div class="fld"><div class="fld__top"><span>Uzturs pēc plāna</span><b>5 / 7 dienas</b></div><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
-        <div class="note">Darbā traka nedēļa. Treniņi notika, bet vakaros ēdu vēlu un aizmiegu pēc pusnakts.</div>
-        <div class="send">Nosūtīt Kristeram</div>
-      </div>
-    </div>
-    <div class="reply rv">
-      <span class="me"><img src="../assets/elite/avatar.webp" alt=""><span>Pirmdienas rīts</span></span>
-      <div class="card">
-        <div class="reply__head"><img src="../assets/elite/avatar.webp" alt="Kristers Ansons"><div><strong>Kristers</strong><span>Korekcija · 6. nedēļa</span></div></div>
-        <p>Treniņi visi trīs, pat šādā nedēļā. Tas ir galvenais, un tas ir tavs nopelns.</p>
-        <p>Miegs ir tas, kas tagad bremzē atjaunošanos, tāpēc treniņš C šonedēļ ir īsāks un vakarā pievienojam vienu ieradumu: pēdējā ēdienreize līdz 20:00. Uzraksti trešdien, kā sanāk.</p>
-      </div>
-      <div class="ph"><img src="../assets/par-mani/img/desk-curved.webp" alt="Kristers pie monitora pārskata klientu atskaites" loading="lazy" style="object-position:50% 38%"></div>
-      <p class="cap">Atskaites lasu pats, katru nedēļu</p>
-    </div>
-  </div>
-</section>
+<section class="ch lite" id="progress"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">07</span><div class="chh__txt"><h2 class="disp"><span class="grad-dark">Testēšana</span><br>un progress</h2></div></header>
+<div class="beat beat--fit"><div class="beat__t"><h3 class="h3 rv">Ko mēra, to var <span class="hl">vadīt</span></h3>
+<p class="lead rv">Pirmajā nedēļā nosakām tavu sākumpunktu, un ik pēc četrām nedēļām salīdzinām. Tu redzi progresu skaitļos, ne tikai spogulī.</p>
+<ul class="cred x-cred"><li class="rv"><span class="cred__k">01</span><div><b>Kustību pārbaude</b><span>Mobilitāte, stabilitāte un asimetrijas.</span></div></li><li class="rv"><span class="cred__k">02</span><div><b>Spēka testi</b><span>Aprēķinātais maksimums galvenajos vingrinājumos.</span></div></li><li class="rv"><span class="cred__k">03</span><div><b>Kardio tests</b><span>Izturība un pulss: cik ātri tu atjaunojies.</span></div></li><li class="rv"><span class="cred__k">04</span><div><b>Mērījumi un foto</b><span>Apkārtmēri, svars un foto vienādā gaismā.</span></div></li><li class="rv"><span class="cred__k">05</span><div><b>Atskaišu tendences</b><span>Miegs, enerģija un stress nedēļu pa nedēļai.</span></div></li></ul></div>
+<div class="beat__m"><div class="beat__stick"><div class="x-card x-chart rv"><header><strong>Pietupiens, aprēķinātais maksimums</strong><span>Parauga dati</span></header>
+<div class="x-big"><div><b>+14 kg</b><span>12 nedēļās</span></div><div><b class="w">3</b><span>testu punkti</span></div></div>
+<svg viewBox="0 0 420 200" role="img" aria-label="Līnija aug no 70 kg 1. nedēļā līdz 84 kg 12. nedēļā"><defs><linearGradient id="la" x1="0" x2="1"><stop offset="0" stop-color="#c8281c"/><stop offset=".6" stop-color="#ff6b1a"/><stop offset="1" stop-color="#f6ceb4"/></linearGradient><linearGradient id="lf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff6b1a" stop-opacity=".22"/><stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/></linearGradient></defs>
+<g stroke="rgba(245,243,238,.08)"><line x1="30" y1="30" x2="410" y2="30"/><line x1="30" y1="80" x2="410" y2="80"/><line x1="30" y1="130" x2="410" y2="130"/><line x1="30" y1="170" x2="410" y2="170"/></g>
+<g font-family="IBM Plex Mono,monospace" font-size="10" fill="#8a857e"><text x="0" y="34">85</text><text x="0" y="84">80</text><text x="0" y="134">75</text><text x="0" y="174">71</text><text x="30" y="194">1.</text><text x="164" y="194">4.</text><text x="300" y="194">8.</text><text x="398" y="194">12.</text></g>
+<path d="M34 180 L68 172 L102 168 L136 158 L170 150 L204 141 L238 134 L272 124 L306 112 L340 100 L374 92 L406 82 L406 180 L34 180 Z" fill="url(#lf)"/><path d="M34 180 L68 172 L102 168 L136 158 L170 150 L204 141 L238 134 L272 124 L306 112 L340 100 L374 92 L406 82" fill="none" stroke="url(#la)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g fill="#030303" stroke="#ff6b1a" stroke-width="2.5"><circle cx="34" cy="180" r="5"/><circle cx="170" cy="150" r="5"/><circle cx="306" cy="112" r="5"/></g><circle cx="406" cy="82" r="6" fill="#f5f3ee"/></svg></div></div></div></div>
+<div class="prog rv"><h3 class="h3">Progress foto: <span class="hl">mans piemērs</span></h3><div class="prog__row">
+<figure class="prog__f rv"><div class="ph prog__i"><img src="../assets/par-mani/img/prog-1-youth.webp" alt="Kristers 2014. gadā" loading="lazy"></div><figcaption><b>2014</b><span>Muskuļi redzami galvenokārt zemā tauku procenta dēļ. Lielākais fokuss - izturība.</span></figcaption></figure>
+<figure class="prog__f rv"><div class="ph prog__i"><img src="../assets/par-mani/img/prog-2-after-cycling.webp" alt="Kristers 2024. gadā" loading="lazy"></div><figcaption><b>2024</b><span>Ļoti zems tauku procents no profesionālās riteņbraukšanas, bet bez muskuļu apjoma.</span></figcaption></figure>
+<figure class="prog__f rv"><div class="ph prog__i"><img src="../assets/par-mani/img/prog-3-now.webp" alt="Kristers 2026. gadā" loading="lazy" class="prog__zoom"></div><figcaption><b>2026</b><span>Vispusīga attīstība, īpaši ķermeņa augšdaļā. To pašu salīdzināšanu darām ar tavām bildēm.</span></figcaption></figure>
+</div></div>
+<div class="blend rv"><img src="../assets/par-mani/img/rsu-blazer.webp" alt="Kristers diskusijā RSU" loading="lazy"><div class="blend__card"><h3 class="blend__h">Zinātne<br><span class="gk">aiz katra testa</span></h3>
+<div class="sci4"><div><span class="sci4__n">01</span><b>Sporta zinātne</b><p>Periodizācija un progresīvā slodze. Forma aug posmos, nevis tiek iztērēta.</p></div><div><span class="sci4__n">02</span><b>Pētniecība</b><p>RSU jaunais pētnieks, ceļā uz doktorantūru. Testēšana ir mans ikdienas darbs.</p></div><div><span class="sci4__n">03</span><b>Psiholoģija</b><p>Ko tu jūti, ir tikpat svarīgi kā tas, ko rāda svari.</p></div><div><span class="sci4__n">04</span><b>Godīgi skaitļi</b><p>Vienādi apstākļi katru reizi, lai salīdzinājums kaut ko nozīmē.</p></div></div></div></div>
+</div></section>
 
-<div class="cut" aria-hidden="true"></div>
+<section class="ch dark" id="materiali"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">08</span><div class="chh__txt"><h2 class="disp">Materiāli,<br><span class="gk">kas paliek tev</span></h2></div></header>
+<div class="cl-intro rv"><h3 class="h3">Mērķis ir <span class="gk">neatkarība</span></h3><p class="lead">Viss, ko iemācies, paliek tev arī pēc sadarbības. <b class="hl">Ar laiku tu proti vadīt savu formu pats</b> - tā es mēru savu darbu.</p></div>
+<div class="x-lib"><article class="x-tile rv"><div class="x-tile__img"><img src="../assets/elite/uzturs-edienreizes.webp" alt="" loading="lazy"></div><div class="x-tile__b"><p>Uzturs</p><strong>Uztura gids un receptes</strong><span>Šķīvja modelis, pamatprodukti no veikala un ēdienreizes ar gramiem.</span></div></article><article class="x-tile rv"><div class="x-tile__img"><img src="../assets/elite/dienasgramata.webp" alt="" loading="lazy"></div><div class="x-tile__b"><p>Ieradumi</p><strong>Ieradumu dienasgrāmata</strong><span>8 nedēļas, trīs ieradumi dienā. Telefonā vai izdrukāta uz ledusskapja.</span></div></article><article class="x-tile rv"><div class="x-tile__art" aria-hidden="true"><span>1-10</span></div><div class="x-tile__b"><p>Ārpus mājām</p><strong>Tavu restorānu ceļvedis</strong><span>Tavas iecienītās vietas, katrs ēdiens novērtēts pēc tava mērķa.</span></div></article><article class="x-tile rv"><div class="x-tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div><div class="x-tile__b"><p>Tehnika</p><strong>Vingrinājumu video</strong><span>Katram vingrinājumam īss video un galvenās norādes, plus iesildīšanās un atsildīšanās.</span></div></article><article class="x-tile rv"><div class="x-tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div><div class="x-tile__b"><p>Atjaunošanās</p><strong>Miegs un atjaunošanās</strong><span>Vakara rutīna, pirts un aukstums, un kā plānot vieglas nedēļas.</span></div></article><article class="x-tile rv"><div class="x-tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></div><div class="x-tile__b"><p>Galva</p><strong>Mentālās prasmes</strong><span>Mērķu izvirzīšana, fokuss un ko darīt, kad motivācija pazūd.</span></div></article></div>
+</div></section>
 
-<!-- 04 NUTRITION -->
-<section class="sec wrap" id="uzturs">
-  <div class="split">
-    <header class="sh rv" style="margin-bottom:0">
-      <p class="mono num">04 / 07</p>
-      <h2>Uztura vadlīnijas</h2>
-      <div class="sig"></div>
-      <p class="lead">Bez diētas, kas beidzas pēc trim nedēļām. Tavi pieci skaitļi, šķīvja modelis, parauga diena un ēdienreizes no parasta Latvijas veikala.</p>
-      <ul class="ticks">
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kalorijas un olbaltumvielas, aprēķinātas tieši tev</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Treniņa dienas ēšanas ritms</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Receptes ar gramiem un makroelementiem</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kā ēst ārpus mājām un neizjaukt nedēļu</li>
-      </ul>
-    </header>
-    <div class="rv"><div class="ph" style="aspect-ratio:4/5"><img src="../assets/par-mani/img/food.webp" alt="Kristers virtuvē gatavo ēdienu" loading="lazy" style="object-position:50% 35%"></div><p class="cap">Gatavoju pats, tāpēc receptes ir reālas</p></div>
-  </div>
-  <div class="nut" style="margin-top:clamp(40px,6vh,64px)">
-    <button type="button" class="pg pg--tall rv" data-full="../assets/elite/plan-10.webp" aria-label="Atvērt lapu: Uzturs, pieci skaitļi"><img src="../assets/elite/plan-10.webp" alt="Plāna lapa: uzturs, pieci skaitļi" loading="lazy"></button>
-    <button type="button" class="pg pg--tall rv" data-full="../assets/elite/plan-11.webp" aria-label="Atvērt lapu: Parauga diena"><img src="../assets/elite/plan-11.webp" alt="Plāna lapa: parauga diena" loading="lazy"></button>
-    <button type="button" class="pg pg--tall rv" data-full="../assets/elite/uzturs-edienreizes.webp" aria-label="Atvērt lapu: Ēdienreizes"><img src="../assets/elite/uzturs-edienreizes.webp" alt="Uztura gids: ēdienreizes un labākais no veikala" loading="lazy"></button>
-  </div>
-</section>
-
-<div class="cut" aria-hidden="true"></div>
-
-<!-- 05 SUPPORT -->
-<section class="sec wrap" id="atbalsts">
-  <div class="split">
-    <header class="sh rv" style="margin-bottom:0">
-      <p class="mono num">05 / 07</p>
-      <h2>Atbalsts starp konsultācijām</h2>
-      <div class="sig"></div>
-      <p class="lead">Jautājums nepaliek bez atbildes līdz nākamajai sarunai. Raksti vai iesūti balss ziņu, un darba dienās es atbildu 24 stundu laikā.</p>
-      <div class="sup">
-        <div class="card"><strong>Fiziski</strong><p>Aizņemts aprīkojums, komandējums, sāpošs plecs. Atrodam aizstājēju tajā pašā dienā.</p></div>
-        <div class="card"><strong>Mentāli</strong><p>Kad motivācija pazūd vai dzīvē ir smaga nedēļa. Runājam par to, kas tiešām notiek.</p></div>
-      </div>
-    </header>
-    <div class="chat rv" aria-label="Sarakstes piemērs">
-      <div class="chat__top"><img src="../assets/elite/avatar.webp" alt=""><div><strong>Kristers Ansons</strong><span>Ansoneri Elite</span></div></div>
-      <div class="chat__b">
-        <div class="msg msg--you">Zālē aizņemts pietupienu statīvs. Ko darīt?<small>18:42</small></div>
-        <div class="msg msg--me">Šodien bulgāru izklupieni, 3×10 katrai kājai, RPE 8. Stimuls tas pats. Video ir Hevy pie vingrinājuma.<small>18:49</small></div>
-        <div class="msg msg--you">Rīt lidoju uz Viļņu, zāles nebūs.<small>18:51</small></div>
-        <div class="msg msg--me"><div class="voice"><i></i><svg viewBox="0 0 140 22" aria-hidden="true"><g fill="#ff6b1a" opacity=".85"><rect x="0" y="8" width="3" height="6" rx="1.5"/><rect x="6" y="5" width="3" height="12" rx="1.5"/><rect x="12" y="2" width="3" height="18" rx="1.5"/><rect x="18" y="6" width="3" height="10" rx="1.5"/><rect x="24" y="3" width="3" height="16" rx="1.5"/><rect x="30" y="7" width="3" height="8" rx="1.5"/><rect x="36" y="4" width="3" height="14" rx="1.5"/><rect x="42" y="1" width="3" height="20" rx="1.5"/><rect x="48" y="6" width="3" height="10" rx="1.5"/><rect x="54" y="8" width="3" height="6" rx="1.5"/><rect x="60" y="4" width="3" height="14" rx="1.5"/><rect x="66" y="2" width="3" height="18" rx="1.5"/><rect x="72" y="7" width="3" height="8" rx="1.5"/><rect x="78" y="5" width="3" height="12" rx="1.5"/><rect x="84" y="8" width="3" height="6" rx="1.5"/></g><g fill="#f5f3ee" opacity=".3"><rect x="90" y="4" width="3" height="14" rx="1.5"/><rect x="96" y="7" width="3" height="8" rx="1.5"/><rect x="102" y="3" width="3" height="16" rx="1.5"/><rect x="108" y="8" width="3" height="6" rx="1.5"/><rect x="114" y="5" width="3" height="12" rx="1.5"/><rect x="120" y="8" width="3" height="6" rx="1.5"/><rect x="126" y="6" width="3" height="10" rx="1.5"/><rect x="132" y="8" width="3" height="6" rx="1.5"/></g></svg></div><small>0:41 · 18:58</small></div>
-        <div class="msg msg--me">Ieliku Hevy 25 minūšu viesnīcas treniņu ar savu svaru. Svētdien atskaitē atzīmē, kā gāja.<small>18:59</small></div>
-        <div class="msg msg--you">Super, paldies<small>19:02</small></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<div class="cut" aria-hidden="true"></div>
-
-<!-- 06 TESTS -->
-<section class="sec wrap" id="testesana">
-  <header class="sh rv">
-    <p class="mono num">06 / 07</p>
-    <h2>Testēšana un progress</h2>
-    <div class="sig"></div>
-    <p class="lead">Ko mēra, to var vadīt. Pirmajā nedēļā nosakām tavu sākumpunktu, un ik pēc četrām nedēļām salīdzinām. Tu redzi progresu skaitļos, ne tikai spogulī.</p>
-  </header>
-  <div class="tests">
-    <ul class="tlist rv">
-      <li><div><strong>Kustību pārbaude</strong><p>Mobilitāte, stabilitāte un asimetrijas, ar ko sākam pirmajā sarunā.</p></div></li>
-      <li><div><strong>Spēka testi</strong><p>Aprēķinātais maksimums galvenajos vingrinājumos no tavām darba sērijām.</p></div></li>
-      <li><div><strong>Kardio tests</strong><p>Izturība un pulss: cik ātri tu atjaunojies.</p></div></li>
-      <li><div><strong>Ķermeņa mērījumi un foto</strong><p>Apkārtmēri, svars un foto vienādā gaismā, lai salīdzinājums ir godīgs.</p></div></li>
-      <li><div><strong>Atskaišu tendences</strong><p>Miegs, enerģija un stress nedēļu pa nedēļai. Bieži tieši šeit ir atbilde.</p></div></li>
-    </ul>
-    <div class="chart rv">
-      <div class="card">
-        <header><strong>Pietupiens, aprēķinātais maksimums</strong><span>Parauga dati</span></header>
-        <div class="big"><div><b>+14 kg</b><span>12 nedēļās</span></div><div><b style="color:var(--bone)">3</b><span>testu punkti</span></div></div>
-        <svg viewBox="0 0 420 200" role="img" aria-label="Līnija aug no 70 kg 1. nedēļā līdz 84 kg 12. nedēļā">
-          <defs><linearGradient id="la" x1="0" x2="1"><stop offset="0" stop-color="#c8281c"/><stop offset=".6" stop-color="#ff6b1a"/><stop offset="1" stop-color="#f6ceb4"/></linearGradient><linearGradient id="lf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff6b1a" stop-opacity=".22"/><stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/></linearGradient></defs>
-          <g stroke="rgba(245,243,238,.08)" stroke-width="1"><line x1="30" y1="30" x2="410" y2="30"/><line x1="30" y1="80" x2="410" y2="80"/><line x1="30" y1="130" x2="410" y2="130"/><line x1="30" y1="170" x2="410" y2="170"/></g>
-          <g font-family="IBM Plex Mono,monospace" font-size="10" fill="#8a857e"><text x="0" y="34">85</text><text x="0" y="84">80</text><text x="0" y="134">75</text><text x="0" y="174">71</text><text x="30" y="194">1.</text><text x="160" y="194">4.</text><text x="285" y="194">8.</text><text x="398" y="194">12.</text></g>
-          <path d="M34 180 L68 172 L102 168 L136 158 L170 150 L204 141 L238 134 L272 124 L306 112 L340 100 L374 92 L406 82 L406 180 Z" fill="url(#lf)"/>
-          <path d="M34 180 L68 172 L102 168 L136 158 L170 150 L204 141 L238 134 L272 124 L306 112 L340 100 L374 92 L406 82" fill="none" stroke="url(#la)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-          <g fill="#030303" stroke="#ff6b1a" stroke-width="2.5"><circle cx="34" cy="180" r="5"/><circle cx="170" cy="150" r="5"/><circle cx="306" cy="112" r="5"/></g><circle cx="406" cy="82" r="6" fill="#f5f3ee"/>
-        </svg>
-      </div>
-      <div class="ph"><img src="../assets/par-mani/img/rsu-blazer.webp" alt="Kristers RSU pasākumā" loading="lazy" style="object-position:62% 30%"></div>
-      <p class="cap">Zinātne aiz metodes · RSU jaunais pētnieks, ceļā uz doktorantūru</p>
-    </div>
-  </div>
-</section>
-
-<div class="cut" aria-hidden="true"></div>
-
-<!-- 07 LIBRARY -->
-<section class="sec wrap" id="materiali">
-  <header class="sh rv">
-    <p class="mono num">07 / 07</p>
-    <h2>Uzziņas materiāli, kas paliek tev</h2>
-    <div class="sig"></div>
-    <p class="lead">Viss, ko iemācies, paliek tev arī pēc sadarbības. Mērķis ir, lai ar laiku tu proti vadīt savu formu pats.</p>
-  </header>
-  <div class="lib">
-    <article class="tile rv"><div class="tile__img"><img src="../assets/elite/uzturs-edienreizes.webp" alt="" loading="lazy"></div><div class="tile__b"><p class="mono">Uzturs</p><strong>Uztura gids un receptes</strong><p>Šķīvja modelis, pamatprodukti no veikala un ēdienreizes ar gramiem.</p></div></article>
-    <article class="tile rv"><div class="tile__img"><img src="../assets/elite/dienasgramata.webp" alt="" loading="lazy"></div><div class="tile__b"><p class="mono">Ieradumi</p><strong>Ieradumu dienasgrāmata</strong><p>8 nedēļas, trīs ieradumi dienā. Telefonā vai izdrukāta uz ledusskapja.</p></div></article>
-    <article class="tile rv"><div class="tile__art" aria-hidden="true"><span>1-10</span></div><div class="tile__b"><p class="mono">Ārpus mājām</p><strong>Tavu restorānu ceļvedis</strong><p>Tavas iecienītās vietas, katrs ēdiens novērtēts pēc tava mērķa.</p></div></article>
-    <article class="tile rv"><div class="tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div><div class="tile__b"><p class="mono">Tehnika</p><strong>Vingrinājumu video</strong><p>Katram vingrinājumam īss video un galvenās norādes, plus iesildīšanās un atsildīšanās.</p></div></article>
-    <article class="tile rv"><div class="tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div><div class="tile__b"><p class="mono">Atjaunošanās</p><strong>Miegs un atjaunošanās</strong><p>Vakara rutīna, pirts un aukstums, un kā plānot vieglas nedēļas.</p></div></article>
-    <article class="tile rv"><div class="tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></div><div class="tile__b"><p class="mono">Galva</p><strong>Mentālās prasmes</strong><p>Mērķu izvirzīšana, fokuss un ko darīt, kad motivācija pazūd.</p></div></article>
-  </div>
-</section>
-
-<!-- CLOSE -->
-<section class="close">
-  <div class="wrap rv">
-    <div class="lock"><span class="lock__first">Kristers</span><span class="lock__name">Ansons<span class="sq"></span></span><span class="lock__line"></span></div>
-    <p class="quote">Ansoneri principi - uzzīmēti laboratorijā, pārbaudīti laukumā</p>
-    <span class="mono">Ansoneri Elite · 300 € mēnesī · 4 konsultācijas</span>
-    <a class="back" href="../#mentor">Uz ansoneri.com</a>
-  </div>
-</section>
-
+<section class="offer"><div class="wrap">
+  <div class="close7 rv"><p class="close7__q">Ansoneri<br>Elite</p><span class="close7__sub">300 € mēnesī · 4 konsultācijas · plāns, kas mainās līdz ar tevi</span><a class="cta" href="../index.html#mentor">Uz sākumlapu</a></div>
+</div></section>
+</main>
+<footer class="foot5"><div class="wrap">
+  <div class="foot6__lock"><span class="kl foot6__kl"><span class="kl__first">Kristers</span><span class="kl__last">Ansons<span class="kl__sq"></span></span></span><div class="foot5__line"></div></div>
+  <p class="foot5__copy">© 2026 Ansoneri, Rīga</p>
+</div></footer>
 <dialog id="lb"><form method="dialog"><button aria-label="Aizvērt">×</button></form><img alt=""></dialog>
-
 <script>
-(() => {
-  const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" }) : null;
-  document.querySelectorAll(".rv,.cut,.sh").forEach((el) => io ? io.observe(el) : el.classList.add("in"));
-  const lb = document.getElementById("lb"), img = lb.querySelector("img");
-  document.querySelectorAll("[data-full]").forEach((b) => b.addEventListener("click", () => {
-    img.src = b.dataset.full; img.alt = b.querySelector("img").alt;
-    if (lb.showModal) lb.showModal(); else window.open(b.dataset.full, "_blank");
-  }));
-  lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var links=[].slice.call(document.querySelectorAll('.tnav a')),bar=document.querySelector('.tnav__bar'),nav=document.getElementById('tnav'),hero=document.querySelector('.hero5'),secs=[].slice.call(document.querySelectorAll('section.ch'));
+function tick(){var y=scrollY,vh=innerHeight;nav.classList.toggle('show',y>hero.offsetHeight-80);
+ var mid=y+vh*.45,idx=0,p=0;secs.forEach(function(s,i){if(mid>=s.offsetTop){idx=i;p=Math.min(1,(mid-s.offsetTop)/s.offsetHeight)}});
+ links.forEach(function(a,i){a.classList.toggle('on',i===idx)});var a=links[idx],f=links[0].offsetLeft;bar.style.transform='translateX('+f+'px)';bar.style.width=(a.offsetLeft-f+a.offsetWidth*p)+'px';
+ if(window.innerWidth<900&&nav._i!==idx){nav._i=idx;nav.querySelector('.tnav__in').scrollTo({left:a.offsetLeft-20,behavior:'smooth'})}}
+addEventListener('scroll',tick,{passive:true});
+var H=document.getElementById('hero'),st=H.querySelector('.h9__stage'),bg=H.querySelector('.h9__bg'),fg=H.querySelector('.h9__fig'),gh=H.querySelector('.h9__ghost'),gl=H.querySelector('.h9__glow'),tx=H.querySelector('.hero5__in');
+var red=window.matchMedia('(prefers-reduced-motion: reduce)').matches,raf=0;
+function para(){raf=0;var y=Math.max(0,scrollY),h=H.offsetHeight;if(y>h*1.2)return;var k=Math.min(1,y/h);
+ st.style.transform='translate3d(0,'+(y*.14)+'px,0)';
+ tx.style.transform='translate3d(0,'+(-y*.06)+'px,0)';tx.style.opacity=Math.max(0,1-k*.9);}
+var hv=document.getElementById('heroVid');if(hv&&'IntersectionObserver' in window)new IntersectionObserver(function(e){e[0].isIntersecting?hv.play().catch(function(){}):hv.pause()}).observe(H);
+['pointerdown','touchstart','scroll'].forEach(function(ev){addEventListener(ev,function(){if(hv&&hv.paused&&scrollY<innerHeight)hv.play().catch(function(){})},{once:true,passive:true})});
+if(!red){addEventListener('scroll',function(){if(!raf)raf=requestAnimationFrame(para)},{passive:true});para();}
+var kl=H.querySelector('.kl'),ln=H.querySelector('.hero8__line');function lw(){var a=kl.getBoundingClientRect(),q=kl.querySelector('.kl__sq').getBoundingClientRect();ln.style.width=(q.right-a.left)+'px'}lw();addEventListener('resize',lw);if(document.fonts)document.fonts.ready.then(lw);
+requestAnimationFrame(function(){H.classList.add('is-in')});addEventListener('resize',tick);tick();
+links.forEach(function(a){a.addEventListener('click',function(ev){ev.preventDefault();var t=document.getElementById(a.dataset.k);var h=t.querySelector('.chh');window.scrollTo({top:h.getBoundingClientRect().top+scrollY-110,behavior:'smooth'})})});
 })();
 </script>
-</body>
-</html>
+<script>
+(function(){var lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.querySelectorAll('[data-full]').forEach(function(b){b.addEventListener('click',function(){im.src=b.dataset.full;im.alt=b.querySelector('img').alt;if(lb.showModal)lb.showModal();else window.open(b.dataset.full,'_blank')})});
+lb.addEventListener('click',function(e){if(e.target===lb)lb.close()});})();
+</script>
+</body></html>
