@@ -257,10 +257,9 @@ TABLE = [
     # ---- offer ----
     ("<h2 class=\"sect\">Piedāvājums</h2>", "<h2 class=\"sect\">Offer</h2>"),
     ("No pirmā soļa līdz pilnai sistēmai.", "From the first step to the full system."),
-    ('aria-label="Plāns tieši tev vai mentorings"', 'aria-label="A plan made for you or mentorship"'),
+    ('aria-label="Plāns tieši tev vai Ansoneri Elite"', 'aria-label="A plan made for you or Ansoneri Elite"'),
     ("<h3>Plāns tieši tev</h3>", "<h3>A plan made for you</h3>"),
-    ("<h3>Mentorings</h3>", "<h3>Mentorship</h3>"),
-    ('<span role="columnheader">Mentorings</span>', '<span role="columnheader">Mentorship</span>'),
+    ('<span class="o-tag">Personalizēts koučings</span>', '<span class="o-tag">Personal coaching</span>'),
     ("<small>vienreiz</small>", "<small>one-off</small>"),
     ("Personalizēts plāns 2 mēnešiem. Es to izveidoju, tu seko pats.",
      "A personal plan for 2 months. I build it, you follow it yourself."),

@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Ansoneri Elite no iekšpuses: 4 konsultācijas mēnesī, iknedēļas atskaite, personalizēts treniņu plāns, uztura vadlīnijas, atbalsts un uzziņas materiāli.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Ansoneri Elite - kas ir iekšā</title>
+<style>
+/* Ansoneri stila komplekts v1 (frozen 10 Dec 2026) - values copied inline so every url() resolves from this page */
+@font-face{font-family:Oswald;font-weight:200 700;font-display:swap;src:url(../assets/par-mani/fonts/oswald-var.woff2) format('woff2')}
+@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(../assets/par-mani/fonts/manrope-var.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:300;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-300.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:400;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-400.woff2) format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-500.woff2) format('woff2')}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(../assets/par-mani/fonts/fraunces-italic.woff2) format('woff2')}
+@font-face{font-family:'Anton LV';font-display:swap;src:url(../assets/par-mani/fonts/anton-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:'Anton LV';font-display:swap;src:url(../assets/par-mani/fonts/anton-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF}
+:root{
+  --ink:#030303;--ink-2:#0c0b0a;--ink-3:#141210;--card:#110f0d;
+  --bone:#f5f3ee;--bone-2:#cfccc6;--bone-3:#8a857e;--line:rgba(245,243,238,.1);
+  --orange:#ff6b1a;--red:#c8281c;--oxblood:#5a120c;--peach:#f6ceb4;
+  --signature:linear-gradient(90deg,var(--oxblood) 0%,var(--red) 30%,var(--orange) 68%,var(--bone) 100%);
+  --f-surname:"Anton LV",Anton,Impact,sans-serif;--f-display:Oswald,"Arial Narrow",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,monospace;--f-body:Manrope,system-ui,sans-serif;
+  --g:url("../assets/par-mani/img/grain.png");--gs:128px;
+  --gutter:max(20px,5vw);--space:clamp(96px,15vh,180px);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{background:var(--ink);color:var(--bone);font-family:var(--f-body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;z-index:50;pointer-events:none;background:var(--g) repeat;background-size:var(--gs);opacity:.11;mix-blend-mode:overlay}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--gutter)}
+.mono{font-family:var(--f-mono);text-transform:uppercase;letter-spacing:.24em;font-size:11px;font-weight:500}
+.disp{font-family:var(--f-display);font-weight:700;text-transform:uppercase;line-height:1.12;letter-spacing:.005em}
+.lead{font-size:clamp(17px,1.45vw,19px);line-height:1.62;color:var(--bone-2);max-width:600px}
+.sq{display:inline-block;width:.105em;height:.122em;margin-left:.065em;background:var(--orange)}
+.sig{height:3px;width:140px;border-radius:2px;background:var(--signature);transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1) .15s}
+.in .sig,.sig.in{transform:scaleX(1)}
+.ph{position:relative;overflow:hidden;border-radius:14px;background:var(--ink-3)}
+.ph img{width:100%;height:100%;object-fit:cover;filter:saturate(.86) contrast(1.04)}
+.ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:var(--g) repeat;background-size:var(--gs);opacity:.35;mix-blend-mode:overlay}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+b.hl,.hl{background:linear-gradient(90deg,#b81f10,#ff6b1a 55%,#ffb684);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
+
+/* ---------- top bar ---------- */
+.top{position:absolute;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:26px var(--gutter)}
+.top__brand{font-family:var(--f-surname);font-size:22px;line-height:1;display:inline-block;transform:scaleX(1.17);transform-origin:left;letter-spacing:.01em}
+.top .mono{color:var(--bone-3);font-size:10px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:min(100svh,1000px);display:grid;align-items:end;overflow:hidden;isolation:isolate;padding:120px 0 clamp(56px,9vh,96px)}
+.hero__fig{position:absolute;z-index:-1;right:0;top:0;bottom:0;width:min(52vw,760px)}
+.hero__fig::before{content:"";position:absolute;inset:8% -10% 0 0;background:radial-gradient(46% 42% at 62% 48%,rgba(255,107,26,.34),rgba(200,40,28,.16) 45%,transparent 72%)}
+.hero__fig .stripes{position:absolute;inset:18% 0 22% -12%;background:repeating-linear-gradient(180deg,rgba(255,107,26,.0) 0 9px,rgba(255,107,26,.16) 9px 11px,rgba(255,107,26,0) 11px 23px);-webkit-mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
+.hero__fig .vword{position:absolute;right:2%;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:var(--f-display);font-weight:700;font-size:clamp(90px,15vw,210px);line-height:.9;letter-spacing:.02em;color:transparent;-webkit-text-stroke:1.5px rgba(200,40,28,.55)}
+.hero__fig img{position:absolute;right:0;bottom:0;height:96%;width:auto;max-width:none;object-fit:cover;filter:saturate(.82) contrast(1.06);-webkit-mask:linear-gradient(90deg,transparent 0,#000 22%,#000 82%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 70%,transparent 100%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent 0,#000 22%,#000 82%,transparent 100%) intersect,linear-gradient(180deg,transparent 0,#000 12%,#000 70%,transparent 100%)}
+.hero__txt{position:relative;max-width:600px}
+.hero__eyebrow{color:var(--bone-3);margin-bottom:26px;display:flex;gap:12px;align-items:center}
+.hero__eyebrow i{width:8px;height:8px;background:var(--orange);display:inline-block}
+.hero h1{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(64px,9.6vw,148px);line-height:.92;letter-spacing:.005em}
+.hero h1 .o{display:block;color:transparent;-webkit-text-stroke:1.6px var(--orange)}
+.hero h1 .f{display:block;color:var(--bone)}
+.hero .sig{width:min(420px,70%);margin:26px 0 24px}
+.hero .lead{max-width:470px}
+.facts{display:grid;grid-template-columns:repeat(4,auto);gap:0 34px;margin-top:40px;justify-content:start}
+.facts div{border-left:1px solid var(--line);padding-left:14px}
+.facts b{display:block;font-family:var(--f-display);font-size:clamp(34px,3.4vw,46px);line-height:1;color:var(--orange);font-weight:700}
+.facts span{display:block;font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-3);margin-top:8px;max-width:130px;line-height:1.5}
+
+/* ---------- sections ---------- */
+.sec{position:relative;padding-block:var(--space)}
+.sec + .sec{padding-top:calc(var(--space)*.55)}
+.sh{display:grid;gap:18px;margin-bottom:clamp(40px,6vh,64px);max-width:760px}
+.sh .num{color:var(--orange)}
+.sh h2{font-family:var(--f-display);font-weight:700;text-transform:uppercase;font-size:clamp(40px,6vw,86px);line-height:1.12}
+.sh .sig{margin:2px 0 4px}
+.cut{position:relative;height:clamp(70px,11vh,120px)}
+.cut::after{content:"";position:absolute;left:50%;top:50%;width:min(760px,80vw);height:2px;transform:translate(-50%,-50%) scaleX(0);background:var(--signature);border-radius:2px;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.cut.in::after{transform:translate(-50%,-50%) scaleX(1)}
+.me{display:inline-flex;align-items:center;gap:10px;padding:5px 14px 5px 5px;border-radius:40px;background:rgba(245,243,238,.05);border:1px solid var(--line);width:max-content}
+.me img{width:30px;height:30px;border-radius:50%;object-fit:cover}
+.me span{font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bone-2)}
+.cap{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--bone-3);margin-top:12px;line-height:1.6}
+.card{position:relative;background:linear-gradient(180deg,#15120f,#0a0908);border:1px solid var(--line);border-radius:14px;padding:26px 24px}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,80px);align-items:start}
+.split--rev{grid-template-columns:.95fr 1.05fr}
+@media (max-width:900px){.split,.split--rev{grid-template-columns:1fr}}
+
+/* month */
+.month{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,4vw,56px);align-items:start}
+@media (max-width:1000px){.month{grid-template-columns:1fr}}
+.cal{display:grid;grid-template-columns:auto repeat(7,1fr);gap:6px}
+.cal .dh{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;color:var(--bone-3);text-align:center;padding-bottom:4px}
+.cal .wk{font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;color:var(--bone-3);display:flex;align-items:center;padding-right:6px;writing-mode:vertical-rl;transform:rotate(180deg);justify-content:center}
+.cal .d{min-height:74px;border-radius:10px;background:rgba(245,243,238,.035);border:1px solid rgba(245,243,238,.06);padding:7px;display:flex;flex-direction:column;gap:4px}
+.cal .d i{display:block;height:auto;border-radius:5px;font-style:normal;font-family:var(--f-mono);font-size:9px;letter-spacing:.06em;line-height:1.25;padding:3px 5px;text-transform:uppercase}
+.t-k{background:var(--orange);color:#140803}
+.t-t{background:rgba(245,243,238,.12);color:var(--bone)}
+.t-a{background:var(--red);color:var(--bone)}
+.t-p{background:var(--peach);color:#2b1408}
+.t-x{border:1px solid var(--orange);color:var(--orange)}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px}
+.legend span{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--bone-2)}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+@media (max-width:640px){.cal{gap:3px}.cal .d{min-height:58px;padding:4px;border-radius:7px}.cal .d i{font-size:0;padding:0;height:8px;border-radius:3px}.cal .dh{font-size:9px;letter-spacing:.05em}}
+.week{display:grid;gap:0}
+.week li{list-style:none;display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.week li:last-child{border-bottom:1px solid var(--line)}
+.week b{font-family:var(--f-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange);font-weight:500;padding-top:3px}
+.week strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:20px;letter-spacing:.02em;line-height:1.2}
+.week p{color:var(--bone-3);font-size:14px;margin-top:4px}
+
+/* consultations */
+.k4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:clamp(40px,6vh,64px)}
+@media (max-width:1000px){.k4{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.k4{grid-template-columns:1fr}}
+.k4 .card b{font-family:var(--f-display);font-size:54px;line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--orange);display:block;margin-bottom:18px}
+.k4 h3{font-family:var(--f-display);text-transform:uppercase;font-size:21px;line-height:1.15;letter-spacing:.02em;margin-bottom:10px}
+.k4 p{color:var(--bone-3);font-size:14.5px;line-height:1.6}
+.k4 .mono{color:var(--bone-3);font-size:9.5px;margin-top:16px;display:block}
+.photos2{display:grid;grid-template-columns:1.5fr 1fr;gap:16px;align-items:end}
+.photos2 .ph:first-child{aspect-ratio:4/3}
+.photos2 .ph:last-child{aspect-ratio:3/4}
+
+/* plan preview */
+.fan{position:relative;height:clamp(330px,34vw,460px);perspective:1400px}
+.fan button{all:unset;cursor:zoom-in;position:absolute;top:6%;left:50%;width:clamp(150px,17vw,240px);aspect-ratio:760/1076;border-radius:8px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.95),0 0 0 1px rgba(245,243,238,.08);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.fan button img{width:100%;height:100%;object-fit:cover}
+.fan button:nth-child(1){transform:translateX(-112%) rotate(-7deg) translateY(30px)}
+.fan button:nth-child(2){transform:translateX(-50%) translateY(0);z-index:2}
+.fan button:nth-child(3){transform:translateX(12%) rotate(7deg) translateY(30px)}
+.fan:hover button:nth-child(1){transform:translateX(-122%) rotate(-9deg) translateY(36px)}
+.fan:hover button:nth-child(3){transform:translateX(22%) rotate(9deg) translateY(36px)}
+.fan::after{content:"";position:absolute;inset:auto 10% -4% 10%;height:36%;background:radial-gradient(50% 50% at 50% 50%,rgba(255,107,26,.22),transparent 70%);z-index:-1}
+.ticks{list-style:none;display:grid;gap:12px;margin-top:28px}
+.ticks li{display:grid;grid-template-columns:22px 1fr;gap:12px;color:var(--bone-2);font-size:15.5px}
+.ticks svg{width:18px;height:18px;margin-top:3px;fill:none;stroke:var(--orange);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.log{margin-top:30px}
+.log .row{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--bone-2)}
+.log .row:first-of-type{border-top:0}
+.log .row em{font-style:normal;font-family:var(--f-mono);font-size:10px;letter-spacing:.14em;padding:3px 7px;border-radius:4px;height:max-content;margin-top:2px}
+.log .up{background:rgba(255,107,26,.16);color:var(--orange)}
+.log .chg{background:rgba(246,206,180,.12);color:var(--peach)}
+.log .add{background:rgba(245,243,238,.08);color:var(--bone-2)}
+.log header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.log header strong{font-family:var(--f-display);text-transform:uppercase;font-size:20px;letter-spacing:.02em}
+.log header span{font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;color:var(--bone-3)}
+.planrow{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);align-items:center;margin-top:clamp(48px,7vh,80px)}
+@media (max-width:900px){.planrow{grid-template-columns:1fr}}
+.planrow .ph{aspect-ratio:4/5}
+
+/* weekly report */
+.rep{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+@media (max-width:900px){.rep{grid-template-columns:1fr;justify-items:center}}
+.phone{width:300px;border-radius:42px;padding:12px;background:linear-gradient(160deg,#2a2622,#0d0c0b);box-shadow:0 0 0 1px rgba(245,243,238,.1),0 0 120px -30px rgba(255,107,26,.35)}
+.phone__in{border-radius:32px;background:#0b0a09;overflow:hidden;padding:18px 18px 22px;position:relative}
+.phone__in::before{content:"";display:block;width:90px;height:22px;border-radius:20px;background:#000;margin:0 auto 16px}
+.phone .mono{font-size:9px;color:var(--bone-3)}
+.phone h4{font-family:var(--f-display);text-transform:uppercase;font-size:22px;line-height:1.1;margin:6px 0 16px}
+.fld{padding:11px 0;border-top:1px solid var(--line)}
+.fld__top{display:flex;justify-content:space-between;font-size:13px;color:var(--bone-2)}
+.fld__top b{font-family:var(--f-mono);font-weight:500;color:var(--bone);font-size:12px}
+.bar{height:5px;border-radius:5px;background:rgba(245,243,238,.1);margin-top:9px;position:relative}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:linear-gradient(90deg,var(--red),var(--orange))}
+.bar i::after{content:"";position:absolute;right:-6px;top:50%;width:12px;height:12px;border-radius:50%;background:var(--bone);transform:translateY(-50%)}
+.dots{display:flex;gap:6px;margin-top:9px}
+.dots i{flex:1;height:22px;border-radius:6px;background:rgba(245,243,238,.08);display:grid;place-items:center;font-style:normal;font-family:var(--f-mono);font-size:9px;color:var(--bone-3)}
+.dots i.on{background:rgba(255,107,26,.2);color:var(--orange)}
+.note{margin-top:12px;font-size:12.5px;color:var(--bone-2);background:rgba(245,243,238,.05);border-radius:10px;padding:10px 12px;line-height:1.5}
+.send{margin-top:14px;height:42px;border-radius:10px;display:grid;place-items:center;font-family:var(--f-mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;border:1.5px solid transparent;background:linear-gradient(#0b0a09,#0b0a09) padding-box,var(--signature) border-box}
+.reply{max-width:520px}
+.reply .card{margin-top:22px}
+.reply__head{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.reply__head img{width:46px;height:46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px rgba(255,107,26,.6)}
+.reply__head strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:17px;letter-spacing:.03em;line-height:1.2}
+.reply__head span{font-family:var(--f-mono);font-size:10px;letter-spacing:.16em;color:var(--bone-3);text-transform:uppercase}
+.reply .card p{color:var(--bone-2);font-size:15px;line-height:1.65}
+.reply .card p + p{margin-top:10px}
+.reply .ph{aspect-ratio:16/10;margin-top:22px}
+
+/* nutrition */
+.nut{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
+@media (max-width:760px){.nut{grid-template-columns:1fr 1fr}.nut > :last-child{display:none}}
+.pg{all:unset;cursor:zoom-in;display:block;border-radius:10px;overflow:hidden;box-shadow:0 26px 50px -24px rgba(0,0,0,.95),0 0 0 1px rgba(245,243,238,.08);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pg:hover{transform:translateY(-6px)}
+.pg img{width:100%}
+.pg--tall{aspect-ratio:760/1076}
+.pg--tall img{height:100%;object-fit:cover;object-position:top}
+
+/* chat */
+.chat{border-radius:22px;background:#0d0c0a;border:1px solid var(--line);overflow:hidden;max-width:460px}
+.chat__top{display:flex;align-items:center;gap:12px;padding:14px 16px;background:rgba(245,243,238,.04);border-bottom:1px solid var(--line)}
+.chat__top img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.chat__top strong{display:block;font-size:15px;line-height:1.2}
+.chat__top span{font-size:12px;color:var(--bone-3)}
+.chat__b{padding:18px 14px 22px;display:grid;gap:10px;background:radial-gradient(80% 60% at 80% 0%,rgba(200,40,28,.08),transparent 70%)}
+.msg{max-width:82%;padding:10px 13px 8px;border-radius:14px;font-size:14px;line-height:1.5}
+.msg small{display:block;text-align:right;font-family:var(--f-mono);font-size:9px;color:var(--bone-3);margin-top:4px;letter-spacing:.08em}
+.msg--you{justify-self:end;background:#262320;border-bottom-right-radius:4px}
+.msg--me{justify-self:start;background:linear-gradient(180deg,#3a170d,#2a110a);border-bottom-left-radius:4px;border:1px solid rgba(255,107,26,.18)}
+.voice{display:flex;align-items:center;gap:10px}
+.voice i{width:26px;height:26px;border-radius:50%;background:var(--orange);display:inline-block;flex:none;position:relative}
+.voice i::after{content:"";position:absolute;left:10px;top:8px;border-left:8px solid #1a0a04;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.voice svg{width:140px;height:22px}
+.sup{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+@media (max-width:560px){.sup{grid-template-columns:1fr}}
+.sup .card{padding:20px}
+.sup strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:18px;letter-spacing:.02em;margin-bottom:6px}
+.sup p{color:var(--bone-3);font-size:14px}
+
+/* tests */
+.tests{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);align-items:start}
+@media (max-width:900px){.tests{grid-template-columns:1fr}}
+.tlist{list-style:none;counter-reset:t}
+.tlist li{counter-increment:t;display:grid;grid-template-columns:42px 1fr;gap:12px;padding:15px 0;border-top:1px solid var(--line)}
+.tlist li::before{content:counter(t,decimal-leading-zero);font-family:var(--f-mono);font-size:11px;letter-spacing:.14em;color:var(--orange);padding-top:3px}
+.tlist strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:19px;letter-spacing:.02em;line-height:1.2}
+.tlist p{color:var(--bone-3);font-size:14px;margin-top:3px}
+.chart .card{padding:22px 20px 18px}
+.chart header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:6px}
+.chart header strong{font-family:var(--f-display);text-transform:uppercase;font-size:19px;letter-spacing:.02em}
+.chart header span{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.16em;color:var(--bone-3);text-transform:uppercase;white-space:nowrap}
+.chart svg{width:100%;height:auto;display:block}
+.chart .big{display:flex;gap:24px;margin:8px 0 6px}
+.chart .big div b{font-family:var(--f-display);font-size:34px;line-height:1;color:var(--orange)}
+.chart .big div span{display:block;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.16em;color:var(--bone-3);text-transform:uppercase;margin-top:6px}
+.chart .ph{aspect-ratio:16/11;margin-top:16px}
+
+/* library */
+.lib{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:1000px){.lib{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.lib{grid-template-columns:1fr}}
+.tile{position:relative;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#16130f,#090807);border:1px solid var(--line);display:flex;flex-direction:column;min-height:300px}
+.tile__img{height:190px;overflow:hidden;position:relative;background:#e9e3da}
+.tile__img img{width:100%;height:100%;object-fit:cover;object-position:top;filter:saturate(.9)}
+.tile__img::after{content:"";position:absolute;inset:auto 0 0;height:50%;background:linear-gradient(0deg,#110f0d,transparent)}
+.tile__art{height:190px;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(70% 80% at 50% 110%,rgba(255,107,26,.26),rgba(200,40,28,.1) 45%,transparent 75%)}
+.tile__art span{font-family:var(--f-display);font-weight:700;font-size:96px;line-height:1;color:transparent;-webkit-text-stroke:1.2px rgba(255,107,26,.6)}
+.tile__art svg{width:84px;height:84px;fill:none;stroke:var(--orange);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.tile__b{padding:18px 20px 22px}
+.tile__b .mono{color:var(--bone-3);font-size:9.5px}
+.tile__b strong{display:block;font-family:var(--f-display);text-transform:uppercase;font-size:21px;letter-spacing:.02em;line-height:1.15;margin:8px 0 6px}
+.tile__b p{color:var(--bone-3);font-size:14px;line-height:1.55}
+
+/* close */
+.close{text-align:center;padding:var(--space) 0 calc(var(--space)*.7);position:relative;overflow:hidden}
+.close::before{content:"";position:absolute;left:50%;top:40%;width:900px;height:600px;transform:translate(-50%,-50%);background:radial-gradient(50% 50% at 50% 50%,rgba(200,40,28,.2),rgba(90,18,12,.08) 50%,transparent 75%);z-index:-1}
+.lock{display:inline-flex;flex-direction:column;align-items:flex-start;--s:clamp(60px,9vw,110px)}
+.lock__first{font-family:var(--f-mono);font-weight:300;font-size:calc(var(--s)*.18);letter-spacing:.35em;text-transform:uppercase;line-height:.75;color:var(--bone-2);margin:0 0 calc(var(--s)*.22) 2px}
+.lock__name{font-family:var(--f-surname);font-size:var(--s);line-height:1;text-transform:uppercase;display:inline-block;transform:scaleX(1.17);transform-origin:left}
+.lock__line{display:block;height:2px;width:117%;margin-top:calc(var(--s)*.3);border-radius:2px;background:var(--signature)}
+.quote{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(22px,2.4vw,32px);color:var(--bone-2);margin:48px auto 0;max-width:920px;line-height:1.35}
+.close .mono{color:var(--bone-3);margin-top:34px;display:block}
+.back{display:inline-flex;align-items:center;gap:12px;margin-top:30px;height:52px;padding:0 26px;border-radius:8px;font-family:var(--f-mono);font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;border:1.5px solid transparent;background:linear-gradient(var(--ink),var(--ink)) padding-box,var(--signature) border-box}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:min(92vw,820px);max-height:92vh;margin:auto}
+dialog::backdrop{background:rgba(3,3,3,.86)}
+dialog img{max-height:88vh;width:auto;max-width:100%;border-radius:8px}
+dialog form{position:absolute;top:8px;right:8px}
+dialog button{all:unset;cursor:pointer;width:40px;height:40px;border-radius:50%;background:rgba(3,3,3,.7);display:grid;place-items:center;color:var(--bone);font-size:22px;line-height:1}
+
+@media (max-width:900px){
+  .hero{min-height:auto;padding-top:96px;align-items:start}
+  .hero__fig{position:relative;width:100%;height:min(108vw,560px);margin:-10px 0 -60px}
+  .hero__fig img{right:50%;transform:translateX(50%);height:100%}
+  .hero__fig .vword{right:-2%}
+  .hero{display:block}
+  .facts{grid-template-columns:1fr 1fr;gap:22px 20px}
+}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.sig{transform:none!important;transition:none}.cut::after{transform:translate(-50%,-50%)!important;transition:none}.fan button{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="top__brand" href="../">ANSONS<span class="sq"></span></a>
+  <span class="mono">Produkta priekšskats</span>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__fig" aria-hidden="true">
+    <span class="stripes"></span>
+    <span class="vword">ELITE</span>
+    <img src="../assets/elite/portrets.webp" alt="">
+  </div>
+  <div class="wrap">
+    <div class="hero__txt">
+      <p class="mono hero__eyebrow"><i></i>Personalizēts koučings pēc manas metodes</p>
+      <h1><span class="o">Ansoneri</span><span class="f">Elite<span class="sq"></span></span></h1>
+      <div class="sig in"></div>
+      <p class="lead">Šeit redzams, kas notiek iekšā. Ko tu saņem pirmajā mēnesī, kā izskatās tava nedēļa un kuros brīžos es esmu klāt <b class="hl">personīgi</b>.</p>
+      <div class="facts">
+        <div><b>4</b><span>konsultācijas mēnesī</span></div>
+        <div><b>1</b><span>atskaite katru svētdienu</span></div>
+        <div><b>24 h</b><span>atbilde darba dienās</span></div>
+        <div><b>1</b><span>plāns, kas mainās līdz ar tevi</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MONTH -->
+<section class="sec wrap" id="menesis">
+  <header class="sh rv">
+    <p class="mono num">Tavs mēnesis</p>
+    <h2>Viss vienā skatā</h2>
+    <div class="sig"></div>
+    <p class="lead">Ritms ir vienkāršs. Tu trenējies pēc plāna, svētdien atsūti atskaiti, pirmdien plāns jau ir pielāgots. Reizi nedēļā mēs sēžamies kopā.</p>
+  </header>
+  <div class="month">
+    <div class="rv">
+      <div class="cal" role="img" aria-label="Mēneša kalendārs: konsultācija katru nedēļu, treniņi 3 reizes nedēļā, atskaite svētdienās, plāna korekcija pirmdienās, testi pirmajā un ceturtajā nedēļā">
+        <span></span><span class="dh">P</span><span class="dh">O</span><span class="dh">T</span><span class="dh">C</span><span class="dh">PK</span><span class="dh">S</span><span class="dh">SV</span>
+        <span class="wk">1. ned.</span>
+        <div class="d"><i class="t-k">Sākuma saruna</i><i class="t-x">Testi</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-a">Atskaite</i></div>
+        <span class="wk">2. ned.</span>
+        <div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-k">Treniņš kopā</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-a">Atskaite</i></div>
+        <span class="wk">3. ned.</span>
+        <div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš B</i><i class="t-k">Galva un ieradumi</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-a">Atskaite</i></div>
+        <span class="wk">4. ned.</span>
+        <div class="d"><i class="t-p">Korekcija</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"></div><div class="d"><i class="t-t">Treniņš A</i></div><div class="d"><i class="t-k">Pārskats</i><i class="t-x">Testi</i></div><div class="d"><i class="t-t">Treniņš B</i></div><div class="d"><i class="t-a">Atskaite</i></div>
+      </div>
+      <div class="legend">
+        <span><i class="t-k"></i>Konsultācija ar mani</span>
+        <span><i class="t-t"></i>Treniņš pēc plāna</span>
+        <span><i class="t-a"></i>Svētdienas atskaite</span>
+        <span><i class="t-p"></i>Plāna korekcija</span>
+        <span><i class="t-x"></i>Testēšana</span>
+      </div>
+    </div>
+    <ul class="week rv">
+      <li><b>Svētdiena</b><div><strong>Atskaite, 2 minūtes</strong><p>Enerģija, miegs, treniņi, uzturs un viens teikums par nedēļu.</p></div></li>
+      <li><b>Pirmdiena</b><div><strong>Plāns pielāgots</strong><p>Izlasu tavu atskaiti un nosūtu, kas šonedēļ mainās un kāpēc.</p></div></li>
+      <li><b>Nedēļā</b><div><strong>Treniņi un konsultācija</strong><p>Tu izpildi plānu. Reizi nedēļā satiekamies klātienē Rīgā vai tiešsaistē.</p></div></li>
+      <li><b>Jebkad</b><div><strong>Jautājumi WhatsApp</strong><p>Ja kaut kas nesanāk vai mainās, raksti. Pielāgojam uzreiz.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"></div>
+
+<!-- 01 CONSULTATIONS -->
+<section class="sec wrap" id="konsultacijas">
+  <div class="split">
+    <header class="sh rv" style="margin-bottom:0">
+      <p class="mono num">01 / 07</p>
+      <h2>Četras konsultācijas mēnesī</h2>
+      <div class="sig"></div>
+      <p class="lead">Katru nedēļu viena saruna. Katrai ir savs uzdevums, lai mēnesis veido pilnu ciklu: saprotam, mācāmies, noturam, izmērām.</p>
+      <span class="me"><img src="../assets/elite/avatar.webp" alt=""><span>Šeit esmu es personīgi</span></span>
+    </header>
+    <div class="photos2 rv">
+      <div><div class="ph"><img src="../assets/par-mani/img/offer-mentor2.webp" alt="Kristers sarunā ar klientu" loading="lazy" style="object-position:55% 45%"></div><p class="cap">Konsultācija ne vienmēr notiek kabinetā</p></div>
+      <div><div class="ph"><img src="../assets/par-mani/img/offer-consult.webp" alt="Konsultāciju telpa Rīgā" loading="lazy"></div><p class="cap">Mana konsultāciju telpa Rīgā</p></div>
+    </div>
+  </div>
+  <div class="k4">
+    <article class="card rv"><b>01</b><h3>Sākuma saruna</h3><p>Mērķi, vēsture un ierobežojumi. Aizpildām tavu profilu un izdarām kustību pārbaudi, lai plāns sākas no tavas realitātes, nevis no šablona.</p><span class="mono">1. nedēļa · 60-90 min</span></article>
+    <article class="card rv"><b>02</b><h3>Treniņš kopā</h3><p>Tehnika galvenajos vingrinājumos un slodzes izjūta. Tu zini, kā izskatās labs atkārtojums un kad pievienot svaru.</p><span class="mono">2. nedēļa · zālē</span></article>
+    <article class="card rv"><b>03</b><h3>Galva un ieradumi</h3><p>Motivācija, stress, miegs un tavs grafiks. Mentālās prasmes, kas notur ritmu brīžos, kad motivācija pazūd.</p><span class="mono">3. nedēļa · 45-60 min</span></article>
+    <article class="card rv"><b>04</b><h3>Pārskats un testi</h3><p>Izmērām progresu, salīdzinām ar sākumu un kopā izlemjam, kur nākamajā mēnesī liekam fokusu.</p><span class="mono">4. nedēļa · 60 min</span></article>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"></div>
+
+<!-- 02 PLAN -->
+<section class="sec wrap" id="plans">
+  <div class="split split--rev">
+    <div class="fan rv" id="fan">
+      <button type="button" data-full="../assets/elite/plan-05.webp" aria-label="Atvērt lapu: Nedēļa"><img src="../assets/elite/plan-05.webp" alt="Plāna lapa: nedēļas sadalījums un 12 nedēļu karte" loading="lazy"></button>
+      <button type="button" data-full="../assets/elite/plan-01.webp" aria-label="Atvērt lapu: Vāks"><img src="../assets/elite/plan-01.webp" alt="Plāna vāks: individuālā programma" loading="lazy"></button>
+      <button type="button" data-full="../assets/elite/plan-06.webp" aria-label="Atvērt lapu: Gym A"><img src="../assets/elite/plan-06.webp" alt="Plāna lapa: treniņš Gym A ar vingrinājumiem" loading="lazy"></button>
+    </div>
+    <header class="sh rv" style="margin-bottom:0">
+      <p class="mono num">02 / 07</p>
+      <h2>Treniņu plāns, kas veidots tev</h2>
+      <div class="sig"></div>
+      <p class="lead">Tavs grafiks, tavs aprīkojums, tavs mērķis. Plāns ir vizuāls un skaidrs, un katru nedēļu es to pielāgoju pēc tavas atskaites.</p>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Treniņi ar sērijām, atkārtojumiem, atpūtu un slodzes skalu</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Video katram vingrinājumam, treniņi arī lietotnē Hevy</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Spēks, kardio un funkcionālie treniņi vienā nedēļā</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>12 nedēļu karte: kur esi tagad un kas sekos</li>
+      </ul>
+      <p class="cap">Plāna paraugs · uzspied uz lapas, lai to apskatītu tuvāk</p>
+    </header>
+  </div>
+  <div class="planrow">
+    <div class="rv"><div class="ph"><img src="../assets/par-mani/img/desk-pdf.webp" alt="Kristers pie datora veido treniņu plānu" loading="lazy" style="object-position:50% 40%"></div><p class="cap">Katrs plāns iet caur manām rokām</p></div>
+    <div class="card log rv">
+      <header><strong>Šīs nedēļas izmaiņas</strong><span>6. nedēļa · v3</span></header>
+      <div class="row"><em class="up">Slodze</em><span>Pietupiens 3×8 → 4×6, jo pēdējās divas nedēļas RPE bija 6-7.</span></div>
+      <div class="row"><em class="chg">Laiks</em><span>Treniņš C saīsināts līdz 40 minūtēm. Šonedēļ tev ir garas darba dienas.</span></div>
+      <div class="row"><em class="add">Ieradums</em><span>10 minūšu pastaiga pēc vakariņām. Miegs atskaitē krities otro nedēļu.</span></div>
+      <div class="row"><em class="up">Tehnika</em><span>Rumānijas vilkme: jauns video ar trim norādēm no mūsu treniņa.</span></div>
+      <p class="cap" style="margin-top:14px">Parauga dati</p>
+    </div>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"></div>
+
+<!-- 03 WEEKLY REPORT -->
+<section class="sec wrap" id="atskaite">
+  <header class="sh rv">
+    <p class="mono num">03 / 07</p>
+    <h2>Iknedēļas atskaite</h2>
+    <div class="sig"></div>
+    <p class="lead">Svētdien divas minūtes. Tu atzīmē, kā gāja, es izlasu un pirmdienas rītā atsūtu korekciju. Tā es <b class="hl">laicīgi pamanu, kad tev nesanāk</b>, nevis uzzinu to pēc mēneša.</p>
+  </header>
+  <div class="rep">
+    <div class="phone rv" aria-label="Atskaites forma telefonā">
+      <div class="phone__in">
+        <p class="mono">Svētdiena · 6. nedēļa</p>
+        <h4>Kā gāja šonedēļ?</h4>
+        <div class="fld"><div class="fld__top"><span>Enerģija</span><b>7 / 10</b></div><div class="bar"><i style="width:70%"></i></div></div>
+        <div class="fld"><div class="fld__top"><span>Miegs vidēji</span><b>6,4 h</b></div><div class="bar"><i style="width:52%"></i></div></div>
+        <div class="fld"><div class="fld__top"><span>Stress</span><b>6 / 10</b></div><div class="bar"><i style="width:60%"></i></div></div>
+        <div class="fld"><div class="fld__top"><span>Treniņi</span><b>3 / 3</b></div><div class="dots"><i class="on">A</i><i class="on">B</i><i class="on">C</i></div></div>
+        <div class="fld"><div class="fld__top"><span>Uzturs pēc plāna</span><b>5 / 7 dienas</b></div><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div></div>
+        <div class="note">Darbā traka nedēļa. Treniņi notika, bet vakaros ēdu vēlu un aizmiegu pēc pusnakts.</div>
+        <div class="send">Nosūtīt Kristeram</div>
+      </div>
+    </div>
+    <div class="reply rv">
+      <span class="me"><img src="../assets/elite/avatar.webp" alt=""><span>Pirmdienas rīts</span></span>
+      <div class="card">
+        <div class="reply__head"><img src="../assets/elite/avatar.webp" alt="Kristers Ansons"><div><strong>Kristers</strong><span>Korekcija · 6. nedēļa</span></div></div>
+        <p>Treniņi visi trīs, pat šādā nedēļā. Tas ir galvenais, un tas ir tavs nopelns.</p>
+        <p>Miegs ir tas, kas tagad bremzē atjaunošanos, tāpēc treniņš C šonedēļ ir īsāks un vakarā pievienojam vienu ieradumu: pēdējā ēdienreize līdz 20:00. Uzraksti trešdien, kā sanāk.</p>
+      </div>
+      <div class="ph"><img src="../assets/par-mani/img/desk-curved.webp" alt="Kristers pie monitora pārskata klientu atskaites" loading="lazy" style="object-position:50% 38%"></div>
+      <p class="cap">Atskaites lasu pats, katru nedēļu</p>
+    </div>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"></div>
+
+<!-- 04 NUTRITION -->
+<section class="sec wrap" id="uzturs">
+  <div class="split">
+    <header class="sh rv" style="margin-bottom:0">
+      <p class="mono num">04 / 07</p>
+      <h2>Uztura vadlīnijas</h2>
+      <div class="sig"></div>
+      <p class="lead">Bez diētas, kas beidzas pēc trim nedēļām. Tavi pieci skaitļi, šķīvja modelis, parauga diena un ēdienreizes no parasta Latvijas veikala.</p>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kalorijas un olbaltumvielas, aprēķinātas tieši tev</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Treniņa dienas ēšanas ritms</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Receptes ar gramiem un makroelementiem</li>
+        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Kā ēst ārpus mājām un neizjaukt nedēļu</li>
+      </ul>
+    </header>
+    <div class="rv"><div class="ph" style="aspect-ratio:4/5"><img src="../assets/par-mani/img/food.webp" alt="Kristers virtuvē gatavo ēdienu" loading="lazy" style="object-position:50% 35%"></div><p class="cap">Gatavoju pats, tāpēc receptes ir reālas</p></div>
+  </div>
+  <div class="nut" style="margin-top:clamp(40px,6vh,64px)">
+    <button type="button" class="pg pg--tall rv" data-full="../assets/elite/plan-10.webp" aria-label="Atvērt lapu: Uzturs, pieci skaitļi"><img src="../assets/elite/plan-10.webp" alt="Plāna lapa: uzturs, pieci skaitļi" loading="lazy"></button>
+    <button type="button" class="pg pg--tall rv" data-full="../assets/elite/plan-11.webp" aria-label="Atvērt lapu: Parauga diena"><img src="../assets/elite/plan-11.webp" alt="Plāna lapa: parauga diena" loading="lazy"></button>
+    <button type="button" class="pg pg--tall rv" data-full="../assets/elite/uzturs-edienreizes.webp" aria-label="Atvērt lapu: Ēdienreizes"><img src="../assets/elite/uzturs-edienreizes.webp" alt="Uztura gids: ēdienreizes un labākais no veikala" loading="lazy"></button>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"></div>
+
+<!-- 05 SUPPORT -->
+<section class="sec wrap" id="atbalsts">
+  <div class="split">
+    <header class="sh rv" style="margin-bottom:0">
+      <p class="mono num">05 / 07</p>
+      <h2>Atbalsts starp konsultācijām</h2>
+      <div class="sig"></div>
+      <p class="lead">Jautājums nepaliek bez atbildes līdz nākamajai sarunai. Raksti vai iesūti balss ziņu, un darba dienās es atbildu 24 stundu laikā.</p>
+      <div class="sup">
+        <div class="card"><strong>Fiziski</strong><p>Aizņemts aprīkojums, komandējums, sāpošs plecs. Atrodam aizstājēju tajā pašā dienā.</p></div>
+        <div class="card"><strong>Mentāli</strong><p>Kad motivācija pazūd vai dzīvē ir smaga nedēļa. Runājam par to, kas tiešām notiek.</p></div>
+      </div>
+    </header>
+    <div class="chat rv" aria-label="Sarakstes piemērs">
+      <div class="chat__top"><img src="../assets/elite/avatar.webp" alt=""><div><strong>Kristers Ansons</strong><span>Ansoneri Elite</span></div></div>
+      <div class="chat__b">
+        <div class="msg msg--you">Zālē aizņemts pietupienu statīvs. Ko darīt?<small>18:42</small></div>
+        <div class="msg msg--me">Šodien bulgāru izklupieni, 3×10 katrai kājai, RPE 8. Stimuls tas pats. Video ir Hevy pie vingrinājuma.<small>18:49</small></div>
+        <div class="msg msg--you">Rīt lidoju uz Viļņu, zāles nebūs.<small>18:51</small></div>
+        <div class="msg msg--me"><div class="voice"><i></i><svg viewBox="0 0 140 22" aria-hidden="true"><g fill="#ff6b1a" opacity=".85"><rect x="0" y="8" width="3" height="6" rx="1.5"/><rect x="6" y="5" width="3" height="12" rx="1.5"/><rect x="12" y="2" width="3" height="18" rx="1.5"/><rect x="18" y="6" width="3" height="10" rx="1.5"/><rect x="24" y="3" width="3" height="16" rx="1.5"/><rect x="30" y="7" width="3" height="8" rx="1.5"/><rect x="36" y="4" width="3" height="14" rx="1.5"/><rect x="42" y="1" width="3" height="20" rx="1.5"/><rect x="48" y="6" width="3" height="10" rx="1.5"/><rect x="54" y="8" width="3" height="6" rx="1.5"/><rect x="60" y="4" width="3" height="14" rx="1.5"/><rect x="66" y="2" width="3" height="18" rx="1.5"/><rect x="72" y="7" width="3" height="8" rx="1.5"/><rect x="78" y="5" width="3" height="12" rx="1.5"/><rect x="84" y="8" width="3" height="6" rx="1.5"/></g><g fill="#f5f3ee" opacity=".3"><rect x="90" y="4" width="3" height="14" rx="1.5"/><rect x="96" y="7" width="3" height="8" rx="1.5"/><rect x="102" y="3" width="3" height="16" rx="1.5"/><rect x="108" y="8" width="3" height="6" rx="1.5"/><rect x="114" y="5" width="3" height="12" rx="1.5"/><rect x="120" y="8" width="3" height="6" rx="1.5"/><rect x="126" y="6" width="3" height="10" rx="1.5"/><rect x="132" y="8" width="3" height="6" rx="1.5"/></g></svg></div><small>0:41 · 18:58</small></div>
+        <div class="msg msg--me">Ieliku Hevy 25 minūšu viesnīcas treniņu ar savu svaru. Svētdien atskaitē atzīmē, kā gāja.<small>18:59</small></div>
+        <div class="msg msg--you">Super, paldies<small>19:02</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"></div>
+
+<!-- 06 TESTS -->
+<section class="sec wrap" id="testesana">
+  <header class="sh rv">
+    <p class="mono num">06 / 07</p>
+    <h2>Testēšana un progress</h2>
+    <div class="sig"></div>
+    <p class="lead">Ko mēra, to var vadīt. Pirmajā nedēļā nosakām tavu sākumpunktu, un ik pēc četrām nedēļām salīdzinām. Tu redzi progresu skaitļos, ne tikai spogulī.</p>
+  </header>
+  <div class="tests">
+    <ul class="tlist rv">
+      <li><div><strong>Kustību pārbaude</strong><p>Mobilitāte, stabilitāte un asimetrijas, ar ko sākam pirmajā sarunā.</p></div></li>
+      <li><div><strong>Spēka testi</strong><p>Aprēķinātais maksimums galvenajos vingrinājumos no tavām darba sērijām.</p></div></li>
+      <li><div><strong>Kardio tests</strong><p>Izturība un pulss: cik ātri tu atjaunojies.</p></div></li>
+      <li><div><strong>Ķermeņa mērījumi un foto</strong><p>Apkārtmēri, svars un foto vienādā gaismā, lai salīdzinājums ir godīgs.</p></div></li>
+      <li><div><strong>Atskaišu tendences</strong><p>Miegs, enerģija un stress nedēļu pa nedēļai. Bieži tieši šeit ir atbilde.</p></div></li>
+    </ul>
+    <div class="chart rv">
+      <div class="card">
+        <header><strong>Pietupiens, aprēķinātais maksimums</strong><span>Parauga dati</span></header>
+        <div class="big"><div><b>+14 kg</b><span>12 nedēļās</span></div><div><b style="color:var(--bone)">3</b><span>testu punkti</span></div></div>
+        <svg viewBox="0 0 420 200" role="img" aria-label="Līnija aug no 70 kg 1. nedēļā līdz 84 kg 12. nedēļā">
+          <defs><linearGradient id="la" x1="0" x2="1"><stop offset="0" stop-color="#c8281c"/><stop offset=".6" stop-color="#ff6b1a"/><stop offset="1" stop-color="#f6ceb4"/></linearGradient><linearGradient id="lf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff6b1a" stop-opacity=".22"/><stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/></linearGradient></defs>
+          <g stroke="rgba(245,243,238,.08)" stroke-width="1"><line x1="30" y1="30" x2="410" y2="30"/><line x1="30" y1="80" x2="410" y2="80"/><line x1="30" y1="130" x2="410" y2="130"/><line x1="30" y1="170" x2="410" y2="170"/></g>
+          <g font-family="IBM Plex Mono,monospace" font-size="10" fill="#8a857e"><text x="0" y="34">85</text><text x="0" y="84">80</text><text x="0" y="134">75</text><text x="0" y="174">71</text><text x="30" y="194">1.</text><text x="160" y="194">4.</text><text x="285" y="194">8.</text><text x="398" y="194">12.</text></g>
+          <path d="M34 180 L68 172 L102 168 L136 158 L170 150 L204 141 L238 134 L272 124 L306 112 L340 100 L374 92 L406 82 L406 180 Z" fill="url(#lf)"/>
+          <path d="M34 180 L68 172 L102 168 L136 158 L170 150 L204 141 L238 134 L272 124 L306 112 L340 100 L374 92 L406 82" fill="none" stroke="url(#la)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+          <g fill="#030303" stroke="#ff6b1a" stroke-width="2.5"><circle cx="34" cy="180" r="5"/><circle cx="170" cy="150" r="5"/><circle cx="306" cy="112" r="5"/></g><circle cx="406" cy="82" r="6" fill="#f5f3ee"/>
+        </svg>
+      </div>
+      <div class="ph"><img src="../assets/par-mani/img/rsu-blazer.webp" alt="Kristers RSU pasākumā" loading="lazy" style="object-position:62% 30%"></div>
+      <p class="cap">Zinātne aiz metodes · RSU jaunais pētnieks, ceļā uz doktorantūru</p>
+    </div>
+  </div>
+</section>
+
+<div class="cut" aria-hidden="true"></div>
+
+<!-- 07 LIBRARY -->
+<section class="sec wrap" id="materiali">
+  <header class="sh rv">
+    <p class="mono num">07 / 07</p>
+    <h2>Uzziņas materiāli, kas paliek tev</h2>
+    <div class="sig"></div>
+    <p class="lead">Viss, ko iemācies, paliek tev arī pēc sadarbības. Mērķis ir, lai ar laiku tu proti vadīt savu formu pats.</p>
+  </header>
+  <div class="lib">
+    <article class="tile rv"><div class="tile__img"><img src="../assets/elite/uzturs-edienreizes.webp" alt="" loading="lazy"></div><div class="tile__b"><p class="mono">Uzturs</p><strong>Uztura gids un receptes</strong><p>Šķīvja modelis, pamatprodukti no veikala un ēdienreizes ar gramiem.</p></div></article>
+    <article class="tile rv"><div class="tile__img"><img src="../assets/elite/dienasgramata.webp" alt="" loading="lazy"></div><div class="tile__b"><p class="mono">Ieradumi</p><strong>Ieradumu dienasgrāmata</strong><p>8 nedēļas, trīs ieradumi dienā. Telefonā vai izdrukāta uz ledusskapja.</p></div></article>
+    <article class="tile rv"><div class="tile__art" aria-hidden="true"><span>1-10</span></div><div class="tile__b"><p class="mono">Ārpus mājām</p><strong>Tavu restorānu ceļvedis</strong><p>Tavas iecienītās vietas, katrs ēdiens novērtēts pēc tava mērķa.</p></div></article>
+    <article class="tile rv"><div class="tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></div><div class="tile__b"><p class="mono">Tehnika</p><strong>Vingrinājumu video</strong><p>Katram vingrinājumam īss video un galvenās norādes, plus iesildīšanās un atsildīšanās.</p></div></article>
+    <article class="tile rv"><div class="tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div><div class="tile__b"><p class="mono">Atjaunošanās</p><strong>Miegs un atjaunošanās</strong><p>Vakara rutīna, pirts un aukstums, un kā plānot vieglas nedēļas.</p></div></article>
+    <article class="tile rv"><div class="tile__art" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></div><div class="tile__b"><p class="mono">Galva</p><strong>Mentālās prasmes</strong><p>Mērķu izvirzīšana, fokuss un ko darīt, kad motivācija pazūd.</p></div></article>
+  </div>
+</section>
+
+<!-- CLOSE -->
+<section class="close">
+  <div class="wrap rv">
+    <div class="lock"><span class="lock__first">Kristers</span><span class="lock__name">Ansons<span class="sq"></span></span><span class="lock__line"></span></div>
+    <p class="quote">Ansoneri principi - uzzīmēti laboratorijā, pārbaudīti laukumā</p>
+    <span class="mono">Ansoneri Elite · 300 € mēnesī · 4 konsultācijas</span>
+    <a class="back" href="../#mentor">Uz ansoneri.com</a>
+  </div>
+</section>
+
+<dialog id="lb"><form method="dialog"><button aria-label="Aizvērt">×</button></form><img alt=""></dialog>
+
+<script>
+(() => {
+  const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" }) : null;
+  document.querySelectorAll(".rv,.cut,.sh").forEach((el) => io ? io.observe(el) : el.classList.add("in"));
+  const lb = document.getElementById("lb"), img = lb.querySelector("img");
+  document.querySelectorAll("[data-full]").forEach((b) => b.addEventListener("click", () => {
+    img.src = b.dataset.full; img.alt = b.querySelector("img").alt;
+    if (lb.showModal) lb.showModal(); else window.open(b.dataset.full, "_blank");
+  }));
+  lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+})();
+</script>
+</body>
+</html>
