@@ -2,347 +2,221 @@
 <html lang="lv">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Ansoneri Elite - personalizēts koučings</title>
-<meta name="description" content="Ansoneri Elite: personalizēts koučings ar 4 konsultācijām mēnesī, iknedēļas atskaiti, plānu, kas mainās līdz ar tevi, uztura vadlīnijām un atbalstu starp sarunām.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#030303">
+<meta name="description" content="Ansoneri Elite: plāns, kas veidots tieši tev, četras konsultācijas mēnesī un iknedēļas atskaite. 300 € mēnesī.">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../assets/elite/hero-b1.webp" as="image">
+<link rel="stylesheet" href="../assets/ds/ansoneri.css">
 <style>
-@font-face{font-family:Oswald;font-weight:200 700;font-display:swap;src:url(../assets/par-mani/fonts/oswald-var.woff2) format('woff2')}
-@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(../assets/par-mani/fonts/manrope-var.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:300;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-300.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:400;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-400.woff2) format('woff2')}
-@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:swap;src:url(../assets/par-mani/fonts/plexmono-500.woff2) format('woff2')}
-@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(../assets/par-mani/fonts/fraunces-italic.woff2) format('woff2')}
-@font-face{font-family:'Anton LV';font-display:swap;src:url(../assets/par-mani/fonts/anton-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
-@font-face{font-family:'Anton LV';font-display:swap;src:url(../assets/par-mani/fonts/anton-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+1E00-1EFF}
-
-:root{
-  --ink:#030303;--ink-2:#0c0a09;--card:#121010;--bone:#f5f3ee;--bone-2:#c9c4bc;--bone-3:#8a857e;--paper:#efe9e1;
-  --text-on-bone:#3a3530;--mute-on-bone:#7a736b;
-  --orange:#ff6b1a;--red:#c8281c;--ox:#5a120c;--peach:#f6ceb4;
-  --sig:linear-gradient(90deg,#5a120c 0%,#c8281c 30%,#ff6b1a 62%,#f6ceb4 84%,#f5f3ee 100%);
-  --hl:linear-gradient(90deg,#c8281c,#e4432a 40%,#ff6b1a 75%,#ffb684);
-  --f-d:Oswald,"Arial Narrow",sans-serif;--f-b:Manrope,system-ui,sans-serif;--f-m:"IBM Plex Mono",ui-monospace,monospace;--f-s:"Anton LV",Impact,sans-serif;
-  --gut:clamp(20px,5vw,72px);--max:1240px;
-  --grain:url(../assets/par-mani/img/grain-film.png);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
-body{background:var(--ink);color:var(--bone);font-family:var(--f-b);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-.grain{position:relative;isolation:isolate}
-.grain::before{content:"";position:absolute;inset:0;background:var(--grain) 0 0/128px repeat;opacity:.55;mix-blend-mode:screen;pointer-events:none;z-index:-1}
-.wrap{width:min(var(--max),100% - 2*var(--gut));margin-inline:auto}
-.mono{font-family:var(--f-m);font-size:11px;letter-spacing:.24em;text-transform:uppercase}
-.hl{background:var(--hl);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:700}
-.lite .hl{background:linear-gradient(90deg,#8d160c,#c8281c 45%,#e4561c);-webkit-background-clip:text;background-clip:text}
+/* Elite page. Everything shared comes from the Ansoneri design system (assets/ds/ansoneri.css, 15 Dec 2026). Only page layout lives here. */
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--ink);color:var(--bone);overflow-x:hidden}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
+.sec{padding:var(--section-space) 0}
+.h2{font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:clamp(40px,5.6vw,84px);line-height:1.1;letter-spacing:.005em;margin:14px 0 22px}
+.lite .h2{color:var(--ink-on-bone)}
+.mono--o{color:var(--orange)}
+.mono--m{color:var(--bone-3)}
+.ico{flex:0 0 auto;width:56px;height:56px;border-radius:12px;overflow:hidden;background:#000;box-shadow:var(--edge)}
+.ico img{width:100%;height:100%;object-fit:cover}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s linear,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s linear,transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
-
-/* buttons */
-.cta{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;height:56px;padding:0 30px;border-radius:10px;background:var(--ink);color:var(--bone);font-family:var(--f-m);font-size:12px;letter-spacing:.24em;text-transform:uppercase;isolation:isolate}
-.cta::before{content:"";position:absolute;inset:-1.5px;border-radius:11px;background:linear-gradient(110deg,#5a120c,#c8281c 30%,#ff6b1a 60%,#f6ceb4);z-index:-2}
-.cta::after{content:"";position:absolute;inset:0;border-radius:10px;background:var(--ink);z-index:-1}
-.cta--halo{box-shadow:0 0 50px -10px rgba(255,107,26,.55)}
-.cta svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6}
-.cta--ghost::before{background:rgba(245,243,238,.28)}
-.lnk{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
-.lnk svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.sig.draw{transform:scaleX(0);transform-origin:left;transition:transform 1.2s linear}
+.sig.draw.in{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){.rv,.sig.draw{opacity:1;transform:none;transition:none}}
 
 /* top bar */
-.bar{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px var(--gut);transition:background .3s linear,backdrop-filter .3s}
-.bar.on{background:rgba(3,3,3,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
-.bar__home{display:flex;align-items:baseline;gap:10px}
-.bar__home b{font-family:var(--f-s);font-weight:400;font-size:24px;letter-spacing:.01em;transform:scaleX(1.17);transform-origin:0 0;display:inline-block;margin-right:6px}
-.bar__home b i{display:inline-block;width:.16em;height:.18em;background:var(--orange);margin-left:.05em}
-.bar__home span{font-family:var(--f-m);font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--bone-3)}
-.bar .cta{height:42px;padding:0 18px;font-size:10.5px}
+.bar{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;height:72px;padding:0 var(--gutter);transition:background .4s linear}
+.bar.on{background:rgba(3,3,3,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.bar .nav__brand{color:var(--bone)}
 
-/* lockup */
-.kl{--s:120px;display:inline-flex;flex-direction:column;align-items:flex-start;line-height:1}
-.kl__f{font-family:var(--f-m);font-weight:300;font-size:max(calc(var(--s)*.2),9px);letter-spacing:.42em;margin-left:calc(var(--s)*.12);margin-bottom:calc(var(--s)*.14);color:#ff8a45;text-transform:uppercase}
-.kl__l{font-family:var(--f-s);font-weight:400;font-size:var(--s);line-height:.86;text-transform:uppercase;transform:scaleX(1.17);transform-origin:0 0;white-space:nowrap}
-.kl__l i{display:inline-block;width:.105em;height:.122em;margin-left:.045em;background:var(--orange)}
-.sigline{display:block;height:2px;background:var(--sig);border-radius:2px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:url("../assets/ds/assets/Texture/grain-film.png") 0 0/128px repeat,radial-gradient(60% 60% at 74% 48%,#1a0c08 0%,#070505 60%,var(--ink) 100%)}
+.hero__fig{position:absolute;z-index:1;top:0;bottom:0;right:max(0px,calc(50vw - 780px));width:min(56vw,calc(100svh*.8));margin:0}
+.hero__fig img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;-webkit-mask-image:radial-gradient(85% 75% at 58% 45%,#000 55%,transparent 100%);mask-image:radial-gradient(85% 75% at 58% 45%,#000 55%,transparent 100%)}
+.hero__in{position:relative;z-index:2;padding:120px 0 90px;max-width:620px}
+.hero h1{font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:clamp(72px,9.6vw,156px);line-height:1;letter-spacing:.005em;margin:18px 0 26px}
+.hero h1 span{display:block}
+.hero .sig--hero{margin:0 0 30px}
+.hero .lead{max-width:500px}
+.hero__act{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:34px}
+.hero__fact{margin-top:18px}
 
-/* ===== HERO ===== */
-.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:radial-gradient(70% 60% at 72% 46%,#1c0d08 0%,#070505 60%,var(--ink) 100%)}
-.hero__fig{position:absolute;top:0;bottom:0;right:max(0px,calc(50vw - 760px));width:min(58vw,calc(100svh*.8));z-index:0}
-.hero__fig img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26%,#000 88%,transparent 100%),linear-gradient(0deg,transparent 0,#000 22%);mask-image:linear-gradient(90deg,transparent 0,#000 26%,#000 88%,transparent 100%),linear-gradient(0deg,transparent 0,#000 22%);-webkit-mask-composite:source-in;mask-composite:intersect}
-.hero__in{position:relative;z-index:2;padding:110px 0 80px}
-.hero .kl{--s:clamp(84px,10.5vw,164px)}
-.hero .sigline{width:calc(var(--s,10.5vw)*0);margin:26px 0 30px}
-.hero__line{width:min(430px,62vw);margin:28px 0 30px}
-.hero__lead{max-width:470px;font-size:clamp(17px,1.35vw,20px);line-height:1.6;color:var(--bone-2)}
-.hero__lead b{color:var(--bone)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 34px}
-.chip{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:999px;border:1px solid rgba(245,243,238,.16);background:rgba(18,16,16,.6);font-family:var(--f-m);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--bone)}
-.chip i{width:6px;height:6px;border-radius:50%;background:var(--orange);box-shadow:0 0 10px var(--orange)}
-.chip--price{border-color:rgba(255,107,26,.5);color:#ffb684}
-.acts{display:flex;flex-wrap:wrap;align-items:center;gap:22px 28px}
-.hero__scroll{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:2;color:var(--bone-3)}
+/* what is inside */
+.head{max-width:760px;margin-bottom:clamp(40px,5vw,64px)}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pn{position:relative;display:flex;flex-direction:column;padding:26px 26px 24px;border-radius:var(--radius-card);background:linear-gradient(180deg,rgba(245,243,238,.05),rgba(245,243,238,.025));box-shadow:var(--edge),var(--lift);overflow:hidden}
+.pn--wide{grid-column:span 2}
+.pn--tall{grid-row:span 2}
+.pn__top{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.pn h3{font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:clamp(24px,2.1vw,30px);line-height:1.12;margin:0 0 10px}
+.pn p{margin:0;font-size:15.5px;line-height:1.55;color:var(--bone-2);max-width:440px}
+.pn__vis{margin-top:auto;padding-top:24px}
 
-/* ===== SECTION HEADS ===== */
-.sec{position:relative;padding:clamp(80px,10vw,140px) 0}
-.head{display:grid;gap:18px;margin-bottom:clamp(40px,5vw,64px)}
-.head .mono{color:#ff8a45}
-.disp{font-family:var(--f-d);font-weight:700;text-transform:uppercase;font-size:clamp(40px,5.6vw,84px);line-height:1.04;letter-spacing:.005em}
-.disp .o{background:var(--hl);-webkit-background-clip:text;background-clip:text;color:transparent}
-.head p{max-width:560px;font-size:clamp(16px,1.25vw,19px);color:var(--bone-2)}
-.lite{background:var(--paper);color:#0d0b0a}
-.lite .head p{color:var(--text-on-bone)}
-.lite .head .mono{color:var(--red)}
-.lite .disp .o{background:linear-gradient(90deg,#5a120c,#c8281c 45%,#ff6b1a);-webkit-background-clip:text;background-clip:text}
-.lite.grain::before{mix-blend-mode:multiply;opacity:.35}
+.cons{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.four{list-style:none;margin:20px 0 0;padding:0;display:grid}
+.four li{display:grid;grid-template-columns:44px 1fr;align-items:baseline;gap:8px;padding:12px 0;border-top:1px solid rgba(245,243,238,.1)}
+.four b{font-family:var(--font-surname);font-weight:400;font-size:24px;line-height:1;background:var(--sig-v);-webkit-background-clip:text;background-clip:text;color:transparent}
+.four span{font-weight:700;font-size:15px}
+.four small{display:block;font-weight:500;font-size:13.5px;color:var(--bone-3);margin-top:2px}
+.cons .ph{min-height:260px}
+.cons .ph img{filter:saturate(.75) brightness(.82) contrast(1.05);object-position:50% 35%}
 
-/* ===== BENTO (product windows) ===== */
-.bento{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(300px,auto);gap:16px}
-.win{position:relative;overflow:hidden;border-radius:18px;background:linear-gradient(165deg,#191513 0%,#0e0c0b 60%,#0a0908 100%);border:1px solid rgba(245,243,238,.08);padding:28px 28px 26px;display:flex;flex-direction:column;isolation:isolate}
-.win::before{content:"";position:absolute;inset:0;background:var(--grain) 0 0/128px repeat;opacity:.5;mix-blend-mode:screen;z-index:-1;pointer-events:none}
-.win::after{content:"";position:absolute;left:10%;right:10%;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,107,26,.8),transparent);opacity:.7}
-.win__glow{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(200,40,28,.28),transparent);right:-20%;top:-30%;z-index:-1}
-.win__n{font-family:var(--f-m);font-size:11px;letter-spacing:.2em;color:#ff8a45}
-.win h3{font-family:var(--f-d);font-weight:700;text-transform:uppercase;font-size:clamp(22px,1.9vw,28px);line-height:1.12;margin:10px 0 10px}
-.win p{font-size:15px;line-height:1.55;color:var(--bone-2);max-width:420px}
-.win__vis{margin-top:auto;padding-top:22px;position:relative}
-.win--wide{grid-column:span 2}
-.win--tall{grid-row:span 2}
+.pn--tall .pn__vis{flex:1;display:flex;flex-direction:column}
+.plan{position:relative;min-height:340px;flex:1}
+.plan img{position:absolute;width:62%;border-radius:10px;box-shadow:0 30px 60px -18px rgba(0,0,0,.85)}
+.plan img:nth-child(1){left:2%;top:2%;transform:rotate(-6deg)}
+.plan img:nth-child(2){right:2%;top:20%;transform:rotate(5deg)}
+.chg{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px}
+.chg li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--bone-2)}
+.chg li::before{content:"";width:6px;height:6px;background:var(--orange);flex:0 0 auto}
+.chg b{color:var(--bone);font-weight:700}
 
-/* consultations tile */
-.w-cons{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
-.w-cons__ph{border-radius:12px;overflow:hidden;min-height:220px;position:relative}
-.w-cons__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 35%;filter:grayscale(1) contrast(1.12) brightness(.92)}
-.w-cons__ph span{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:8px;padding:5px 12px 5px 5px;border-radius:999px;background:rgba(3,3,3,.75);font-family:var(--f-m);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase}
-.w-cons__ph span img{width:26px;height:26px;border-radius:50%;filter:none}
-.four{display:grid;gap:8px;margin-top:18px}
-.four li{list-style:none;display:grid;grid-template-columns:34px 1fr;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;background:rgba(245,243,238,.04);border:1px solid rgba(245,243,238,.06)}
-.four b{font-family:var(--f-s);font-weight:400;font-size:20px;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 60%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
-.four span{font-size:14px;font-weight:600;color:var(--bone)}
-.four small{display:block;font-weight:400;font-size:12.5px;color:var(--bone-3)}
+.rep{display:grid;gap:12px}
+.rep .r{display:grid;grid-template-columns:84px 1fr 44px;align-items:center;gap:12px;font-size:13.5px;color:var(--bone-2)}
+.rep .r i{height:5px;border-radius:3px;background:rgba(245,243,238,.08);overflow:hidden}
+.rep .r i::before{content:"";display:block;height:100%;width:var(--w);border-radius:3px;background:var(--signature)}
+.rep .r b{text-align:right;color:var(--bone);font-size:13.5px}
 
-/* plan tile */
-.w-plan{position:relative;height:100%;min-height:320px}
-.w-plan img{position:absolute;width:62%;border-radius:8px;box-shadow:0 30px 60px -18px rgba(0,0,0,.8)}
-.w-plan img:nth-child(1){left:2%;top:4%;transform:rotate(-6deg)}
-.w-plan img:nth-child(2){right:2%;top:22%;transform:rotate(5deg)}
-.w-plan__tag{position:absolute;left:0;bottom:0;display:flex;flex-direction:column;gap:6px}
-.w-plan__tag span{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:6px;background:rgba(3,3,3,.82);border:1px solid rgba(245,243,238,.1);font-size:12px;color:var(--bone-2)}
-.w-plan__tag em{font-style:normal;font-family:var(--f-m);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;padding:3px 6px;border-radius:3px;background:linear-gradient(90deg,#c8281c,#ff6b1a);color:#fff}
+.nut{position:relative;height:200px;border-radius:var(--radius-inner);overflow:hidden}
+.nut img{width:100%;object-fit:cover;object-position:50% 0}
+.nut::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#0f0e0c)}
 
-/* report tile */
-.w-rep{display:grid;gap:10px}
-.w-rep .r{display:grid;grid-template-columns:96px 1fr 40px;align-items:center;gap:10px;font-size:12.5px;color:var(--bone-2)}
-.w-rep .r i{height:6px;border-radius:3px;background:rgba(245,243,238,.08);overflow:hidden}
-.w-rep .r i::before{content:"";display:block;height:100%;width:var(--w);background:linear-gradient(90deg,#c8281c,#ff6b1a,#f6ceb4);border-radius:3px}
-.w-rep .r b{text-align:right;color:var(--bone);font-size:12.5px}
-.w-rep .send{margin-top:6px;font-family:var(--f-m);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:#ff8a45}
+.chat{display:flex;flex-direction:column;gap:8px}
+.chat .m{max-width:86%;padding:10px 13px 8px;border-radius:14px;font-size:14px;line-height:1.4}
+.chat .y{align-self:flex-start;background:#1d1916;border-bottom-left-radius:4px}
+.chat .k{align-self:flex-end;background:linear-gradient(135deg,var(--oxblood),#8d1f14);border-bottom-right-radius:4px}
+.chat small{display:block;text-align:right;font-size:10.5px;color:rgba(245,243,238,.45);margin-top:3px}
 
-/* nutrition tile */
-.w-nut{border-radius:10px;overflow:hidden;height:190px;position:relative}
-.w-nut img{width:100%;height:auto;object-fit:cover;object-position:50% 0}
-.w-nut::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#0e0c0b)}
+.prog b{display:block;font-family:var(--font-surname);font-weight:400;font-size:52px;line-height:1;background:var(--sig-v);-webkit-background-clip:text;background-clip:text;color:transparent}
+.prog svg{display:block;width:100%;height:auto;margin-top:10px}
 
-/* chat tile */
-.w-chat{display:flex;flex-direction:column;gap:8px}
-.w-chat .m{max-width:86%;padding:9px 12px 7px;border-radius:13px;font-size:13px;line-height:1.4}
-.w-chat .y{align-self:flex-start;background:#221c19;border-bottom-left-radius:4px}
-.w-chat .k{align-self:flex-end;background:linear-gradient(135deg,#5a120c,#8d1f14);border-bottom-right-radius:4px}
-.w-chat small{display:block;text-align:right;font-size:9.5px;color:rgba(245,243,238,.45);margin-top:2px}
+.keep{list-style:none;margin:0;padding:0;display:grid}
+.keep li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid rgba(245,243,238,.1);font-weight:700;font-size:14.5px}
+.keep li span{color:var(--bone-3)}
 
-/* progress tile */
-.w-prog svg{width:100%;height:auto;display:block}
-.w-prog .big{display:flex;gap:24px;margin-bottom:6px}
-.w-prog .big b{font-family:var(--f-s);font-weight:400;font-size:40px;line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 60%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
-.w-prog .big span{display:block;font-family:var(--f-m);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--bone-3)}
+/* first month (lite) */
+.lite{position:relative}
+.month{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,80px);align-items:start}
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:24px 0;border-top:1px solid var(--rule-bone)}
+.rows li:last-child{border-bottom:1px solid var(--rule-bone)}
+.rows .ico{width:64px;height:64px;box-shadow:none}
+.rows h3{font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:clamp(22px,2vw,28px);line-height:1.12;margin:4px 0 8px;color:var(--ink-on-bone)}
+.rows p{margin:0;font-size:16px;line-height:1.55;color:var(--text-on-bone)}
+.week{position:sticky;top:100px;padding:30px 30px 26px;border-radius:var(--radius-panel);background:url("../assets/ds/assets/Texture/grain-film.png") 0 0/128px repeat,var(--ink);color:var(--bone);box-shadow:var(--lift)}
+.week .mono{color:var(--orange)}
+.week h3{font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:28px;line-height:1.12;margin:10px 0 18px}
+.week dl{margin:0;display:grid}
+.week dl div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-top:1px solid rgba(245,243,238,.1)}
+.week dt{font-weight:800;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--orange);padding-top:2px}
+.week dd{margin:0;font-size:15px;line-height:1.5;color:var(--bone-2)}
+.week dd b{display:block;color:var(--bone);font-family:var(--font-display);font-weight:700;text-transform:uppercase;font-size:17px;margin-bottom:2px}
 
-.keep{list-style:none;margin-top:auto;padding-top:22px;display:grid;gap:8px}
-.keep li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 14px;border-radius:10px;background:rgba(245,243,238,.04);border:1px solid rgba(245,243,238,.06)}
-.keep b{font-size:14px;font-weight:600}
-.keep span{font-family:var(--f-m);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--bone-3);text-align:right}
-.extras{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:22px;padding:18px 22px;border-radius:14px;border:1px dashed rgba(245,243,238,.16)}
-.extras .mono{color:#ff8a45;margin-right:6px}
-.extras span{font-size:14px;color:var(--bone-2)}
-.extras span+span::before{content:"·";margin-right:14px;color:var(--bone-3)}
+/* compare */
+.cmp__note{max-width:760px;margin:6px auto 0;text-align:center;font-size:13.5px;line-height:1.55;color:var(--bone-3)}
+.cmp__note a{color:var(--bone-2);text-decoration:underline;text-underline-offset:3px}
 
-/* ===== TRANSITION BANDS ===== */
-.band{height:clamp(160px,30vh,320px);background-size:100% 100%;background-repeat:no-repeat;position:relative}
-.band--d2p{background-image:url(../assets/par-mani/img/band-d2p.webp)}
-.band--p2d{background-image:url(../assets/par-mani/img/band-p2d.webp)}
-.band::after{content:"";position:absolute;left:var(--gut);right:var(--gut);top:50%;height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
-.band.in::after{transform:scaleX(1)}
+/* coach */
+.coach{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,96px);align-items:center}
+.coach .ph{aspect-ratio:4/5}
+.coach .ph img{object-position:50% 25%;filter:saturate(.8) brightness(.9)}
+.coach .kl{--ka-size:clamp(64px,7vw,104px)}
+.coach .sig{width:min(380px,80%);margin:24px 0 26px}
+.coach .lead{max-width:560px}
+.coach .stats{margin:30px 0 34px}
+.quote{position:relative;padding:24px 26px;border-radius:var(--radius-panel);background:rgba(245,243,238,.03);box-shadow:inset 0 0 0 1px rgba(255,107,26,.35)}
+.quote p{margin:10px 0 14px;font-size:17px;line-height:1.55;color:var(--bone-2)}
+.quote .who{display:flex;align-items:center;gap:12px;font-weight:700;font-size:14px}
+.quote .who i{width:40px;height:40px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(245,243,238,.25)}
 
-/* ===== PATH ===== */
-.path{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:w}
-.path::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:linear-gradient(90deg,#5a120c,#c8281c 35%,#ff6b1a 70%,rgba(255,107,26,.15));transform:scaleX(var(--p,0));transform-origin:left;transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
-.path.in::before{--p:1}
-.step{position:relative;padding-top:64px}
-.step__dot{position:absolute;top:14px;left:0;width:28px;height:28px;border-radius:50%;background:var(--paper);border:2px solid var(--red);display:grid;place-items:center}
-.step__dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--orange)}
-.step .mono{color:var(--red);font-size:10.5px}
-.step h3{font-family:var(--f-d);font-weight:700;text-transform:uppercase;font-size:clamp(21px,1.8vw,26px);line-height:1.15;margin:8px 0 10px;color:#0d0b0a}
-.step p{font-size:15px;color:var(--text-on-bone)}
-.step__me{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-family:var(--f-m);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute-on-bone)}
-.step__me img{width:24px;height:24px;border-radius:50%}
-.rhythm{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(50px,6vw,80px);border-radius:16px;overflow:hidden;background:#0d0b0a;color:var(--bone)}
-.rhythm div{padding:22px 24px;position:relative}
-.rhythm div+div{border-left:1px solid rgba(245,243,238,.08)}
-.rhythm .mono{color:#ff8a45;font-size:10px}
-.rhythm b{display:block;font-family:var(--f-d);text-transform:uppercase;font-size:19px;margin:6px 0 4px}
-.rhythm span{font-size:13.5px;color:var(--bone-2);line-height:1.5;display:block}
+/* offer */
+.offer{display:grid;justify-items:center;text-align:center}
+.offer .oc{width:min(460px,100%);text-align:left;margin-top:clamp(36px,5vw,56px)}
+.offer .oc__img{aspect-ratio:16/9}
+.offer .others{margin:30px 0 0;font-size:15px;color:var(--bone-2)}
+.offer .others a{color:var(--bone);text-decoration:underline;text-underline-offset:3px}
+.motto{margin:clamp(70px,9vw,120px) auto 0;font-family:var(--font-quote);font-style:italic;font-weight:300;font-size:clamp(20px,2.2vw,30px);line-height:1.4;color:var(--bone-2);text-align:center;max-width:820px}
+footer.foot{color:var(--bone-3)}
+footer .kl{--ka-size:clamp(56px,7vw,88px)}
+footer .foot__lock .sig{margin:22px 0 0}
 
-/* ===== COMPARE ===== */
-.cmp{margin-top:clamp(70px,8vw,110px)}
-.cmp__t{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.1fr;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -40px rgba(60,20,10,.35)}
-.cmp__t>div{padding:16px 20px;border-top:1px solid rgba(13,11,10,.07);font-size:14.5px;display:flex;align-items:center;color:var(--text-on-bone)}
-.cmp__t>.h{border-top:0;font-family:var(--f-m);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute-on-bone);padding-top:22px;padding-bottom:18px;align-items:flex-end}
-.cmp__t>.e{background:#0d0b0a;color:var(--bone);justify-content:center;font-weight:700;border-top-color:rgba(245,243,238,.07)}
-.cmp__t>.h.e{color:#ffb684;font-size:11px;position:relative}
-.cmp__t>.v{justify-content:center;text-align:center}
-.cmp__t .y{width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,#c8281c,#ff6b1a);display:grid;place-items:center}
-.cmp__t .y svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:3}
-.cmp__t .n{width:14px;height:2px;background:rgba(13,11,10,.2)}
-.cmp__t .t{font-size:13px;font-weight:600}
-
-/* ===== COACH + PROOF ===== */
-.coach{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(36px,5vw,80px);align-items:center}
-.coach__ph{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5}
-.coach__ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
-.coach__ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(3,3,3,.85) 92%,#030303)}
-.coach__ph .kl{position:absolute;left:24px;bottom:24px;z-index:2;--s:54px}
-.coach h2{margin-bottom:18px}
-.coach p.lead{font-size:clamp(16px,1.25vw,19px);color:var(--bone-2);max-width:540px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:34px 0 34px}
-.stats div{padding:18px 14px 0 0;border-top:1px solid rgba(245,243,238,.14)}
-.stats b{display:block;font-family:var(--f-s);font-weight:400;font-size:clamp(34px,3.4vw,52px);line-height:1;background:linear-gradient(180deg,#f6ceb4,#ff6b1a 55%,#c8281c);-webkit-background-clip:text;background-clip:text;color:transparent}
-.stats span{display:block;font-family:var(--f-m);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--bone-3);margin-top:10px}
-.quote{position:relative;padding:26px 28px 24px 28px;border-radius:16px;background:linear-gradient(160deg,#171311,#0c0a09);border:1px dashed rgba(255,107,26,.45)}
-.quote::before{content:"\201C";position:absolute;right:20px;top:-6px;font-family:Fraunces,serif;font-style:italic;font-size:110px;line-height:1;color:rgba(255,107,26,.25)}
-.quote p{font-size:16px;line-height:1.6;color:var(--bone-2);font-style:italic}
-.quote .who{display:flex;align-items:center;gap:12px;margin-top:16px}
-.quote .who i{width:40px;height:40px;border-radius:50%;background:rgba(245,243,238,.08);border:1px dashed rgba(245,243,238,.25)}
-.quote .who b{display:block;font-size:14px}
-.quote .who span{font-family:var(--f-m);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--bone-3)}
-.quote__flag{position:absolute;left:28px;top:-11px;padding:3px 10px;border-radius:999px;background:var(--orange);color:#160603;font-family:var(--f-m);font-size:9px;letter-spacing:.16em;text-transform:uppercase}
-
-/* ===== OFFER WINDOW ===== */
-.offer{position:relative;padding:clamp(90px,11vw,160px) 0 clamp(70px,8vw,110px);overflow:hidden}
-.offer__mist{position:absolute;left:50%;top:44%;width:min(1100px,140vw);aspect-ratio:1.4;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(200,40,28,.32),rgba(90,18,12,.18) 55%,transparent);pointer-events:none}
-.card{position:relative;width:min(640px,100%);margin:0 auto;border-radius:22px;padding:clamp(30px,4vw,48px);background:linear-gradient(170deg,#1b1513 0%,#0f0c0b 55%,#0b0909 100%);box-shadow:inset 0 0 0 1.5px rgba(255,107,26,.55),0 50px 100px -40px rgba(0,0,0,.9);text-align:center;isolation:isolate;overflow:hidden}
-.card::before{content:"";position:absolute;inset:0;background:var(--grain) 0 0/128px repeat;opacity:.5;mix-blend-mode:screen;z-index:-1}
-.card__badge{display:inline-block;padding:6px 14px;border-radius:999px;background:linear-gradient(90deg,#c8281c,#ff6b1a);font-family:var(--f-m);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#fff}
-.card .mono{display:block;margin-top:22px;color:var(--bone-3);letter-spacing:.42em}
-.card h2{font-family:var(--f-d);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:clamp(26px,2.6vw,34px);margin-top:10px}
-.price{display:flex;justify-content:center;align-items:flex-start;gap:6px;margin:18px 0 0}
-.price b{font-family:var(--f-s);font-weight:400;font-size:clamp(96px,11vw,140px);line-height:.9;background:linear-gradient(180deg,#fff 10%,#ffb684 50%,#ff6b1a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.price i{font-style:normal;font-family:var(--f-s);font-size:clamp(36px,4vw,52px);line-height:1;color:#ffb684}
-.per{font-family:var(--f-m);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--bone-2);margin-top:10px}
-.card__hook{max-width:440px;margin:22px auto 0;font-size:17px;line-height:1.6;color:var(--bone)}
-.feats{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;text-align:left;margin:28px 0 32px;padding-top:26px;border-top:1px solid rgba(245,243,238,.1)}
-.feats li{position:relative;padding-left:26px;font-size:14.5px;line-height:1.45;color:var(--bone-2)}
-.feats li svg{position:absolute;left:0;top:2px;width:16px;height:16px;stroke:var(--orange);fill:none;stroke-width:2.2}
-.card .cta{width:100%}
-.card__alt{display:inline-block;margin-top:16px;font-size:14px;color:var(--bone-3);text-decoration:underline;text-underline-offset:4px}
-.motto{margin-top:clamp(60px,7vw,90px);text-align:center;font-family:Fraunces,serif;font-style:italic;font-weight:300;font-size:clamp(20px,2.2vw,30px);color:var(--bone-2)}
-
-footer{padding:50px 0 60px;text-align:center}
-footer .kl{--s:44px}
-footer .sigline{width:200px;margin:18px auto}
-footer p{font-family:var(--f-m);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--bone-3)}
-
-/* ===== RESPONSIVE ===== */
 @media (max-width:1080px){
   .bento{grid-template-columns:1fr 1fr}
-  .win--tall{grid-row:span 1}
-  .w-plan{min-height:300px}
+  .pn--tall{grid-row:span 1}
+  .month{grid-template-columns:1fr}
+  .week{position:static}
   .coach{grid-template-columns:1fr}
-  .coach__ph{max-width:520px;aspect-ratio:4/4.4}
+  .coach .ph{max-width:520px}
 }
 @media (max-width:900px){
   .hero{align-items:flex-end}
-  .hero__fig{left:0;right:0;width:100%;height:62svh;bottom:auto}
-  .hero__fig img{object-position:55% 20%;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 42%);mask-image:linear-gradient(0deg,transparent 0,#000 42%)}
-  .hero__in{padding:calc(62svh - 64px) 0 56px}
-  .hide-s{display:none}
-  .hero .kl{--s:clamp(70px,22vw,120px)}
-  .hero__scroll{display:none}
-  .path{grid-template-columns:1fr;gap:6px;padding-left:46px}
-  .path::before{left:13px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,#5a120c,#c8281c 35%,#ff6b1a 70%,rgba(255,107,26,.15));transform:scaleY(var(--p,0));transform-origin:top}
-  .step{padding:0 0 26px}
-  .step__dot{left:-46px;top:0}
-  .rhythm{grid-template-columns:1fr 1fr}
-  .rhythm div:nth-child(3){border-left:0}
-  .rhythm div:nth-child(n+3){border-top:1px solid rgba(245,243,238,.08)}
+  .hero__fig{left:0;right:0;width:100%;height:60svh;bottom:auto}
+  .hero__fig img{object-position:55% 20%;-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 40%);mask-image:linear-gradient(0deg,transparent 0,#000 40%)}
+  .hero__in{padding:calc(60svh - 70px) 0 56px}
+  .hero h1{font-size:clamp(64px,19vw,120px);margin:12px 0 20px}
 }
 @media (max-width:720px){
-  body{font-size:16px}
-  .bar__home span{display:none}
-  .bento{grid-template-columns:1fr;grid-auto-rows:auto}
-  .win--wide{grid-column:auto}
-  .win{padding:24px 22px 22px}
-  .w-cons{grid-template-columns:1fr;gap:16px}
-  .w-cons__ph{min-height:200px;aspect-ratio:16/10}
-  .w-plan{min-height:280px}
-  .cmp__t{grid-template-columns:1.25fr .8fr .8fr .95fr}
-  .cmp__t>div{padding:13px 10px;font-size:13px}
-  .cmp__t>.h{font-size:8.5px;letter-spacing:.08em;padding:16px 8px 12px;line-height:1.35}
-  .cmp__t .t{font-size:11.5px}
-  .stats{grid-template-columns:1fr 1fr;gap:0 16px}
-  .stats div{padding-bottom:16px}
-  .feats{grid-template-columns:1fr}
-  .acts .cta{width:100%}
-  .chips{margin:22px 0 26px}
-}
+  .bento{grid-template-columns:1fr}
+  .pn--wide{grid-column:auto}
+  .pn{padding:22px 20px 20px}
+  .cons{grid-template-columns:1fr}
+  .plan{min-height:330px}
+  .plan img{width:56%}
+  .rows li{grid-template-columns:52px 1fr;gap:16px}
+  .rows .ico{width:52px;height:52px}
+  .week{padding:24px 20px 20px}
+  .week dl div{grid-template-columns:96px 1fr}
+  .band{height:210px}
+  }
 </style>
 </head>
-<body>
+<body class="dark">
 
 <header class="bar" id="bar">
-  <a class="bar__home" href="../index.html" aria-label="Uz sākumlapu"><b>Ansons<i></i></b><span>Sākumlapa</span></a>
-  <a class="cta cta--ghost" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pieteikties</a>
+  <a class="nav__brand" href="../index.html" aria-label="Uz sākumlapu">Ansons<i></i></a>
+  <a class="cta cta--sm" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pieteikties</a>
 </header>
 
 <main>
 <!-- HERO -->
-<section class="hero grain" id="sakums">
+<section class="hero" id="sakums">
   <figure class="hero__fig" aria-hidden="true"><img src="../assets/elite/hero-b1.webp" alt=""></figure>
-  <div class="wrap hero__in">
-    <p class="mono rv" style="color:#ff8a45">Personalizēts koučings<span class="hide-s"> · Rīgā un tiešsaistē</span></p>
-    <div class="rv" style="margin-top:26px"><span class="kl"><span class="kl__f">Ansoneri</span><span class="kl__l">Elite<i></i></span></span></div>
-    <span class="sigline hero__line rv"></span>
-    <p class="hero__lead rv">Plāns, kas veidots tieši tev, un <b>es blakus katru nedēļu.</b> Tu trenējies, es pieskatu, pielāgoju un laicīgi pamanu, <span class="hl">kad tev nesanāk.</span></p>
-    <div class="chips rv"><span class="chip"><i></i>4 konsultācijas mēnesī</span><span class="chip"><i></i>Iknedēļas atskaite</span><span class="chip chip--price">300 € mēnesī</span></div>
-    <div class="acts rv">
-      <a class="cta cta--halo" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pieteikties<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="lnk" href="#ieksa">Kas ir iekšā<svg viewBox="0 0 24 24"><path d="M12 4v15.5M6 13.5l6 6 6-6"/></svg></a>
+  <div class="wrap" style="width:100%">
+    <div class="hero__in">
+      <p class="mono mono--o rv">Personalizēts koučings</p>
+      <h1 class="rv"><span>Ansoneri</span><span class="gk">Elite</span></h1>
+      <span class="sig sig--hero draw rv"></span>
+      <p class="lead rv">Plāns, kas veidots tieši tev, un es blakus katru nedēļu. Tu trenējies, es pieskatu, pielāgoju un laicīgi pamanu, <span class="hl">kad tev nesanāk.</span></p>
+      <div class="hero__act rv">
+        <a class="cta" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pieteikties <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="more" href="#ieksa">Kas ir iekšā <svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      </div>
+      <p class="mono mono--m hero__fact rv">300 € mēnesī · 4 konsultācijas · iknedēļas atskaite</p>
     </div>
   </div>
 </section>
 
-<!-- WHAT'S INSIDE -->
-<section class="sec grain" id="ieksa">
+<!-- WHAT IS INSIDE -->
+<section class="sec" id="ieksa">
   <div class="wrap">
     <div class="head">
-      <p class="mono rv">Kas ir iekšā</p>
-      <h2 class="disp rv">Viss, kas vajadzīgs,<br><span class="o">vienā sistēmā.</span></h2>
-      <p class="rv">Sešas daļas, kas strādā kopā. Katru no tām es veidoju un vadu personīgi.</p>
+      <p class="mono mono--o rv">Kas ir iekšā</p>
+      <h2 class="h2 rv">Viss, kas vajadzīgs, <span class="gk">vienā sistēmā</span></h2>
+      <p class="lead rv">Septiņas daļas, kas strādā kopā. Katru no tām es veidoju un vadu personīgi.</p>
     </div>
 
     <div class="bento">
-      <article class="win win--wide rv">
-        <span class="win__glow"></span>
-        <div class="w-cons">
+      <article class="pn pn--wide rv">
+        <div class="cons">
           <div>
-            <span class="win__n">01</span>
+            <div class="pn__top"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-talk.webp" alt=""></span><span class="mono mono--m">01 · Konsultācijas</span></div>
             <h3>Četras konsultācijas mēnesī</h3>
-            <p>Reizi nedēļā sēžamies kopā. Katrai sarunai ir savs uzdevums, lai mēnesis veido pilnu ciklu.</p>
+            <p>Reizi nedēļā sēžamies kopā. Katrai sarunai ir savs uzdevums, un mēnesis veido pilnu ciklu.</p>
             <ul class="four">
               <li><b>01</b><span>Sākuma saruna<small>Mērķi, vēsture, kustību pārbaude</small></span></li>
               <li><b>02</b><span>Treniņš kopā<small>Tehnika un slodzes izjūta</small></span></li>
@@ -350,163 +224,193 @@ footer p{font-family:var(--f-m);font-size:10px;letter-spacing:.24em;text-transfo
               <li><b>04</b><span>Pārskats un testi<small>Progress un nākamais fokuss</small></span></li>
             </ul>
           </div>
-          <div class="w-cons__ph"><img src="../assets/par-mani/img/client-1.webp" alt="Kristers ar klientu zālē" loading="lazy"><span><img src="../assets/elite/avatar.webp" alt="">Ar mani personīgi</span></div>
+          <figure class="ph"><img src="../assets/par-mani/img/client-1.webp" alt="Kristers ar klientu zālē" loading="lazy"><figcaption>Ar mani personīgi</figcaption></figure>
         </div>
       </article>
 
-      <article class="win win--tall rv">
-        <span class="win__glow"></span>
-        <span class="win__n">02</span>
+      <article class="pn pn--tall rv">
+        <div class="pn__top"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-dumbbell.webp" alt=""></span><span class="mono mono--m">02 · Plāns</span></div>
         <h3>Plāns, kas mainās līdz ar tevi</h3>
-        <p>Treniņi ar sērijām, slodzi un atpūtu, veidoti tavam laikam un aprīkojumam. Pirmdienās es tos pielāgoju pēc tavas nedēļas.</p>
-        <div class="win__vis w-plan">
-          <img src="../assets/elite/plan-05.webp" alt="Plāna lapa: nedēļas sadalījums" loading="lazy">
-          <img src="../assets/elite/plan-06.webp" alt="Plāna lapa: treniņš ar vingrinājumiem" loading="lazy">
-          <div class="w-plan__tag"><span><em>Slodze</em>Pietupiens 3×8 → 4×6</span><span><em>Laiks</em>Treniņš C līdz 40 min</span></div>
+        <p>Treniņi ar sērijām, slodzi un atpūtu, veidoti tavam laikam un aprīkojumam. Pirmdienās tos pielāgoju pēc tavas nedēļas.</p>
+        <div class="pn__vis">
+          <div class="plan">
+            <img src="../assets/elite/plan-05.webp" alt="Plāna lapa: nedēļas sadalījums" loading="lazy">
+            <img src="../assets/elite/plan-06.webp" alt="Plāna lapa: treniņš ar vingrinājumiem" loading="lazy">
+          </div>
+          <ul class="chg">
+            <li><span><b>Slodze:</b> pietupiens 3×8 → 4×6</span></li>
+            <li><span><b>Laiks:</b> treniņš C līdz 40 min</span></li>
+          </ul>
         </div>
       </article>
 
-      <article class="win rv">
-        <span class="win__n">03</span>
+      <article class="pn rv">
+        <div class="pn__top"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-week.webp" alt=""></span><span class="mono mono--m">03 · Atskaite</span></div>
         <h3>Iknedēļas atskaite</h3>
         <p>Svētdien divas minūtes. Tā es laicīgi pamanu, kad tev nesanāk.</p>
-        <div class="win__vis w-rep">
+        <div class="pn__vis rep">
           <div class="r"><span>Enerģija</span><i style="--w:70%"></i><b>7/10</b></div>
           <div class="r"><span>Miegs</span><i style="--w:52%"></i><b>6,4 h</b></div>
           <div class="r"><span>Treniņi</span><i style="--w:100%"></i><b>3/3</b></div>
           <div class="r"><span>Uzturs</span><i style="--w:71%"></i><b>5/7</b></div>
-          <span class="send">Parauga dati · nosūtīts Kristeram</span>
+          <span class="mono mono--m">Parauga dati</span>
         </div>
       </article>
 
-      <article class="win rv">
-        <span class="win__n">04</span>
+      <article class="pn rv">
+        <div class="pn__top"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-nutrition.webp" alt=""></span><span class="mono mono--m">04 · Uzturs</span></div>
         <h3>Uztura vadlīnijas</h3>
         <p>Tavi skaitļi, šķīvja modelis un ēdienreizes no parasta Latvijas veikala.</p>
-        <div class="win__vis"><div class="w-nut"><img src="../assets/elite/plan-10.webp" alt="Plāna lapa: uzturs, pieci skaitļi" loading="lazy"></div></div>
+        <div class="pn__vis"><div class="nut"><img src="../assets/elite/plan-10.webp" alt="Plāna lapa: uzturs, pieci skaitļi" loading="lazy"></div></div>
       </article>
 
-      <article class="win rv">
-        <span class="win__n">05</span>
+      <article class="pn rv">
+        <div class="pn__top"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-message.webp" alt=""></span><span class="mono mono--m">05 · Atbalsts</span></div>
         <h3>Atbalsts starp sarunām</h3>
-        <p>Raksti, kad rodas jautājums. Plāns mainās tajā pašā nedēļā.</p>
-        <div class="win__vis w-chat">
+        <p>Raksti, kad rodas jautājums. Ja nedēļa neiet, plāns mainās tajā pašā nedēļā.</p>
+        <div class="pn__vis chat">
           <div class="m y">Zālē aizņemts statīvs. Ko darīt?<small>18:42</small></div>
           <div class="m k">Šodien bulgāru izklupieni 3×10. Stimuls tas pats.<small>18:49</small></div>
         </div>
       </article>
 
-      <article class="win rv">
-        <span class="win__n">06</span>
+      <article class="pn rv">
+        <div class="pn__top"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-chart.webp" alt=""></span><span class="mono mono--m">06 · Testi</span></div>
         <h3>Testi un progress</h3>
         <p>Sākumpunkts pirmajā nedēļā un salīdzinājums ik pēc četrām nedēļām.</p>
-        <div class="win__vis w-prog">
-          <div class="big"><div><b>+14 kg</b><span>Pietupiens · parauga dati</span></div></div>
-          <svg viewBox="0 0 300 90" aria-hidden="true"><defs><linearGradient id="pl" x1="0" x2="1"><stop offset="0" stop-color="#c8281c"/><stop offset=".6" stop-color="#ff6b1a"/><stop offset="1" stop-color="#f6ceb4"/></linearGradient><linearGradient id="pf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff6b1a" stop-opacity=".25"/><stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/></linearGradient></defs><path d="M4 80 L40 74 L76 70 L112 62 L148 56 L184 46 L220 38 L256 26 L296 14 L296 88 L4 88Z" fill="url(#pf)"/><path d="M4 80 L40 74 L76 70 L112 62 L148 56 L184 46 L220 38 L256 26 L296 14" fill="none" stroke="url(#pl)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="296" cy="14" r="5" fill="#f5f3ee"/></svg>
+        <div class="pn__vis prog">
+          <b>+14 kg</b><span class="mono mono--m">Pietupiens · parauga dati</span>
+          <svg viewBox="0 0 300 80" aria-hidden="true"><defs><linearGradient id="pl" x1="0" x2="1"><stop offset="0" stop-color="#5a120c"/><stop offset=".3" stop-color="#c8281c"/><stop offset=".68" stop-color="#ff6b1a"/><stop offset="1" stop-color="#f5f3ee"/></linearGradient></defs><path d="M4 72 L40 66 L76 62 L112 54 L148 48 L184 38 L220 30 L256 20 L296 8" fill="none" stroke="url(#pl)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="296" cy="8" r="4.5" fill="#f5f3ee"/></svg>
         </div>
       </article>
-      <article class="win win--keep rv">
-        <span class="win__n">07</span>
+
+      <article class="pn rv">
+        <div class="pn__top"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-compass.webp" alt=""></span><span class="mono mono--m">07 · Paliek tev</span></div>
         <h3>Kas paliek tev</h3>
-        <p>Viss, ko kopā izveidojam, paliek tev arī pēc sadarbības.</p>
-        <ul class="keep">
-          <li><b>Uzziņas materiāli</b><span>Treniņš un uzturs</span></li>
-          <li><b>Ieradumu dienasgrāmata</b><span>8 nedēļas, 3 ieradumi</span></li>
-          <li><b>Tavs plāns</b><span>Treniņi, uzturs, dzīvesveids</span></li>
-        </ul>
+        <p>Viss, ko kopā izveidojam, paliek tev. Mērķis ir, lai ar laiku tu vari turpināt pats.</p>
+        <div class="pn__vis">
+          <ul class="keep">
+            <li>Uzziņas materiāli <span>Treniņš un uzturs</span></li>
+            <li>Ieradumu dienasgrāmata <span>8 nedēļas</span></li>
+            <li>Tavs plāns <span>Arī pēc sadarbības</span></li>
+          </ul>
+        </div>
       </article>
     </div>
   </div>
 </section>
 
-<div class="band band--d2p" aria-hidden="true"></div>
-
-<!-- PATH -->
-<section class="sec lite grain" id="cels">
+<!-- FIRST MONTH -->
+<div class="band band--to-bone" aria-hidden="true"></div>
+<section class="lite sec" id="menesis" style="padding-top:clamp(40px,6vw,80px)">
   <div class="wrap">
     <div class="head">
       <p class="mono rv">Tavs ceļš</p>
-      <h2 class="disp rv">Tavs pirmais<br><span class="o">mēnesis.</span></h2>
-      <p class="rv">Skaidrs ritms no pirmās dienas. Tu zini, kas notiek katru nedēļu un kāpēc.</p>
+      <h2 class="h2 rv">Tavs <span class="hl">pirmais mēnesis</span></h2>
+      <p class="lead rv">Skaidrs ritms no pirmās dienas. Tu zini, kas notiek katru nedēļu un kāpēc.</p>
     </div>
-    <div class="path rv" id="path">
-      <div class="step"><span class="step__dot"></span><p class="mono">1. nedēļa</p><h3>Sākuma saruna</h3><p>Mērķi, vēsture un ierobežojumi. Kustību pārbaude un pirmie testi, lai plāns sākas no tavas realitātes.</p><span class="step__me"><img src="../assets/elite/avatar.webp" alt="">Ar mani</span></div>
-      <div class="step"><span class="step__dot"></span><p class="mono">2. nedēļa</p><h3>Treniņš kopā</h3><p>Tehnika galvenajos vingrinājumos. Tu zini, kā izskatās labs atkārtojums un kad pievienot svaru.</p><span class="step__me"><img src="../assets/elite/avatar.webp" alt="">Ar mani</span></div>
-      <div class="step"><span class="step__dot"></span><p class="mono">3. nedēļa</p><h3>Galva un ieradumi</h3><p>Miegs, stress, grafiks un mentālās prasmes, kas notur ritmu brīžos, kad motivācija pazūd.</p><span class="step__me"><img src="../assets/elite/avatar.webp" alt="">Ar mani</span></div>
-      <div class="step"><span class="step__dot"></span><p class="mono">4. nedēļa</p><h3>Pārskats un testi</h3><p>Izmērām progresu, salīdzinām ar sākumu un kopā izlemjam nākamā mēneša fokusu.</p><span class="step__me"><img src="../assets/elite/avatar.webp" alt="">Ar mani</span></div>
+    <div class="month">
+      <ol class="rows">
+        <li class="rv"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-talk.webp" alt=""></span><div><p class="mono">1. nedēļa</p><h3>Sākuma saruna</h3><p>Mērķi, vēsture un ierobežojumi. Kustību pārbaude un pirmie testi, lai plāns sākas no tavas īstās nedēļas.</p></div></li>
+        <li class="rv"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-dumbbell.webp" alt=""></span><div><p class="mono">2. nedēļa</p><h3>Treniņš kopā</h3><p>Tehnika galvenajos vingrinājumos. Tu zini, kā izskatās labs atkārtojums un kad pievienot svaru.</p></div></li>
+        <li class="rv"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-mind.webp" alt=""></span><div><p class="mono">3. nedēļa</p><h3>Galva un ieradumi</h3><p>Miegs, stress, grafiks un mentālās prasmes, kas notur ritmu brīžos, kad motivācija pazūd.</p></div></li>
+        <li class="rv"><span class="ico"><img src="../assets/ds/assets/Product%20icons/icon-chart.webp" alt=""></span><div><p class="mono">4. nedēļa</p><h3>Pārskats un testi</h3><p>Atkārtojam testus, salīdzinām ar sākumu un kopā izlemjam nākamā mēneša fokusu.</p></div></li>
+      </ol>
+      <aside class="week rv">
+        <p class="mono mono--o">Katru nedēļu</p>
+        <h3>Ritms, kas tevi nes</h3>
+        <dl>
+          <div><dt>Svētdiena</dt><dd><b>Atskaite</b>Divas minūtes par tavu nedēļu.</dd></div>
+          <div><dt>Pirmdiena</dt><dd><b>Korekcija</b>Izlasu un pielāgoju plānu.</dd></div>
+          <div><dt>Nedēļā</dt><dd><b>Treniņi</b>Tu izpildi plānu savā ritmā.</dd></div>
+          <div><dt>Jebkad</dt><dd><b>Jautājumi</b>Raksti, un izdomāsim kopā.</dd></div>
+        </dl>
+      </aside>
     </div>
-    <div class="rhythm rv">
-      <div><p class="mono">Svētdiena</p><b>Atskaite</b><span>Divas minūtes par tavu nedēļu.</span></div>
-      <div><p class="mono">Pirmdiena</p><b>Korekcija</b><span>Es izlasu un pielāgoju plānu.</span></div>
-      <div><p class="mono">Nedēļā</p><b>Treniņi</b><span>Tu izpildi plānu savā ritmā.</span></div>
-      <div><p class="mono">Jebkad</p><b>Jautājumi</b><span>Raksti, un pielāgojam uzreiz.</span></div>
-    </div>
+  </div>
+</section>
+<div class="band band--to-ink" aria-hidden="true"></div>
 
+<!-- COMPARE -->
+<section class="sec" id="izvele" style="padding-top:clamp(40px,6vw,80px)">
+  <div class="wrap">
     <div class="cmp">
-      <div class="head">
-        <p class="mono rv">Atšķirība</p>
-        <h2 class="disp rv">Vadība<br><span class="o">katru nedēļu.</span></h2>
+      <h2 class="cmp__h rv">Ko izvēlēties?</h2>
+      <div class="cmp__t rv" role="table">
+        <div class="cmp__r cmp__head" role="row"><span role="columnheader"></span><span role="columnheader">Konsultācija</span><span role="columnheader">Plāns</span><span role="columnheader">Elite</span></div>
+        <div class="cmp__r" role="row"><span role="rowheader">Cena</span><span>50 € stundā</span><span>150 € vienreiz</span><span>300 € mēnesī</span></div>
+        <div class="cmp__r" role="row"><span role="rowheader">Konsultāciju skaits</span><span>1</span><span>1 sākumā</span><span>4 mēnesī</span></div>
+        <div class="cmp__r" role="row"><span role="rowheader">Ko saņem</span><span>Atbildes un nākamo soli</span><span>Treniņu plānu un uztura vadlīnijas</span><span>Plānu, uzturu, atjaunošanos un visus materiālus</span></div>
+        <div class="cmp__r" role="row"><span role="rowheader">Kad dzīve mainās</span><span>Jauna konsultācija</span><span>Plāns jāveido no jauna</span><span>Pielāgoju tajā pašā nedēļā</span></div>
+        <div class="cmp__r" role="row"><span role="rowheader">Kas pamana, ja nesanāk</span><span>Tu pats</span><span>Tu pats</span><span>Es</span></div>
+        <div class="cmp__r" role="row"><span role="rowheader">Progresa mērījumi</span><span>-</span><span>Sākumā</span><span>Regulāri</span></div>
+        <div class="cmp__r" role="row"><span role="rowheader">Der, ja</span><span>Ir viens konkrēts jautājums</span><span>Proti noturēt ritmu pats</span><span>Gribi treneri blakus un plānu, kas mainās līdz ar tevi</span></div>
       </div>
-      <div class="cmp__t rv" role="table" aria-label="Salīdzinājums">
-        <div class="h" role="columnheader"></div><div class="h v" role="columnheader">Gatavs plāns vai lietotne</div><div class="h v" role="columnheader">Plāns tieši tev</div><div class="h e" role="columnheader">Ansoneri Elite</div>
-        <div role="cell">Veidots tieši tev</div><div class="v"><i class="n"></i></div><div class="v"><i class="y"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i></div><div class="e"><i class="y"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i></div>
-        <div role="cell">Pielāgots katru nedēļu</div><div class="v"><i class="n"></i></div><div class="v"><i class="n"></i></div><div class="e"><i class="y"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i></div>
-        <div role="cell">Kas pamana, ja nesanāk</div><div class="v"><i class="n"></i></div><div class="v"><i class="n"></i></div><div class="e"><span class="t">Es, katru nedēļu</span></div>
-        <div role="cell">Konsultācijas ar mani</div><div class="v"><i class="n"></i></div><div class="v"><span class="t">1</span></div><div class="e"><span class="t">4 mēnesī</span></div>
-        <div role="cell">Uzturs un ieradumi</div><div class="v"><span class="t">Vispārīgi</span></div><div class="v"><i class="y"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i></div><div class="e"><i class="y"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i></div>
-        <div role="cell">Testēšana un progress</div><div class="v"><i class="n"></i></div><div class="v"><i class="n"></i></div><div class="e"><i class="y"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i></div>
-      </div>
+      <p class="cmp__note rv">Pētījumā tie, kas trenējās ar treneri blakus, kāpināja slodzi ātrāk un ieguva vairāk spēka nekā tie, kas to pašu programmu pildīja paši (<a href="https://pubmed.ncbi.nlm.nih.gov/10862549/" target="_blank" rel="noopener">Mazzetti u.c., 2000</a>).</p>
     </div>
   </div>
 </section>
 
-<div class="band band--p2d" aria-hidden="true"></div>
-
-<!-- COACH + PROOF -->
-<section class="sec grain" id="kristers">
+<!-- COACH -->
+<section class="sec" id="treneris" style="padding-top:0">
   <div class="wrap coach">
-    <figure class="coach__ph rv"><img src="../assets/elite/portrets-bw.webp" alt="Kristers Ansons" loading="lazy"><span class="kl"><span class="kl__f">Kristers</span><span class="kl__l">Ansons<i></i></span></span></figure>
+    <figure class="ph rv"><img src="../assets/ds/assets/Photography/studio-portrait.webp" alt="Kristers Ansons" loading="lazy"></figure>
     <div>
-      <p class="mono rv" style="color:#ff8a45">Kas ar tevi strādās</p>
-      <h2 class="disp rv" style="margin-top:16px">Zinātne,<br><span class="o">pārbaudīta laukumā.</span></h2>
-      <p class="lead rv">Fiziskās un psiholoģiskās sagatavotības treneris. Viss, ko esmu iemācījies profesionālajā sportā un pētniecībā, tagad ir sistēmā, ko veidoju tev.</p>
-      <div class="stats rv"><div><b>30+</b><span>Klienti</span></div><div><b>14</b><span>Gadi sportā</span></div><div><b>1:12</b><span>HYROX</span></div><div><b>10:50</b><span>IRONMAN</span></div></div>
-      <div class="quote rv"><span class="quote__flag">Vieta atsauksmei</span><p>Šeit būs īsa klienta atsauksme ar vārdu un foto - ieliksim pirmo, kas pienāks no atsauksmju formas.</p><div class="who"><i></i><div><b>Klienta vārds</b><span>Ansoneri Elite klients</span></div></div></div>
+      <p class="mono mono--o rv">Kas ar tevi strādās</p>
+      <div class="rv" style="margin-top:22px"><span class="kl"><span class="kl__first">Kristers</span><span class="kl__last">Ansons<i class="kl__sq"></i></span></span></div>
+      <span class="sig draw rv"></span>
+      <p class="lead rv">Fitnesa un mentālās veiktspējas treneris. 14 gadu pieredze augstu sasniegumu sportā, 6 profesionālās sezonas riteņbraukšanā un sporta zinātnes maģistrs. Šobrīd doktorants sporta zinātnē, RSU.</p>
+      <div class="stats rv">
+        <div><b>30+</b><span>Klienti</span></div>
+        <div><b>1:12</b><span>HYROX Pro Rīgā</span></div>
+        <div><b>10:50</b><span>IRONMAN Tallinā</span></div>
+      </div>
+      <!-- PLACEHOLDER: replace with a real client testimonial (with consent) before this page is linked or promoted. -->
+      <div class="quote rv">
+        <span class="mono mono--o">Vieta atsauksmei</span>
+        <p>Šeit būs īsa klienta atsauksme ar vārdu un foto. Ieliksim pirmo, kas pienāks no atsauksmju formas.</p>
+        <div class="who"><i></i>Klienta vārds</div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- OFFER -->
-<section class="offer grain" id="pieteikties">
-  <div class="offer__mist" aria-hidden="true"></div>
-  <div class="wrap">
-    <div class="card rv">
-      <span class="card__badge">Ātrākais rezultāts</span>
-      <span class="mono">Personalizēts koučings</span>
-      <h2>Ansoneri Elite</h2>
-      <div class="price"><b>300</b><i>€</i></div>
-      <p class="per">mēnesī</p>
-      <p class="card__hook">Personīgi veidots plāns, ko realizējam kopā. Es esmu blakus katru nedēļu, un viss nepieciešamais ir iekļauts.</p>
-      <ul class="feats">
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>4 konsultācijas mēnesī</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Plāns pielāgots katru nedēļu</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Iknedēļas atskaite: es laicīgi pamanu, kad tev nesanāk</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Regulāra testēšana un progresa salīdzināšana</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Treniņu, uztura un dzīvesveida plāns</li>
-        <li><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Vērtīgi uzziņas materiāli, kas paliek tev</li>
-      </ul>
-      <a class="cta cta--halo" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pieteikties<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="card__alt" href="../profils.html">vai sāc ar bezmaksas profilu</a>
-    </div>
+<section class="sec" id="pieteikties" style="padding-top:0">
+  <div class="wrap offer">
+    <p class="mono mono--o rv">Piedāvājums</p>
+    <h2 class="h2 rv" style="margin-bottom:0">Sāksim <span class="gk">kopā</span></h2>
+    <article class="oc oc--mentor rv">
+      <span class="o-band" aria-hidden="true"></span>
+      <span class="oc__badge">Personalizēts koučings</span>
+      <div class="oc__img"><img src="../assets/ds/assets/Photography/desk-curved.webp" alt="" loading="lazy"></div>
+      <div class="oc__b">
+        <h3>Ansoneri Elite</h3>
+        <div class="oc__price">300<span class="cur">€</span><small>mēnesī</small></div>
+        <p>Personīgi veidots plāns, ko realizējam kopā. Es esmu blakus katru nedēļu, un viss nepieciešamais ir iekļauts.</p>
+        <ul class="oc__feats">
+          <li>4 konsultācijas mēnesī</li>
+          <li>Plāns pielāgots katru nedēļu</li>
+          <li>Iknedēļas atskaite: es laicīgi pamanu, kad tev nesanāk</li>
+          <li>Regulāra testēšana un progresa salīdzināšana</li>
+          <li>Treniņu, uztura un dzīvesveida plāns</li>
+          <li>Vērtīgi uzziņas materiāli, kas paliek tev</li>
+        </ul>
+        <a class="oc__btn oc__btn--main" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Pieteikties</a>
+      </div>
+    </article>
+    <p class="others rv">Gribi sākt mazāk? <a href="../index.html#mentor">Personalizēts plāns 150 €</a> vai <a href="../index.html#mentor">konsultācija 50 € stundā</a>.</p>
     <p class="motto rv">Ansoneri principi - uzzīmēti laboratorijā, pārbaudīti laukumā.</p>
   </div>
 </section>
 </main>
 
-<footer>
-  <span class="kl"><span class="kl__f">Kristers</span><span class="kl__l">Ansons<i></i></span></span>
-  <span class="sigline"></span>
-  <p>© 2026 Ansoneri · Rīga</p>
+<footer class="foot">
+  <div class="foot__lock">
+    <span class="kl"><span class="kl__first">Kristers</span><span class="kl__last">Ansons<i class="kl__sq"></i></span></span>
+    <span class="sig sig--full"></span>
+  </div>
+  <p class="foot__copy">© 2026 Ansoneri · Rīga</p>
 </footer>
 
 <script>
@@ -514,10 +418,10 @@ footer p{font-family:var(--f-m);font-size:10px;letter-spacing:.24em;text-transfo
   var bar=document.getElementById('bar');
   function onS(){bar.classList.toggle('on',scrollY>40)}
   addEventListener('scroll',onS,{passive:true});onS();
-  var els=document.querySelectorAll('.rv,.band,.path');
+  var els=document.querySelectorAll('.rv');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
-  els.forEach(function(e,i){if(e.classList.contains('rv')){var p=e.parentElement,k=[].indexOf.call(p.children,e);e.style.transitionDelay=Math.min(k,5)*70+'ms'}io.observe(e)});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+  els.forEach(function(e){var p=e.parentElement,k=[].indexOf.call(p.children,e);e.style.transitionDelay=Math.min(k,5)*70+'ms';io.observe(e)});
 })();
 </script>
 </body>
