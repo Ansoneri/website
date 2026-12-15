@@ -46,7 +46,7 @@
   --signature: linear-gradient(90deg, var(--oxblood) 0%, var(--red) 30%, var(--orange) 68%, var(--bone) 100%);
   --f-surname: "Anton LV", Anton, Impact, "Arial Narrow", sans-serif;
   --f-display: Oswald, "Arial Narrow", sans-serif;
-  --f-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --f-mono: Oswald, "Arial Narrow", sans-serif; /* small labels: Oswald everywhere (Kristers, 15 Dec 2026); only KRISTERS in the logo keeps IBM Plex Mono */
   --f-body: Manrope, system-ui, sans-serif;
   --f-principle: "Fraunces LV", Fraunces, Georgia, serif;
   --gutter: max(20px, 4vw);
@@ -77,7 +77,7 @@ a { color: inherit; text-decoration: none; }
 
 /* ---------- lockup, exactly as the logo: KRISTERS in mono light at 0.2x, tracked .35em, indented ---------- */
 .lockup { display: inline-block; --s: 100px; text-align: left; }
-.lockup__first { display: block; font-family: var(--f-mono); font-weight: 300; text-transform: uppercase; font-size: max(calc(var(--s) * .2), 10px); letter-spacing: .35em; line-height: .75; margin: 0 0 calc(var(--s) * .136) calc(var(--s) * .136); color: var(--bone-2); white-space: nowrap; }
+.lockup__first { display: block; font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 300; text-transform: uppercase; font-size: max(calc(var(--s) * .2), 10px); letter-spacing: .35em; line-height: .75; margin: 0 0 calc(var(--s) * .136) calc(var(--s) * .136); color: var(--bone-2); white-space: nowrap; }
 .lockup__last { display: inline-block; font-family: var(--f-surname); font-weight: 400; font-size: var(--s); text-transform: uppercase; line-height: .84; transform: scaleX(1.17); transform-origin: left; white-space: nowrap; margin: 0; }
 .lockup__last .sq { width: .105em; height: .122em; margin-left: .065em; }
 
@@ -859,7 +859,7 @@ body { font-weight: 500; }
 .am__op, .am__eqs { align-self: center; font-family: var(--f-display); font-weight: 300; font-size: clamp(36px, 3.4vw, 60px); line-height: 1; color: var(--orange); }
 .am__sum { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 34px; padding-top: clamp(18px, 3vh, 30px); border-top: 1px solid rgba(245,243,238,.12); }
 .am__lock { display: grid; line-height: .9; }
-.am__l1 { font-family: var(--f-mono); font-weight: 300; font-size: clamp(13px, 1.2vw, 18px); letter-spacing: .4em; text-transform: uppercase; color: var(--bone-2); margin-left: .15em; }
+.am__l1 { font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 300; font-size: clamp(13px, 1.2vw, 18px); letter-spacing: .4em; text-transform: uppercase; color: var(--bone-2); margin-left: .15em; }
 .am__l2 { font-family: var(--f-surname); font-size: clamp(54px, 7vw, 112px); text-transform: uppercase; color: var(--bone); display: inline-block; transform: scaleX(1.12); transform-origin: left; }
 .am__sum .proof { margin-left: auto; }
 @media (max-width: 900px) {
@@ -1624,10 +1624,10 @@ h1.kl{margin:0;font-weight:400}
 .fp-strip__img{display:block;aspect-ratio:1;border-radius:9px;overflow:hidden}
 .fp-strip__img img{display:block;width:100%;height:100%;object-fit:cover}
 .fp-strip__b{display:grid;gap:6px;min-width:0}
-.fp-strip__eye{font:500 11px/1.3 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#ff9a5c}
+.fp-strip__eye{font:500 11px/1.3 var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#ff9a5c}
 .fp-strip__t{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(24px,2.2vw,30px);line-height:1.1;text-transform:uppercase;letter-spacing:.01em}
 .fp-strip__d{font-size:15px;line-height:1.5;color:rgba(245,243,238,.72)}
-.fp-strip__go{display:inline-flex;align-items:center;gap:10px;margin-top:4px;font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--bone)}
+.fp-strip__go{display:inline-flex;align-items:center;gap:10px;margin-top:4px;font:500 12px/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--bone)}
 .fp-strip__go b{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:20px;letter-spacing:0;margin-right:10px;color:var(--bone)}
 .fp-strip__go svg{width:18px;height:18px;transition:transform .3s linear}
 .fp-strip:hover .fp-strip__go svg{transform:translateX(4px)}
@@ -1693,12 +1693,12 @@ h1.kl{margin:0;font-weight:400}
 .fp-strip__t{margin:0;font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(20px,1.7vw,24px);line-height:1.1;text-transform:uppercase;letter-spacing:.02em;color:#ff6b1a}
 .fp-strip__p{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:28px;line-height:1;color:var(--bone)}
 .fp-strip__p .cur{font-size:.6em;color:#ff6b1a;margin-left:2px;vertical-align:.5em}
-.fp-strip__p small{font:500 10px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,243,238,.55);margin-left:10px;vertical-align:.3em}
+.fp-strip__p small{font:500 10px/1 var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(245,243,238,.55);margin-left:10px;vertical-align:.3em}
 .fp-strip__d{margin:0;font-size:15px;line-height:1.5;color:rgba(245,243,238,.8)}
 .fp-strip__f{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;line-height:1.45;color:rgba(245,243,238,.62)}
 .fp-strip__f li{display:flex;align-items:center;gap:8px}
 .fp-strip__f li::before{content:"";width:5px;height:5px;background:#ff6b1a;flex:none}
-.fp-strip__btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:8px;background:#050505;box-shadow:inset 0 0 0 1px rgba(245,243,238,.28);color:var(--bone);text-decoration:none;font:500 11.5px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:box-shadow .3s linear}
+.fp-strip__btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:8px;background:#050505;box-shadow:inset 0 0 0 1px rgba(245,243,238,.28);color:var(--bone);text-decoration:none;font:500 11.5px/1 var(--f-mono);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:box-shadow .3s linear}
 .fp-strip__btn:hover{box-shadow:inset 0 0 0 1px rgba(255,107,26,.7)}
 @media (max-width:760px){
  .fp-strip{grid-template-columns:96px minmax(0,1fr);gap:14px 16px;padding:12px;margin-top:44px}
@@ -1787,6 +1787,12 @@ h1.kl{margin:0;font-weight:400}
 .mnav__end{margin-top:auto;padding-top:30px;display:flex;align-items:center;gap:14px}
 .mnav__end .cta{flex:1;opacity:1!important;pointer-events:auto!important}
 html.mnav-lock,html.mnav-lock body{overflow:hidden}
+
+/* 15 Dec 2026 (Kristers): small labels in Oswald on every page, digits included, a little bolder - as on Par mani */
+.mono,.o-tag,.o-center .o-tag,.nav__links a,.nav__lang,.panel__step,.hb__desc,.o-sprice small,.o-per,.o-spots,.o-note,.chips li,.svx__t,.wipe__type small,.res__nums dt,.prof__row output,.prof__bar,.ev__tag,.qp__kv dt,.qp__lead,.steps__verb,.blog__tag,.blog__soon,.am__n,.gx__n,.mm__n,.mnav li a::before{font-weight:500}
+.nav__links a{font-size:12px;letter-spacing:.2em}
+.cta--sm{font-size:11.5px;letter-spacing:.2em}
+.hq__p .qk,.qk,.wipe__type small,.hq__sub,.mono{letter-spacing:.22em}
 </style>
 </head>
 <body>
@@ -1847,7 +1853,7 @@ html.mnav-lock,html.mnav-lock body{overflow:hidden}
 <div class="redrun">
 <section class="ds ds3 on-red va" id="pieredze"><div class="wrap">
   <header class="sect-head"><h2 class="sect">Kā tapusi mana metode</h2><p class="sect-lead">Viss, ko esmu iemācījies, tagad ir sistēmā, ko veidoju tev.</p></header>
-  <ol class="va__road"><li class="va__st"><a href="par-mani.html#ritenis"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2012-2024</span><span class="va__img"><img src="assets/par-mani/img/cyc-podium-2024hd.webp" alt="Kristers uz Latvijas čempionāta pjedestāla 2024" loading="lazy" style="object-position:88% 30%"></span><span class="va__t">Riteņbraukšana</span><span class="va__d">6 profesionālās sezonas Itālijā, Igaunijā un Francijā. Vairāki pjedestāli Latvijas čempionātos elites grupā.</span></a></li><li class="va__st"><a href="par-mani.html#forma"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2024-2025</span><span class="va__img"><img src="assets/par-mani/img/form-func2.webp" alt="Kristers pēc riteņbraukšanas karjeras" loading="lazy" style="object-position:50% 25%"></span><span class="va__t">Fitness</span><span class="va__d">No izturības uz spēku, muskuļiem un funkcionalitāti - ar tiem pašiem principiem.</span></a></li><li class="va__st"><a href="par-mani.html#sezona"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2026</span><span class="va__img"><img src="assets/par-mani/img/im-finish.webp" alt="Kristers IRONMAN Tallinn finišā" loading="lazy" style="object-position:50% 30%"></span><span class="va__t">HYROX + IRONMAN</span><span class="va__d">HYROX Pro 1:12 Rīgā. IRONMAN 10:50 Tallinā - 2 stundas ātrāk par plānoto.</span></a></li><li class="va__st"><a href="par-mani.html#izglitiba"><span class="va__dot" aria-hidden="true"></span><span class="va__y">Zinātne</span><span class="va__img"><img src="assets/par-mani/img/rsu-blazer.webp" alt="Kristers RSU pētījumu laboratorijā" loading="lazy" style="object-position:62% 30%"></span><span class="va__t">MSc un RSU</span><span class="va__d">Sporta zinātnes maģistrs, RSU jaunais pētnieks, ceļā uz doktorantūru.</span></a></li><li class="va__st" id="klienti"><a href="par-mani.html#koucings"><span class="va__dot" aria-hidden="true"></span><span class="va__y">Šodien</span><span class="va__img"><img src="assets/gen/clients-mosaic.webp" alt="Kristers ar klientiem sporta zālē" loading="lazy" style="object-position:50% 50%"></span><span class="va__t">30+ klienti</span><span class="va__d">Rīgā, Indijā un Nīderlandē. Viss iepriekšējais - vienā sistēmā tev.</span></a></li></ol>
+  <ol class="va__road"><li class="va__st"><a href="par-mani.html#ritenis"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2012-2024</span><span class="va__img"><img src="assets/par-mani/img/cyc-podium-2024hd.webp" alt="Kristers uz Latvijas čempionāta pjedestāla 2024" loading="lazy" style="object-position:88% 30%"></span><span class="va__t">Riteņbraukšana</span><span class="va__d">6 profesionālās sezonas Itālijā, Igaunijā un Francijā. Vairāki pjedestāli Latvijas čempionātos elites grupā.</span></a></li><li class="va__st"><a href="par-mani.html#forma"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2024-2025</span><span class="va__img"><img src="assets/par-mani/img/form-func2.webp" alt="Kristers pēc riteņbraukšanas karjeras" loading="lazy" style="object-position:50% 25%"></span><span class="va__t">Fitness</span><span class="va__d">No izturības uz spēku, muskuļiem un funkcionalitāti - ar tiem pašiem principiem.</span></a></li><li class="va__st"><a href="par-mani.html#sezona"><span class="va__dot" aria-hidden="true"></span><span class="va__y">2026</span><span class="va__img"><img src="assets/par-mani/img/im-finish.webp" alt="Kristers IRONMAN Tallinn finišā" loading="lazy" style="object-position:50% 30%"></span><span class="va__t">HYROX + IRONMAN</span><span class="va__d">HYROX Pro 1:12 Rīgā. IRONMAN 10:50 Tallinā - 2 stundas ātrāk par plānoto.</span></a></li><li class="va__st"><a href="par-mani.html#izglitiba"><span class="va__dot" aria-hidden="true"></span><span class="va__y">Zinātne</span><span class="va__img"><img src="assets/par-mani/img/rsu-blazer.webp" alt="Kristers RSU pētījumu laboratorijā" loading="lazy" style="object-position:62% 30%"></span><span class="va__t">MSc un RSU</span><span class="va__d">Sporta zinātnes maģistrs, doktorants sporta zinātnē un jaunais pētnieks RSU.</span></a></li><li class="va__st" id="klienti"><a href="par-mani.html#koucings"><span class="va__dot" aria-hidden="true"></span><span class="va__y">Šodien</span><span class="va__img"><img src="assets/gen/clients-mosaic.webp" alt="Kristers ar klientiem sporta zālē" loading="lazy" style="object-position:50% 50%"></span><span class="va__t">30+ klienti</span><span class="va__d">Rīgā, Indijā un Nīderlandē. Viss iepriekšējais - vienā sistēmā tev.</span></a></li></ol>
   <div class="va__end"><a class="cta cta--ghost" href="par-mani.html">Uzzini par mani vairāk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a></div>
 </div></section>
 

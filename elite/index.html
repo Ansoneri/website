@@ -1046,7 +1046,7 @@ body::after{opacity:.15}
 /* site version (4 Dec 2026): reel content sits higher next to the name; a way back to the home page */
 .hero12 .hv__frame video{object-position:50% 52%}
 @media (max-width:760px){.hero12 .hv__frame video{object-position:50% 42%}}
-.pm-home{position:absolute;z-index:6;top:max(22px,env(safe-area-inset-top,0px));left:max(var(--gutter),env(safe-area-inset-left,0px));display:inline-flex;align-items:center;gap:10px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--bone-2);text-decoration:none}
+.pm-home{position:absolute;z-index:6;top:max(22px,env(safe-area-inset-top,0px));left:max(var(--gutter),env(safe-area-inset-left,0px));display:inline-flex;align-items:center;gap:10px;font-family:var(--f-mono);font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--bone-2);text-decoration:none}
 .pm-home b{font-family:var(--f-surname);font-weight:400;font-size:22px;letter-spacing:.02em;color:var(--bone);display:inline-block;transform:scaleX(1.17);transform-origin:0 50%;margin-right:8px}
 .pm-home b i{display:inline-block;width:.1045em;height:.122em;margin-left:.045em;background:var(--orange)}
 .pm-home:hover{color:var(--bone)}
@@ -1057,10 +1057,10 @@ body::after{opacity:.15}
 .fp-strip__img{display:block;aspect-ratio:1;border-radius:9px;overflow:hidden}
 .fp-strip__img img{display:block;width:100%;height:100%;object-fit:cover}
 .fp-strip__b{display:grid;gap:6px;min-width:0}
-.fp-strip__eye{font:500 11px/1.3 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#ff9a5c}
+.fp-strip__eye{font:500 11px/1.3 var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:#ff9a5c}
 .fp-strip__t{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(24px,2.2vw,30px);line-height:1.1;text-transform:uppercase;letter-spacing:.01em}
 .fp-strip__d{font-size:15px;line-height:1.5;color:rgba(245,243,238,.72)}
-.fp-strip__go{display:inline-flex;align-items:center;gap:10px;margin-top:4px;font:500 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--bone)}
+.fp-strip__go{display:inline-flex;align-items:center;gap:10px;margin-top:4px;font:500 12px/1 var(--f-mono);letter-spacing:.18em;text-transform:uppercase;color:var(--bone)}
 .fp-strip__go b{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:20px;letter-spacing:0;margin-right:10px;color:var(--bone)}
 .fp-strip__go svg{width:18px;height:18px;transition:transform .3s linear}
 .fp-strip:hover .fp-strip__go svg{transform:translateX(4px)}
@@ -1082,12 +1082,12 @@ body::after{opacity:.15}
 .fp-strip__t{margin:0;font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:clamp(20px,1.7vw,24px);line-height:1.1;text-transform:uppercase;letter-spacing:.02em;color:#ff6b1a}
 .fp-strip__p{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;font-size:28px;line-height:1;color:var(--bone)}
 .fp-strip__p .cur{font-size:.6em;color:#ff6b1a;margin-left:2px;vertical-align:.5em}
-.fp-strip__p small{font:500 10px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,243,238,.55);margin-left:10px;vertical-align:.3em}
+.fp-strip__p small{font:500 10px/1 var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:rgba(245,243,238,.55);margin-left:10px;vertical-align:.3em}
 .fp-strip__d{margin:0;font-size:15px;line-height:1.5;color:rgba(245,243,238,.8)}
 .fp-strip__f{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;line-height:1.45;color:rgba(245,243,238,.62)}
 .fp-strip__f li{display:flex;align-items:center;gap:8px}
 .fp-strip__f li::before{content:"";width:5px;height:5px;background:#ff6b1a;flex:none}
-.fp-strip__btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:8px;background:#050505;box-shadow:inset 0 0 0 1px rgba(245,243,238,.28);color:var(--bone);text-decoration:none;font:500 11.5px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:box-shadow .3s linear}
+.fp-strip__btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 22px;border-radius:8px;background:#050505;box-shadow:inset 0 0 0 1px rgba(245,243,238,.28);color:var(--bone);text-decoration:none;font:500 11.5px/1 var(--f-mono);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;transition:box-shadow .3s linear}
 .fp-strip__btn:hover{box-shadow:inset 0 0 0 1px rgba(255,107,26,.7)}
 @media (max-width:760px){
  .fp-strip{grid-template-columns:96px minmax(0,1fr);gap:14px 16px;padding:12px;margin-top:44px}
@@ -1477,7 +1477,7 @@ b.hl,.lite b.hl,.lite .lead b.hl,.dark .lead b.hl{background:var(--sig-d)!import
 <div class="x-big"><div><b>+14 kg</b><span>12 nedēļās</span></div><div><b class="w">3</b><span>testu punkti</span></div></div>
 <svg viewBox="0 0 420 200" role="img" aria-label="Līnija aug no 70 kg 1. nedēļā līdz 84 kg 12. nedēļā"><defs><linearGradient id="la" x1="0" x2="1"><stop offset="0" stop-color="#c8281c"/><stop offset=".6" stop-color="#ff6b1a"/><stop offset="1" stop-color="#f6ceb4"/></linearGradient><linearGradient id="lf" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff6b1a" stop-opacity=".22"/><stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/></linearGradient></defs>
 <g stroke="rgba(245,243,238,.08)"><line x1="30" y1="30" x2="410" y2="30"/><line x1="30" y1="80" x2="410" y2="80"/><line x1="30" y1="130" x2="410" y2="130"/><line x1="30" y1="170" x2="410" y2="170"/></g>
-<g font-family="IBM Plex Mono,monospace" font-size="10" fill="#8a857e"><text x="0" y="34">85</text><text x="0" y="84">80</text><text x="0" y="134">75</text><text x="0" y="174">71</text><text x="30" y="194">1.</text><text x="164" y="194">4.</text><text x="300" y="194">8.</text><text x="398" y="194">12.</text></g>
+<g font-family="Oswald,sans-serif" font-weight="500" font-size="10" fill="#8a857e"><text x="0" y="34">85</text><text x="0" y="84">80</text><text x="0" y="134">75</text><text x="0" y="174">71</text><text x="30" y="194">1.</text><text x="164" y="194">4.</text><text x="300" y="194">8.</text><text x="398" y="194">12.</text></g>
 <path d="M34 180 L68 172 L102 168 L136 158 L170 150 L204 141 L238 134 L272 124 L306 112 L340 100 L374 92 L406 82 L406 180 L34 180 Z" fill="url(#lf)"/><path d="M34 180 L68 172 L102 168 L136 158 L170 150 L204 141 L238 134 L272 124 L306 112 L340 100 L374 92 L406 82" fill="none" stroke="url(#la)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <g fill="#030303" stroke="#ff6b1a" stroke-width="2.5"><circle cx="34" cy="180" r="5"/><circle cx="170" cy="150" r="5"/><circle cx="306" cy="112" r="5"/></g><circle cx="406" cy="82" r="6" fill="#f5f3ee"/></svg></div></div></div></div>
 <div class="prog rv"><h3 class="h3">Progress foto: <span class="hl">mans piemērs</span></h3><div class="prog__row">
@@ -1486,7 +1486,7 @@ b.hl,.lite b.hl,.lite .lead b.hl,.dark .lead b.hl{background:var(--sig-d)!import
 <figure class="prog__f rv"><div class="ph prog__i"><img src="../assets/par-mani/img/prog-3-now.webp" alt="Kristers 2026. gadā" loading="lazy" class="prog__zoom"></div><figcaption><b>2026</b><span>Vispusīga attīstība, īpaši ķermeņa augšdaļā. To pašu salīdzināšanu darām ar tavām bildēm.</span></figcaption></figure>
 </div></div>
 <div class="blend rv"><img src="../assets/par-mani/img/rsu-blazer.webp" alt="Kristers diskusijā RSU" loading="lazy"><div class="blend__card"><h3 class="blend__h">Zinātne<br><span class="gk">aiz katra testa</span></h3>
-<div class="sci4"><div><span class="sci4__n">01</span><b>Sporta zinātne</b><p>Periodizācija un progresīvā slodze. Forma aug posmos, nevis tiek iztērēta.</p></div><div><span class="sci4__n">02</span><b>Pētniecība</b><p>RSU jaunais pētnieks, ceļā uz doktorantūru. Testēšana ir mans ikdienas darbs.</p></div><div><span class="sci4__n">03</span><b>Psiholoģija</b><p>Ko tu jūti, ir tikpat svarīgi kā tas, ko rāda svari.</p></div><div><span class="sci4__n">04</span><b>Godīgi skaitļi</b><p>Vienādi apstākļi katru reizi, lai salīdzinājums kaut ko nozīmē.</p></div></div></div></div>
+<div class="sci4"><div><span class="sci4__n">01</span><b>Sporta zinātne</b><p>Periodizācija un progresīvā slodze. Forma aug posmos, nevis tiek iztērēta.</p></div><div><span class="sci4__n">02</span><b>Pētniecība</b><p>Doktorants sporta zinātnē un jaunais pētnieks RSU. Testēšana ir mans ikdienas darbs.</p></div><div><span class="sci4__n">03</span><b>Psiholoģija</b><p>Ko tu jūti, ir tikpat svarīgi kā tas, ko rāda svari.</p></div><div><span class="sci4__n">04</span><b>Godīgi skaitļi</b><p>Vienādi apstākļi katru reizi, lai salīdzinājums kaut ko nozīmē.</p></div></div></div></div>
 </div></section>
 
 <section class="ch dark" id="materiali"><div class="wrap"><header class="chh rv "><span class="chh__no" aria-hidden="true">08</span><div class="chh__txt"><h2 class="disp">Materiāli,<br><span class="gk">kas paliek tev</span></h2></div></header>

@@ -376,7 +376,7 @@ TABLE = [
     ("6 profesionālās sezonas Itālijā, Igaunijā un Francijā. Vairāki pjedestāli Latvijas čempionātos elites grupā.", "6 professional seasons in Italy, Estonia and France. Several elite podiums at the Latvian championships."),
     ("No izturības uz spēku, muskuļiem un funkcionalitāti - ar tiem pašiem principiem.", "From endurance to strength, muscle and function - on the same principles."),
     ("HYROX Pro 1:12 Rīgā. IRONMAN 10:50 Tallinā - 2 stundas ātrāk par plānoto.", "HYROX Pro 1:12 in Riga. IRONMAN 10:50 in Tallinn - 2 hours faster than planned."),
-    ("Sporta zinātnes maģistrs, RSU jaunais pētnieks, ceļā uz doktorantūru.", "Master of sport science, junior researcher at RSU, on the way to a doctorate."),
+    ("Sporta zinātnes maģistrs, doktorants sporta zinātnē un jaunais pētnieks RSU.", "Master of sport science, doctoral student in sport science and junior researcher at RSU."),
     ("Rīgā, Indijā un Nīderlandē. Viss iepriekšējais - vienā sistēmā tev.", "In Riga, India and the Netherlands. Everything above - in one system for you."),
     ('alt="Kristers uz Latvijas čempionāta pjedestāla 2024"', 'alt="Kristers on the Latvian championship podium, 2024"'),
     ('alt="Kristers pēc riteņbraukšanas karjeras"', 'alt="Kristers after his cycling career"'),
