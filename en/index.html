@@ -1813,6 +1813,40 @@ html.mnav-lock,html.mnav-lock body{overflow:hidden}
 .mm__map[data-v="c"] .mm__line.is-on { stroke: var(--orange); stroke-width: 1.1; }
 .mm__map[data-v="c"] .mm__node, .mm__map[data-v="c"] .mm__node:nth-child(odd) { font-size: clamp(9px, 2.5vw, 11px); }
 @media (min-width: 900px) { .mm__wrap { grid-template-columns: minmax(0, 480px) minmax(0, 540px); justify-content: space-evenly; } .mm__map { width: min(100%, 480px); } }
+/* 18 Dec 2026 (Kristers, "apvieno" - variant 3): the map is the quick profile. The card asks the node's question with a 1-5 scale;
+   each answer marks the node, fills the orange shape inside the ring and moves on; after seven the card shows the result and the core the percentage. */
+.mm__ask, .mm__res { display: grid; gap: 16px; justify-items: center; width: 100%; }
+.mm__ask[hidden], .mm__res[hidden] { display: none; }
+.mm__scale { display: flex; gap: clamp(6px, 1.6vw, 10px); justify-content: center; margin-top: 6px; }
+.mm__scale button { width: clamp(42px, 11vw, 50px); aspect-ratio: 1; border: 0; border-radius: 50%; cursor: pointer; background: transparent; color: var(--bone);
+  font: 500 15px/1 var(--f-mono); box-shadow: inset 0 0 0 1px rgba(245,243,238,.3); transition: background .25s linear, color .25s linear, box-shadow .25s linear; }
+.mm__scale button:hover { box-shadow: inset 0 0 0 1.5px var(--orange); }
+.mm__scale button:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+.mm__scale button.is-on { background: var(--bone); color: var(--ink); box-shadow: 0 0 0 3px rgba(255,107,26,.45); }
+.mm__ends { display: flex; justify-content: space-between; width: min(100%, 290px); font: 500 9.5px/1.3 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: rgba(245,243,238,.5); }
+.mm__dots i.is-done { background: rgba(255,107,26,.45); }
+.mm__dots i.is-on { background: var(--orange); }
+.mm__hint { margin: 0 !important; font: 500 10px/1.4 var(--f-mono) !important; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,243,238,.42) !important; }
+.mm__shape { fill: rgba(255,107,26,.16); stroke: var(--orange); stroke-width: .8; stroke-linejoin: round; }
+.mm__node[data-val]::after { content: attr(data-val); position: absolute; top: -8px; right: -8px; width: 19px; height: 19px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--orange); color: var(--ink); font: 600 9.5px/1 var(--f-mono); letter-spacing: 0; box-shadow: 0 0 0 2px #f5f3ee; }
+.mm__core .mono { font-family: var(--f-mono); text-transform: uppercase; }
+.mm__res.is-in { animation: mmIn .45s cubic-bezier(.2,.7,.2,1) both; }
+.mm__k { font: 500 10.5px/1 var(--f-mono); letter-spacing: .3em; text-transform: uppercase; color: var(--orange); }
+.mm__pct { margin: 0 !important; display: grid; justify-items: center; gap: 4px; max-width: none !important; }
+.mm__pct small { font: 500 10px/1.3 var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: rgba(245,243,238,.55); }
+.mm__pct b { font-family: var(--f-display); font-weight: 700; font-size: clamp(60px, 9vw, 88px); line-height: 1; color: var(--bone); }
+.mm__res h3 { font-size: clamp(22px, 3.4vw, 30px) !important; }
+.mm__kv { margin: 4px 0 0; width: 100%; display: grid; gap: 0; text-align: left; }
+.mm__kv div { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr); gap: 14px; padding: 12px 0; border-top: 1px solid rgba(245,243,238,.1); }
+.mm__kv dt { font: 500 10px/1.5 var(--f-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--orange); padding-top: 2px; }
+.mm__kv dd { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bone); }
+@media (max-width: 520px) { .mm__kv div { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+.mm__res .qp__next { width: 100%; text-align: left; }
+.mm__res .qp__fine { text-align: center; max-width: 44ch; }
+.mm__again { border: 0; background: none; color: rgba(245,243,238,.6); font: 500 10px/1 var(--f-mono); letter-spacing: .2em; text-transform: uppercase; cursor: pointer; padding: 8px; }
+.mm__again:hover { color: var(--orange); }
+@media (min-width: 900px) { .mm__wrap { align-items: start; } .mm__map { margin-top: 0; } }
 </style>
 </head>
 <body>
@@ -1821,7 +1855,7 @@ html.mnav-lock,html.mnav-lock body{overflow:hidden}
 
 <nav class="nav wrap" id="nav" aria-label="Main navigation">
   <a class="nav__brand" href="#top" aria-label="Kristers Ansons - home">Ansons<span class="sq"></span></a>
-  <ul class="nav__links"><li><a href="../par-mani.html">About me</a></li><li><a href="#elites-fitness">Performance</a></li><li><a href="#tavs-profils">Profile</a></li><li><a href="#pieredze">Method</a></li><li><a href="#klienti">Clients</a></li><li><a href="#darbs">Process</a></li><li><a href="#mentor">Offer</a></li></ul>
+  <ul class="nav__links"><li><a href="../par-mani.html">About me</a></li><li><a href="#elites-fitness">Performance</a></li><li><a href="#pieredze">Method</a></li><li><a href="#klienti">Clients</a></li><li><a href="#darbs">Process</a></li><li><a href="#mentor">Offer</a></li></ul>
   <div class="nav__end"><a class="cta cta--sm" href="https://tally.so/r/Gx2zdQ" target="_blank" rel="noopener">Work with me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a><a class="nav__lang" href="../" hreflang="lv" lang="lv" aria-label="Latviski">LV</a><button class="nav__burger" type="button" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button></div>
 </nav>
 <main id="top">
@@ -1843,8 +1877,8 @@ html.mnav-lock,html.mnav-lock body{overflow:hidden}
 <section class="hero hero--vid" id="hero" aria-label="Are you proud of how you look, feel and function?">
     <div class="stage">
       <div class="hq" id="hq"><div class="hq__w" id="hqw" aria-hidden="true"></div>
-        <div class="hq__t hq__a"><div><h2 class="hq__p">Are you proud<br>of how you look,<br>feel and function?</h2><span class="hq__sub">Find out below - 5 questions, 1 min</span></div></div>
-        <div class="hq__t hq__b" aria-hidden="true"><div><p class="hq__p">Are you proud<br>of how you look,<br>feel and function?</p><span class="hq__sub">Find out below - 5 questions, 1 min</span></div></div></div>
+        <div class="hq__t hq__a"><div><h2 class="hq__p">Are you proud<br>of how you look,<br>feel and function?</h2><span class="hq__sub">Find out below - 7 questions, 1 min</span></div></div>
+        <div class="hq__t hq__b" aria-hidden="true"><div><p class="hq__p">Are you proud<br>of how you look,<br>feel and function?</p><span class="hq__sub">Find out below - 7 questions, 1 min</span></div></div></div>
     </div>
   </section>
 
@@ -1854,15 +1888,7 @@ html.mnav-lock,html.mnav-lock body{overflow:hidden}
 
 <div class="bone" id="profils">
   <div class="white wrap">
-<section class="mm" id="elites-fitness" aria-label="Full performance"><svg class="thread" aria-hidden="true"><path class="thread__p" d=""/><circle class="thread__dot" r="4" cx="-20" cy="-20"/></svg><header class="sect-head"><p class="sect-lead mm-lead"><b>Top-level fitness is not just about looks.</b> It is a whole set of qualities and habits, where <b class="hl">body and mind</b> work in your favour.</p></header><div class="mm__wrap"><div class="mm__map" id="mmap" data-v="c"><svg class="mm__lines" viewBox="-100 -100 200 200" aria-hidden="true"><circle class="mm__ring" r="78"></circle><g id="mmLines"></g></svg><div class="mm__core" aria-hidden="true"><strong>Full<br>performance</strong></div><button class="mm__node is-on" type="button" data-i="0" data-t="Could you run a marathon on the spot, in your work shoes?" data-d="Endurance is not about the workout, it is about how much energy you have all day long." data-s="Puetz, 2006" data-u="https://doi.org/10.1037/0033-2909.132.6.866" style="--a:-90.00deg" aria-pressed="true">Endurance</button><button class="mm__node" type="button" data-i="1" data-t="Could you carry a family member on your shoulders? Or at least take heavy bags up to the fifth floor without getting out of breath?" data-d="Strength protects your joints and your independence at any age." data-s="Leong, 2015" data-u="https://doi.org/10.1016/S0140-6736(14)62000-6" style="--a:-38.57deg" aria-pressed="false">Strength</button><button class="mm__node" type="button" data-i="2" data-t="Does your food give you energy for the whole day, or do you want a nap by lunchtime?" data-d="Well-organised nutrition gives you steady energy and lets your training turn into muscle." data-s="Morton, 2018" data-u="https://doi.org/10.1136/bjsports-2017-097608" style="--a:12.86deg" aria-pressed="false">Nutrition</button><button class="mm__node" type="button" data-i="3" data-t="Can you sit down on the floor and stand up without using your hands?" data-d="Mobility, balance and coordination, so you move freely and without pain." data-s="Brito, 2014" data-u="https://doi.org/10.1177/2047487312471759" style="--a:64.29deg" aria-pressed="false">Function</button><button class="mm__node" type="button" data-i="4" data-t="Can you recover in a day so you last the whole week, or are you tired all the time?" data-d="Sleep is where training turns into results." data-s="Walsh, 2021" data-u="https://doi.org/10.1136/bjsports-2020-102025" style="--a:115.71deg" aria-pressed="false">Recovery</button><button class="mm__node" type="button" data-i="5" data-t="Does your head work as well at 4 pm as it does at 9 am?" data-d="Movement trains not only your body, but your focus and thinking too." data-s="Hillman, 2008" data-u="https://doi.org/10.1038/nrn2298" style="--a:167.14deg" aria-pressed="false">Mind</button><button class="mm__node" type="button" data-i="6" data-t="Are you proud of your everyday habits, even when you have planned nothing?" data-d="Good habits make the right choice the easy one." data-s="Galla, 2015" data-u="https://doi.org/10.1037/pspp0000026" style="--a:218.57deg" aria-pressed="false">Habits</button></div><div class="mm__panel" aria-live="polite"><h3 id="mmT">Could you run a marathon on the spot, in your work shoes?</h3><p id="mmD">Endurance is not about the workout, it is about how much energy you have all day long. <a class="mm__src" id="mmS" href="https://doi.org/10.1037/0033-2909.132.6.866" target="_blank" rel="noopener">(Puetz, 2006)</a></p><div class="mm__dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div></section>
-<section id="tavs-profils" aria-label="Your profile"><header class="sect-head qp-head"><h2>Find out your potential.</h2><p>Answer honestly, and the profile will show <em>how much performance you are still leaving unused</em> and where to start.</p><small>5 questions · 1 minute · no sign-up</small></header><form class="qp" id="prof" aria-label="Quick profile"><div class="qp__q"><div class="qp__item"><div class="qp__top"><label for="q1">How regular is your training?<small>Over the last month</small></label><output for="q1">-</output></div><input id="q1" type="range" min="1" max="5" step="1" value="3"><div class="qp__ends" aria-hidden="true"><span>1 · No plan</span><span>5 · Every week, to a plan</span></div></div><div class="qp__item"><div class="qp__top"><label for="q2">How much does stress affect your life?<small>Work, family, money, all of it</small></label><output for="q2">-</output></div><input id="q2" type="range" min="1" max="5" step="1" value="3"><div class="qp__ends" aria-hidden="true"><span>1 · Hardly at all</span><span>5 · Very much</span></div></div><div class="qp__item"><div class="qp__top"><label for="q3">How well do you sleep?<small>Do you wake up rested?</small></label><output for="q3">-</output></div><input id="q3" type="range" min="1" max="5" step="1" value="3"><div class="qp__ends" aria-hidden="true"><span>1 · Poorly</span><span>5 · Very well</span></div></div><div class="qp__item"><div class="qp__top"><label for="q4">How motivated are you to train?<small>Right now, not in an ideal week</small></label><output for="q4">-</output></div><input id="q4" type="range" min="1" max="5" step="1" value="3"><div class="qp__ends" aria-hidden="true"><span>1 · No motivation</span><span>5 · Fully</span></div></div><div class="qp__item"><div class="qp__top"><label for="q5">How would you rate your health overall?<small>Your own rating</small></label><output for="q5">-</output></div><input id="q5" type="range" min="1" max="5" step="1" value="3"><div class="qp__ends" aria-hidden="true"><span>1 · Poor</span><span>5 · Excellent</span></div></div></div><div class="qp__card is-wait" aria-live="polite"><span class="mono">Your quick result</span><p class="qp__wait">Rate all 5 and your profile will appear here.<b id="pCount">0 / 5</b></p>
-<p class="qp__lead">Your biggest gain is here</p><p class="qp__lever" id="pLever"></p>
-<div class="qp__bars" id="pBars"></div>
-<p class="qp__desc"><b id="pType">-</b> <span id="pDesc"></span></p>
-<dl class="qp__kv"><div><dt>Your strong side</dt><dd id="pStrong"></dd></div></dl>
-<div class="qp__next"><div class="qp__more qp__main"><p class="qp__want">Want more?</p><a class="cta" href="../profils.html?lang=en">Get the full profile <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15.5M13.5 6l6 6-6 6"/></svg></a><small>10 minutes · a detailed report with your priorities</small></div>
-<div class="qp__more qp__talk"><p class="qp__want">Want to sort this out?</p><a class="cta cta--ghost" id="qpTalk" href="https://tally.so/r/laaJxk" target="_blank" rel="noopener">Let's talk</a><small>Leave your contacts and I will get back to you</small></div></div>
-<p class="qp__fine">A coach's feedback on your answers, not a medical or psychological assessment.</p></div></form></section>
+<section class="mm" id="elites-fitness" aria-label="Full performance"><svg class="thread" aria-hidden="true"><path class="thread__p" d=""/><circle class="thread__dot" r="4" cx="-20" cy="-20"/></svg><header class="sect-head"><p class="sect-lead mm-lead"><b>Top-level fitness is not just about looks.</b> It is a whole set of qualities and habits, where <b class="hl">body and mind</b> work in your favour.</p></header><div class="mm__wrap" id="tavs-profils"><div class="mm__map" id="mmap" data-v="c"><svg class="mm__lines" viewBox="-100 -100 200 200" aria-hidden="true"><circle class="mm__ring" r="78"></circle><polygon class="mm__shape" id="mmShape" points=""></polygon><g id="mmLines"></g></svg><div class="mm__core" id="mmCore" aria-hidden="true"><strong>Full<br>performance</strong></div><button class="mm__node is-on" type="button" data-i="0" data-t="Could you run a marathon on the spot, in your work shoes?" data-d="Endurance is not about the workout, it is about how much energy you have all day long." data-s="Puetz, 2006" data-u="https://doi.org/10.1037/0033-2909.132.6.866" style="--a:-90.00deg" aria-pressed="true">Endurance</button><button class="mm__node" type="button" data-i="1" data-t="Could you carry a family member on your shoulders? Or at least take heavy bags up to the fifth floor without getting out of breath?" data-d="Strength protects your joints and your independence at any age." data-s="Leong, 2015" data-u="https://doi.org/10.1016/S0140-6736(14)62000-6" style="--a:-38.57deg" aria-pressed="false">Strength</button><button class="mm__node" type="button" data-i="2" data-t="Does your food give you energy for the whole day, or do you want a nap by lunchtime?" data-d="Well-organised nutrition gives you steady energy and lets your training turn into muscle." data-s="Morton, 2018" data-u="https://doi.org/10.1136/bjsports-2017-097608" style="--a:12.86deg" aria-pressed="false">Nutrition</button><button class="mm__node" type="button" data-i="3" data-t="Can you sit down on the floor and stand up without using your hands?" data-d="Mobility, balance and coordination, so you move freely and without pain." data-s="Brito, 2014" data-u="https://doi.org/10.1177/2047487312471759" style="--a:64.29deg" aria-pressed="false">Function</button><button class="mm__node" type="button" data-i="4" data-t="Can you recover in a day so you last the whole week, or are you tired all the time?" data-d="Sleep is where training turns into results." data-s="Walsh, 2021" data-u="https://doi.org/10.1136/bjsports-2020-102025" style="--a:115.71deg" aria-pressed="false">Recovery</button><button class="mm__node" type="button" data-i="5" data-t="Does your head work as well at 4 pm as it does at 9 am?" data-d="Movement trains not only your body, but your focus and thinking too." data-s="Hillman, 2008" data-u="https://doi.org/10.1038/nrn2298" style="--a:167.14deg" aria-pressed="false">Mind</button><button class="mm__node" type="button" data-i="6" data-t="Are you proud of your everyday habits, even when you have planned nothing?" data-d="Good habits make the right choice the easy one." data-s="Galla, 2015" data-u="https://doi.org/10.1037/pspp0000026" style="--a:218.57deg" aria-pressed="false">Habits</button></div><div class="mm__panel" aria-live="polite"><div class="mm__ask" id="mmAsk"><h3 id="mmT">Could you run a marathon on the spot, in your work shoes?</h3><p id="mmD">Endurance is not about the workout, it is about how much energy you have all day long. <a class="mm__src" id="mmS" href="https://doi.org/10.1037/0033-2909.132.6.866" target="_blank" rel="noopener">(Puetz, 2006)</a></p><div class="mm__scale" role="group" aria-label="Your rating from 1 to 5"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button></div><div class="mm__ends" aria-hidden="true"><span>1 · No</span><span>5 · Yes, easily</span></div><div class="mm__dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="mm__hint">7 questions · 1 minute · no sign-up</p></div><div class="mm__res" id="mmRes" hidden><span class="mm__k">Your profile</span><p class="mm__pct"><small>Right now you use about</small><b id="rPct">0 %</b><small>of your potential</small></p><h3 id="rType"></h3><p id="rDesc"></p><dl class="mm__kv"><div><dt>Your biggest gain</dt><dd id="rLow"></dd></div><div><dt>First step for 7 days</dt><dd id="rStep"></dd></div><div><dt>Your strong side</dt><dd id="rStrong"></dd></div></dl><div class="qp__next"><div class="qp__more qp__main"><p class="qp__want">Want more?</p><a class="cta" href="../profils.html?lang=en">Get the full profile <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><small>10 minutes · a detailed report with your priorities</small></div><div class="qp__more qp__talk"><p class="qp__want">Want to sort this out?</p><a class="cta cta--ghost" id="qpTalk" href="https://tally.so/r/laaJxk" target="_blank" rel="noopener">Let's talk</a><small>Leave your contacts and I will get back to you</small></div></div><button type="button" class="mm__again" id="mmAgain">Answer again</button><p class="qp__fine">A coach's rough estimate from your answers, not a measurement or a medical assessment.</p></div></div></div></section>
   </div>
 </div>
 
@@ -2084,90 +2110,18 @@ html.mnav-lock,html.mnav-lock body{overflow:hidden}
   (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(relayout);
   relayout();
 
-  /* ===== quick profile: five self-ratings -> a profile, the biggest lever and the strongest side ===== */
-  const prof = document.getElementById("prof");
-  if (prof) {
-    const D = [
-      { id: "q1", k: "Training", rev: false },
-      { id: "q2", k: "Calm", rev: true },
-      { id: "q3", k: "Sleep", rev: false },
-      { id: "q4", k: "Motivation", rev: false },
-      { id: "q5", k: "Health", rev: false },
-    ];
-    const LEVER = {
-      "Training": "A plan that fits your week. 3 regular sessions give you more than a perfect plan you don't follow.",
-      "Calm": "Stress load. Your plan has to adapt to hard weeks, and recovery rituals go into your calendar.",
-      "Sleep": "Sleep. It decides how much of your training your body can turn into progress. Start with a regular bedtime.",
-      "Motivation": "A reason to train. A goal that is yours, and small, measurable steps that show progress.",
-      "Health": "Your health comes first. Before we raise the load, we need to understand what limits you.",
-    };
-    const STRONG = {
-      "Training": "Consistency. You already know how to keep a rhythm.",
-      "Calm": "Stress resilience. You have room to raise the load.",
-      "Sleep": "Sleep. The base of your recovery already works.",
-      "Motivation": "Motivation. The drive is there, it needs a direction.",
-      "Health": "Health. A good starting point for progress.",
-    };
-    const TYPES = {
-      health: ["Health first", "Before the plan, we need to understand what limits you. The assessment starts with a conversation about your health and, if needed, a check with a doctor or physiotherapist."],
-      ready: ["Ready for the next level", "Your base is solid. The next progress will come from testing and a precise plan, not from more work."],
-      overload: ["High load, little reserve", "You train regularly, but your recovery is not keeping up. The risk is stagnation or overload, not laziness."],
-      nosystem: ["Motivation without a system", "The will is there. What is missing is a plan that fits your week and shows progress."],
-      nospark: ["A system without a spark", "The rhythm is there, but the drive is starting to burn out. You need a goal that is yours and progress you can see."],
-      restart: ["Restart", "The best start is small and regular. In the first 4 weeks we build a habit, not records."],
-      Sleep: ["A base without recovery", "Sleep is the weakest link. Without it, training gives you less than it could."],
-      Calm: ["High tension", "Stress eats into the same reserve as training. Your plan has to be flexible."],
-      "Training": ["A system without a base", "Everything else is in place. What is missing is a regular training rhythm."],
-      "Motivation": ["The engine is waiting for a spark", "The first step is to find a reason that is yours, not someone else's."],
-      "Health": ["Health first", "Before we raise the load, we need to understand what limits you."],
-    };
-    const fill = (el) => el.style.setProperty("--f", ((el.value - el.min) / (el.max - el.min) * 100) + "%");
-    /* nothing is answered on load: a slider counts once it is touched (pointer, keyboard or a change) */
-    const done = new Set();
-    D.forEach((d) => { const el = document.getElementById(d.id); el.closest(".qp__item").classList.add("is-unset");
-      const mark = () => { if (done.has(d.id)) return; done.add(d.id); el.closest(".qp__item").classList.remove("is-unset"); upd(); };
-      el.addEventListener("pointerdown", mark); el.addEventListener("keydown", mark); el.addEventListener("change", mark); el.addEventListener("input", mark); });
-    const upd = () => {
-      const raw = D.map((d) => +document.getElementById(d.id).value);
-      D.forEach((d, i) => { const el = document.getElementById(d.id); const set = done.has(d.id);
-        el.closest(".qp__item").querySelector("output").textContent = set ? raw[i] : "-"; el.style.setProperty("--f", set ? ((el.value - el.min) / (el.max - el.min) * 100) + "%" : "0%"); });
-      const card = prof.querySelector(".qp__card"), all = done.size === D.length;
-      card.classList.toggle("is-wait", !all); { const c = document.getElementById("pCount"); if (c) c.textContent = done.size + " / " + D.length; }
-      if (!all) return;
-      const v = raw.map((x, i) => (D[i].rev ? 6 - x : x));
-      const by = Object.fromEntries(D.map((d, i) => [d.k, v[i]]));
-      let lo = 0, hi = 0; v.forEach((x, i) => { if (x < v[lo]) lo = i; if (x > v[hi]) hi = i; });
-      let type;
-      if (by["Health"] <= 2) type = TYPES.health;
-      else if (v.every((x) => x >= 4)) type = TYPES.ready;
-      else if (by["Training"] >= 4 && (by["Calm"] <= 2 || by["Sleep"] <= 2)) type = TYPES.overload;
-      else if (by["Motivation"] >= 4 && by["Training"] <= 2) type = TYPES.nosystem;
-      else if (by["Training"] >= 4 && by["Motivation"] <= 2) type = TYPES.nospark;
-      else if (by["Motivation"] <= 2 && by["Training"] <= 2) type = TYPES.restart;
-      else type = TYPES[D[lo].k];
-      $("#pType").textContent = type[0];
-      $("#pDesc").textContent = type[1];
-      { const L = v.every((x) => x >= 4) ? "Tests. They will show where your next 5% is." : LEVER[D[lo].k], k = L.indexOf(". ");
-        $("#pLever").innerHTML = "<strong>" + L.slice(0, k) + "</strong><span>" + L.slice(k + 2) + "</span>"; }
-      $("#pStrong").textContent = v[hi] >= 3 ? STRONG[D[hi].k] : "Not yet. That is a good starting point, not a verdict.";
-      $("#pBars").innerHTML = v.map((x, i) => '<div class="qp__bar' + (i === lo && x < 4 ? " is-low" : "") + '">' + D[i].k + '<i style="--w:' + (x * 20) + '%"></i><b>' + x + '</b></div>').join("");
-      try { localStorage.setItem("ansoneri-quick", JSON.stringify(raw)); } catch (e) {}
-      { const t = document.getElementById("qpTalk"); if (t) t.href = "https://tally.so/r/laaJxk?" + new URLSearchParams({ ieteikums: "Quick profile: " + type[0], atskaite: "Quick profile (" + document.documentElement.lang + ")\n" + D.map((d, i) => d.k + ": " + v[i] + "/5").join("\n") + "\nProfils: " + type[0] }).toString(); }
-    };
-    prof.addEventListener("input", upd); prof.addEventListener("submit", (e) => e.preventDefault()); upd();
-  }
 })();
 
 </script>
 
 
 <script>
-/* elite fitness map: three versions to compare (A circle, B orbit, C web) */
+/* elite fitness map = the quick profile (18 Dec 2026): each node asks its hook question, a 1-5 answer fills the shape on the map, seven answers give the result in the card */
 (() => {
   const map = document.getElementById("mmap"); if (!map) return;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const nodes = [...map.querySelectorAll(".mm__node")], n = nodes.length, g = document.getElementById("mmLines"), NS = "http://www.w3.org/2000/svg";
-  const T = document.getElementById("mmT"), S = document.getElementById("mmS"), D = document.getElementById("mmD"), dots = [...document.querySelectorAll(".mm__dots i")];
+  const T = document.getElementById("mmT"), S = document.getElementById("mmS"), D = document.getElementById("mmD"), ASK = document.getElementById("mmAsk"), RES = document.getElementById("mmRes"), CORE = document.getElementById("mmCore"), SHAPE = document.getElementById("mmShape"), CORE0 = CORE.innerHTML, scale = [...document.querySelectorAll(".mm__scale button")], vals = nodes.map(() => 0), dots = [...document.querySelectorAll(".mm__dots i")];
   const rad = (d) => d * Math.PI / 180;
   /* node targets in a -100..100 box; B and C are deliberately uneven */
   const POS = {
@@ -2190,6 +2144,8 @@ html.mnav-lock,html.mnav-lock body{overflow:hidden}
       return [x * (.18 + .82 * a) + f, y * (.18 + .82 * a) - f * .5];
     });
     pts.forEach(([x, y], k) => { nodes[k].style.transform = "translate3d(" + (x / 200 * mw).toFixed(1) + "px," + (y / 200 * mh).toFixed(1) + "px,0)"; });
+    { const rc = mw && mw < 420 ? 32 : 34;
+      SHAPE.setAttribute("points", pts.map(([x, y], k) => { const L = Math.hypot(x, y) || 1, r = rc + Math.max(0, L - 9 - rc) * vals[k] / 5; return (x / L * r).toFixed(1) + "," + (y / L * r).toFixed(1); }).join(" ")); }
     pts.forEach(([x, y], k) => {
       const len = Math.hypot(x, y), ux = x / len, uy = y / len, sx = ux * 33, sy = uy * 33, ex = x - ux * 9, ey = y - uy * 9;
       if (v === "b") { const mx = (sx + ex) / 2 - uy * 12 * (k % 2 ? 1 : -1), my = (sy + ey) / 2 + ux * 12 * (k % 2 ? 1 : -1);
@@ -2204,20 +2160,73 @@ html.mnav-lock,html.mnav-lock body{overflow:hidden}
   };
   const loop = (time) => { place(time); raf = live && v !== "a" && !reduce ? requestAnimationFrame(loop) : 0; };
   const kick = () => { if (!raf) raf = requestAnimationFrame(loop); };
-  const show = (i) => { cur = i;
-    nodes.forEach((b, k) => { b.classList.toggle("is-on", k === i); b.setAttribute("aria-pressed", k === i); lines[k].classList.toggle("is-on", k === i); dots[k] && dots[k].classList.toggle("is-on", k === i); });
+  const show = (i) => { cur = i; RES.hidden = true; ASK.hidden = false;
+    nodes.forEach((b, k) => { b.classList.toggle("is-on", k === i); b.setAttribute("aria-pressed", k === i); lines[k].classList.toggle("is-on", k === i); dots[k] && (dots[k].classList.toggle("is-on", k === i), dots[k].classList.toggle("is-done", vals[k] > 0)); });
+    scale.forEach((b) => { b.classList.toggle("is-on", +b.dataset.v === vals[i]); b.setAttribute("aria-pressed", +b.dataset.v === vals[i]); });
     T.textContent = nodes[i].dataset.t; D.textContent = nodes[i].dataset.d + " "; S.href = nodes[i].dataset.u; S.textContent = "(" + nodes[i].dataset.s + ")"; D.appendChild(S);
     [T, D].forEach((e) => { e.classList.remove("is-in"); void e.offsetWidth; e.classList.add("is-in"); }); place(performance.now()); };
   const setV = (nv) => { v = nv; map.dataset.v = nv; document.querySelectorAll(".mmv button").forEach((b) => b.classList.toggle("is-on", b.dataset.v === nv)); place(performance.now()); kick(); };
   document.querySelectorAll(".mmv button").forEach((b) => b.addEventListener("click", () => setV(b.dataset.v)));
-  nodes.forEach((b, k) => b.addEventListener("click", () => { touched = true; clearInterval(timer); show(k); }));
+  nodes.forEach((b, k) => b.addEventListener("click", () => { touched = true; clearTimeout(timer); show(k); }));
+  /* the result: the share of the scale used, the two lowest areas, a first step for the weakest, the strongest side */
+  const STEP = [
+    "3 times a week, 30 minutes of easy movement at a pace where you can still talk.",
+    "2 strength sessions a week with the basic movements: squat, pull, press and carry.",
+    "Protein at every meal and regular meals, so your energy doesn't drop in the afternoon.",
+    "10 minutes of mobility every morning: hips, shoulders and back.",
+    "The same bedtime 7 evenings in a row, and screens away an hour before sleep.",
+    "One 60-minute focus block a day without your phone, and a short walk after it.",
+    "One small habit tied to something you already do every day, like your morning coffee.",
+  ];
+  const PAIR = { "2-4": ["Energy leaks from both ends", "Your body is short of both fuel and recovery. Sort out eating and sleep first, then training starts to pay off."],
+    "4-5": ["Your reserve is running low", "Fatigue and tension eat into the same reserve as training. Your plan has to be flexible, and recovery goes into your calendar."],
+    "0-1": ["Your body needs a base", "Your physical base is the weakest spot right now. The good news: this is where progress comes fastest with a clear plan."],
+    "1-3": ["Your movement lacks reserve", "Strength and mobility go together. Train them together, and everyday movement gets easier while the injury risk drops."] };
+  const HABIT = ["Knowledge without a system", "You know what to do, but your days don't carry it yet. You need habits that work even in weeks without motivation."];
+  const TWO = ["Two areas hold back the rest", "These two areas are holding the whole picture back right now. Start with them, and you will feel progress elsewhere too."];
+  const ONE = ["One area lags behind", "Everything else is solid. Sort out this area, and the whole picture moves up a level."];
+  const READY = ["Ready for the next level", "Your base is solid. The next percent will come from testing and a precise plan, not from more work."];
+  const RESTART = ["Restart", "The best start is small and regular. In the first 4 weeks we build habits, not records."];
+  const label = (k) => nodes[k].textContent;
+  const result = () => {
+    const sum = vals.reduce((a, b) => a + b, 0), pct = Math.round(sum / (5 * n) * 100);
+    const ord = vals.map((x, k) => k).sort((a, b) => vals[a] - vals[b] || a - b), lo1 = ord[0], lo2 = ord[1], hi = ord[n - 1];
+    let type;
+    if (vals.every((x) => x >= 4)) type = READY;
+    else if (vals.every((x) => x <= 2)) type = RESTART;
+    else if (vals[lo2] >= 4) type = ONE;
+    else if (lo1 === 6 || lo2 === 6) type = HABIT;
+    else type = PAIR[Math.min(lo1, lo2) + "-" + Math.max(lo1, lo2)] || TWO;
+    const lows = (vals[lo2] < 4 ? [lo1, lo2] : [lo1]).filter((k) => vals[k] < 4);
+    document.getElementById("rPct").textContent = pct + " %";
+    document.getElementById("rType").textContent = type[0];
+    document.getElementById("rDesc").textContent = type[1];
+    document.getElementById("rLow").textContent = lows.length ? lows.map(label).join(", ") : "Testing and precision";
+    document.getElementById("rStep").textContent = lows.length ? STEP[lo1] : "Tests. They will show where your next 5% is.";
+    document.getElementById("rStrong").textContent = vals[hi] >= 4 ? label(hi) : "Not yet. That is a good starting point, not a verdict.";
+    CORE.innerHTML = "<strong>" + pct + " %</strong><span class=\"mono\">" + "potential" + "</span>";
+    nodes.forEach((b, k) => { b.classList.remove("is-on"); b.setAttribute("aria-pressed", false); lines[k].classList.remove("is-on"); });
+    ASK.hidden = true; RES.hidden = false; RES.classList.remove("is-in"); void RES.offsetWidth; RES.classList.add("is-in");
+    try { localStorage.setItem("ansoneri-quick7", JSON.stringify({ v: vals, pct })); } catch (e) {}
+    const t = document.getElementById("qpTalk");
+    if (t) t.href = "https://tally.so/r/laaJxk?" + new URLSearchParams({ ieteikums: "Quick profile: " + type[0], atskaite: "Quick profile (" + document.documentElement.lang + ")\n" + vals.map((x, k) => label(k) + ": " + x + "/5").join("\n") + "\n" + pct + " %\nProfils: " + type[0] }).toString();
+    place(performance.now());
+  };
+  scale.forEach((b) => b.addEventListener("click", () => {
+    touched = true; vals[cur] = +b.dataset.v; nodes[cur].dataset.val = b.dataset.v; show(cur);
+    clearTimeout(timer); const from = cur;
+    timer = setTimeout(() => { if (cur !== from) return;
+      if (vals.every((x) => x > 0)) return result();
+      for (let j = 1; j <= n; j++) { const k = (from + j) % n; if (!vals[k]) return show(k); } }, 420);
+  }));
+  document.getElementById("mmAgain").addEventListener("click", () => { vals.fill(0); nodes.forEach((b) => delete b.dataset.val); CORE.innerHTML = CORE0; show(0); });
   let mw = 0, mh = 0, mtop = 0;
   const mmeasure = () => { const r = map.getBoundingClientRect(); mw = r.width; mh = r.height; mtop = r.top + scrollY; };
   mmeasure(); if ("ResizeObserver" in window) { const ro = new ResizeObserver(mmeasure); ro.observe(map); ro.observe(document.body); } addEventListener("load", mmeasure); addEventListener("resize", mmeasure);
   const onScroll = () => { const top = mtop - scrollY; prog = clamp((innerHeight - top) / (innerHeight + mh)); if (reduce || v === "a") place(performance.now()); };
   addEventListener("scroll", onScroll, { passive: true }); onScroll(); show(0); setV(v);
   if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => { live = e.isIntersecting; if (live) kick();
-    clearInterval(timer); if (live && !touched && !reduce) timer = setInterval(() => show((cur + 1) % n), 3200); }, { threshold: .25 }).observe(map);
+  }, { threshold: .25 }).observe(map);
 })();
 
 </script>
